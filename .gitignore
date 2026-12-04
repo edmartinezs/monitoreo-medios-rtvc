@@ -1,0 +1,21 @@
+# Por decisión del usuario (03/12/2026) el repositorio lleva solo el código y la base de noticias (CSV).
+# Todo lo demás se queda en el equipo local.
+
+# Documentos y análisis internos
+*.md
+!.github/**
+# Tablero de Power BI (lee los CSV de tablero/datos desde GitHub)
+tablero/*
+!tablero/datos/
+# Salidas HTML (boletines y resúmenes)
+salidas/
+# Documentos de SECOP (pueden traer datos personales) y PDF recibidos por correo
+evidencia/
+*.pdf
+# Python y bitácoras de rellenos hechos a mano
+__pycache__/
+*.pyc
+data/*.log
+
+# Copiado del proyecto ICBF: no se publica (limpiar.py funciona sin él, estimando el país por el dominio)
+data/referencia/perfil_medios_icbf.csv

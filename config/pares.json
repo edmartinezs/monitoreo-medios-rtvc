@@ -1,0 +1,130 @@
+{
+  "_nota": "Otros medios públicos para comparar con RTVC con el mismo método (idea G de INNOVACION.md). Una búsqueda por canal. Regla estricta e igual para todos, RTVC incluida: el nombre debe estar en el título ('en_titulo'), la nota no puede venir del propio canal (dominio en 'propios' o el nombre del canal como medio) y se descarta el ruido (loterías). Para RTVC se usan solo las búsquedas de la entidad, no las de sus marcas.",
+  "desde": "2026-08-01",
+  "pares": [
+    {
+      "canal": "Teleantioquia",
+      "q": "Teleantioquia",
+      "propios": [
+        "teleantioquia.co"
+      ],
+      "en_titulo": [
+        "teleantioquia"
+      ],
+      "excluir": []
+    },
+    {
+      "canal": "Telecaribe",
+      "q": "Telecaribe",
+      "propios": [
+        "telecaribe.co"
+      ],
+      "en_titulo": [
+        "telecaribe"
+      ],
+      "excluir": []
+    },
+    {
+      "canal": "Telepacífico",
+      "q": "Telepacífico OR Telepacifico",
+      "propios": [
+        "telepacifico.com"
+      ],
+      "en_titulo": [
+        "telepacifico"
+      ],
+      "excluir": []
+    },
+    {
+      "canal": "Canal Capital",
+      "q": "\"Canal Capital\"",
+      "propios": [
+        "canalcapital.gov.co"
+      ],
+      "en_titulo": [
+        "canal capital"
+      ],
+      "excluir": []
+    },
+    {
+      "canal": "Canal Trece",
+      "q": "\"Canal Trece\" OR \"Canal 13 Colombia\"",
+      "propios": [
+        "canaltrece.com.co"
+      ],
+      "en_titulo": [
+        "canal trece",
+        "canal 13"
+      ],
+      "excluir": [
+        "el intransigente",
+        "suar",
+        "florez",
+        "occhiato",
+        "mazzocco",
+        "argentin",
+        "telefe",
+        "sinart",
+        "costa rica",
+        "eltrece"
+      ]
+    },
+    {
+      "canal": "Telecafé",
+      "q": "Telecafé OR Telecafe",
+      "propios": [
+        "telecafe.tv"
+      ],
+      "en_titulo": [
+        "telecafe"
+      ],
+      "excluir": []
+    },
+    {
+      "canal": "Teleislas",
+      "q": "Teleislas",
+      "propios": [
+        "teleislas.com.co"
+      ],
+      "en_titulo": [
+        "teleislas"
+      ],
+      "excluir": []
+    },
+    {
+      "canal": "Canal TRO",
+      "q": "\"Canal TRO\"",
+      "propios": [
+        "canaltro.com"
+      ],
+      "en_titulo": [
+        "canal tro",
+        " tro "
+      ],
+      "excluir": []
+    }
+  ],
+  "rtvc_consultas": [
+    "RTVC",
+    "\"Sistema de Medios Públicos\"",
+    "Inravisión"
+  ],
+  "rtvc_en_titulo": [
+    "rtvc",
+    "inravision",
+    "sistema de medios publicos",
+    "medios publicos",
+    "radio television nacional"
+  ],
+  "ruido": [
+    "loteria",
+    "sorteo",
+    "chontico",
+    "sinuano",
+    "resultado del",
+    "resultados del",
+    "ultimo sorteo",
+    "jugada ganadora",
+    "premio mayor"
+  ]
+}

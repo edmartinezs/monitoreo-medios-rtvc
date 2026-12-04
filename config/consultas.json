@@ -1,0 +1,250 @@
+{
+  "_nota": "Qué se busca y cómo se reconocen los medios propios y los homónimos. Editar aquí, no en el código.",
+  "google_news": [
+    {
+      "marca": "RTVC",
+      "q": "RTVC"
+    },
+    {
+      "marca": "RTVC",
+      "q": "\"Sistema de Medios Públicos\""
+    },
+    {
+      "marca": "RTVC",
+      "q": "Inravisión"
+    },
+    {
+      "marca": "RTVC Noticias",
+      "q": "\"RTVC Noticias\" OR \"RTVC Ahora\""
+    },
+    {
+      "marca": "Radio Nacional",
+      "q": "\"Radio Nacional de Colombia\""
+    },
+    {
+      "marca": "Emisoras de Paz",
+      "q": "\"Emisoras de Paz\" OR \"Emisoras de la Reconciliación\""
+    },
+    {
+      "marca": "Señal Colombia",
+      "q": "\"Señal Colombia\""
+    },
+    {
+      "marca": "Canal Institucional",
+      "q": "\"Canal Institucional\""
+    },
+    {
+      "marca": "Radiónica",
+      "q": "Radiónica"
+    },
+    {
+      "marca": "RTVCPlay",
+      "q": "RTVCPlay OR \"RTVC Play\""
+    },
+    {
+      "marca": "Señal Memoria",
+      "q": "\"Señal Memoria\""
+    },
+    {
+      "marca": "Directivos",
+      "q": "\"Ángela María Mora\" (RTVC OR Inravisión)"
+    }
+  ],
+  "rss_propios": [
+    {
+      "medio": "RTVC Noticias",
+      "url": "https://www.rtvcnoticias.com/rss.xml"
+    },
+    {
+      "medio": "Radio Nacional de Colombia",
+      "url": "https://www.radionacional.co/rss.xml"
+    },
+    {
+      "medio": "RTVC",
+      "url": "https://www.rtvc.gov.co/rss.xml"
+    },
+    {
+      "medio": "Señal Colombia",
+      "url": "https://www.senalcolombia.tv/rss.xml"
+    },
+    {
+      "medio": "Radiónica",
+      "url": "https://www.radionica.rocks/rss.xml"
+    }
+  ],
+  "gdelt": [
+    {
+      "marca": "RTVC",
+      "q": "RTVC"
+    },
+    {
+      "marca": "RTVC",
+      "q": "\"Sistema de Medios Públicos\""
+    },
+    {
+      "marca": "RTVC",
+      "q": "Inravisión"
+    },
+    {
+      "marca": "Radio Nacional",
+      "q": "\"Radio Nacional de Colombia\""
+    },
+    {
+      "marca": "Emisoras de Paz",
+      "q": "\"Emisoras de Paz\""
+    },
+    {
+      "marca": "Señal Colombia",
+      "q": "\"Señal Colombia\""
+    },
+    {
+      "marca": "Radiónica",
+      "q": "Radiónica"
+    }
+  ],
+  "medios_propios": {
+    "dominios": [
+      "rtvcnoticias.com",
+      "rtvc.gov.co",
+      "radionacional.co",
+      "senalcolombia.tv",
+      "radionica.rocks",
+      "canalinstitucional.tv",
+      "senalmemoria.co",
+      "rtvcplay.co",
+      "inravision.gov.co",
+      "senalcolombia.co"
+    ],
+    "nombres": [
+      "RTVC",
+      "RTVC Noticias",
+      "Radio Nacional de Colombia",
+      "Señal Colombia",
+      "Radiónica",
+      "Canal Institucional",
+      "Señal Memoria",
+      "RTVCPlay",
+      "Inravisión",
+      "Sistema de Medios Públicos",
+      "Mi Señal",
+      "Mi Señal Colombia"
+    ]
+  },
+  "homonimos": {
+    "_nota": "Medios o textos que usan los mismos nombres y no son la RTVC colombiana.",
+    "dominios": [
+      "rtvc.es",
+      "eldiarioar.com"
+    ],
+    "nombres": [
+      "Radio Televisión Canaria",
+      "RTVC Canarias",
+      "Televisión Canaria"
+    ],
+    "textos": [
+      "canari",
+      "tenerife",
+      "gran canaria",
+      "lanzarote",
+      "fuerteventura",
+      "radio nacional de españa",
+      "radio nacional de venezuela",
+      "radio nacional de argentina",
+      "radio nacional del peru",
+      "radio nacional de chile",
+      "mexiquense",
+      "milei",
+      "tv publica",
+      "pakapaka",
+      "deportv",
+      "senal encuentro",
+      "interventor de radio nacional"
+    ]
+  },
+  "terminos_marca": [
+    "rtvc",
+    "inravision",
+    "sistema de medios publicos",
+    "medios publicos",
+    "radio nacional",
+    "emisoras de paz",
+    "emisoras de la reconciliacion",
+    "emisora de paz",
+    "senal colombia",
+    "canal institucional",
+    "radionica",
+    "rtvcplay",
+    "rtvc play",
+    "senal memoria",
+    "mi senal",
+    "frailejon",
+    "senal deportes",
+    "rtvc ahora",
+    "calentao",
+    "angela maria mora",
+    "hollman morris",
+    "tv publica",
+    "television publica",
+    "radio publica"
+  ],
+  "contexto_rtvc": {
+    "_nota": "Una nota de otro medio que NO nombra a RTVC ni a una marca en el título solo cuenta como mención si (a) está en una historia donde otra nota sí la nombra o es de RTVC, o (b) su título tiene uno de estos términos, propios de temas de RTVC. Si no, queda como 'sin_mencion' y no entra en las cifras (Google la trajo porque la marca aparece en el texto). Revisión del 03/12/2026: de 94 notas sin nombre en el título, cerca de la mitad no eran sobre RTVC.",
+    "terminos": [
+      "pecados de ines",
+      "emisoras nacidas",
+      "cadena publica",
+      "influenciador",
+      "influencer",
+      "activistas digitales",
+      "mediospublicosdetodos",
+      "camila zuluaga",
+      "exgerente",
+      "television publica",
+      "radio publica"
+    ]
+  },
+  "rss_regionales": {
+    "_nota": "APAGADO el 03/12/2026 por decisión del usuario: agregar un feed por ciudad no escala (Colombia tiene más de 1.100 municipios). Se conserva la lista y lo ya capturado (data/crudo/regionales_rss.csv). La cobertura general sigue por Google News, más la búsqueda por programas. Medios que Google News indexa mal y que el proveedor sí cubre (comparación del 03/12/2026). Solo se guardan las notas que nombran a RTVC, una marca o un programa activo en el título o en el resumen del feed. Los feeds guardan pocas notas: hay que leerlos varias veces al día.",
+    "feeds": [
+      {
+        "medio": "El Nuevo Día",
+        "url": "https://www.elnuevodia.com.co/nuevodia/feed"
+      },
+      {
+        "medio": "Q'hubo Ibagué",
+        "url": "https://www.qhuboibague.com/feed/"
+      },
+      {
+        "medio": "Cúcuta al Día",
+        "url": "https://cucutaaldia.co/feed/"
+      },
+      {
+        "medio": "Desopinión",
+        "url": "https://desopinion.com/feed/"
+      },
+      {
+        "medio": "Opanoticias",
+        "url": "https://opanoticias.com/feed/"
+      },
+      {
+        "medio": "Rionoticias",
+        "url": "https://rionoticias.co/feed/"
+      },
+      {
+        "medio": "Cuántica Stereo",
+        "url": "https://cuanticastereo.com/feed/"
+      },
+      {
+        "medio": "La Opinión",
+        "url": "https://www.laopinion.com.co/rss.xml"
+      }
+    ],
+    "activo": false
+  },
+  "programas": {
+    "_nota": "Lista fija de programas que se buscan por nombre en Google News, para lanzamientos excepcionales (la puede actualizar el área de comunicaciones). Una nota traída así cuenta como mención solo si el programa está en su título. Los programas nuevos no necesitan estar aquí: entran por los comunicados de rtvc.gov.co. La detección automática por comillas se quitó el 03/12/2026 porque no funcionaba (dejaba por fuera a Kalimán y metía «El Pensador» de Rodin).",
+    "fijos": [
+      "Los pecados de Inés de Hinojosa"
+    ]
+  }
+}

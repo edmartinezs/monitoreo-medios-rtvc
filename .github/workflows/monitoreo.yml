@@ -1,0 +1,57 @@
+# Monitoreo de medios RTVC: corrida completa 3 veces al día (6:00, 12:00 y 18:00 hora de Colombia, UTC-5).
+# Captura -> limpieza -> tema y tono -> historias -> boletín -> datos del tablero -> resumen -> verificación de cifras.
+# Lo capturado (data/crudo, captura_log) se guarda siempre; el resto solo si la verificación de cifras pasa.
+name: Monitoreo RTVC
+
+on:
+  schedule:
+    - cron: "0 11 * * *"
+    - cron: "0 17 * * *"
+    - cron: "0 23 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitoreo
+  cancel-in-progress: false
+
+jobs:
+  correr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      PYTHONIOENCODING: utf-8
+      TZ: America/Bogota
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Corrida completa
+        id: corrida
+        run: python src/correr_todo.py
+
+      - name: Guardar lo capturado (siempre, aunque algo falle)
+        if: always()
+        run: |
+          git config user.name "monitoreo-rtvc-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/crudo data/captura_log.csv
+          git diff --cached --quiet || git commit -m "Captura $(date +'%Y-%m-%d %H:%M')"
+
+      - name: Publicar datos del tablero (solo si las cifras cuadran)
+        if: success()
+        run: |
+          git add data tablero/datos
+          git diff --cached --quiet || git commit -m "Tablero $(date +'%Y-%m-%d %H:%M')"
+
+      - name: Subir
+        if: always()
+        run: |
+          git pull --rebase --autostash || true
+          git push
