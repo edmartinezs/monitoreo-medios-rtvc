@@ -226,7 +226,7 @@ def filtro_visual(nombre, tabla_, columna, valores):
 
 
 # ---------------------------------------------------------------- secciones y páginas
-SEC0 = [("resumen", "Resumen"), ("hoy", "Últimas 24 horas"), ("termometro", "Termómetro"), ("pares", "Frente a pares"),
+SEC0 = [("hoy", "Últimas 24 horas"), ("termometro", "Termómetro"), ("pares", "Frente a pares"),
         ("papel", "Papel de RTVC")]
 SEC1 = [("panorama", "Panorama"), ("historias", "Historias"), ("seguimiento", "Seguimiento"), ("marcas", "Marcas"),
         ("temas", "Temas y tono"), ("medios", "Medios"), ("actores", "Actores"), ("detalle", "Detalle")]
@@ -421,7 +421,7 @@ BLOQUES = [
     ("Listas fijas", "Tipo de medio (config/tipos_medio.json) y actores (config/actores.json): se definen antes de ver resultados. "
      "Lugar: municipio o departamento del título (DIVIPOLA). Comunicado recogido: otro medio publica en 8 días un título con "
      "buena parte de las mismas palabras."),
-    ("Cifras verificadas", "Cada actualización recalcula por otro camino las cifras del tablero y del resumen, y revisa enlaces "
+    ("Cifras verificadas", "Cada actualización recalcula por otro camino las cifras del tablero, y revisa enlaces "
      "repetidos y dominios propios mal contados (VERIFICACION_CIFRAS.md). Si algo no cuadra, la actualización se detiene."),
 ]
 for i, (tt, cuerpo) in enumerate(BLOQUES):
@@ -447,13 +447,8 @@ def dispersion(p, x, y, w, h, detalle, eje_x, eje_y, titulo_txt, filtros=None):
 
 SUMA = lambda t, c: {"Aggregation": {"Expression": col(t, c), "Function": 0}}  # noqa: E731
 
-# ---- Resumen
-g1 = nueva("resumen", 0, "Lo esencial en una mirada.",
-           "Los puntos se escriben solos con cada actualización, a partir de los mismos datos del tablero. También salen como "
-           "página para enviar por correo (salidas/resumen_gerencia_*.html).", ["periodo"])
-for i, (m, et) in enumerate([("Menciones", "Menciones en otros medios"), ("Negativo o mixto (con base)", "Negativo o mixto"),
-                             ("Menciones 24 h", "Menciones últimas 24 h"), ("Semanas con alerta", "Semanas con alerta")]):
-    tarjeta(g1, X0 + i * 282, 142, 272, med(m), et)
+# El resumen en texto se quitó el 04/12/2026 por decisión del usuario: las cifras y gráficas ya lo dicen, y un texto que se
+# escribe solo podía un día no cuadrar con los datos.
 
 # ---- Últimas 24 horas: lo del día (el tablero se actualiza a las 6:00, 12:00 y 18:00)
 gh = nueva("hoy", 0, "¿Qué salió en las últimas 24 horas?",
@@ -473,12 +468,6 @@ tabla(gh, X0, 540, W, 170, [(col("Historias", "Historia"), "Historia", 560), (me
                             (col("Historias", "Medio que abrió"), "La abrió", 150), (med("Primera mención"), "Desde", 75),
                             (col("Historias", "Crece hoy"), "Crece", 55)],
       "Historias con notas en las últimas 24 horas", orden=(med("Medios que mencionan"), "Descending"), filtros=SOLO_24)
-t_res = tabla(g1, X0, 230, W, 480, [(col("Resumen", "Punto"), "Punto", 170), (col("Resumen", "Qué dicen los datos"), "Qué dicen los datos", 900)],
-              "Resumen automático para la gerencia", orden=(col("Resumen", "Punto"), "Ascending"))
-for v in g1.visuales:
-    if v["name"] == t_res:
-        v["visual"]["objects"]["values"][0]["properties"]["fontSize"] = L("11D")
-        v["visual"]["objects"]["columnHeaders"][0]["properties"]["fontSize"] = L("11D")
 
 # ---- Termómetro
 g2 = nueva("termometro", 0, "¿Cómo va la cobertura semana a semana?",
@@ -582,7 +571,7 @@ tabla(c1, X0, 440, W, 270, [(col("Comunicados", "Fecha"), "Fecha", 70), (col("Co
                             (col("Comunicados", "Medios (ejemplos)"), "Quién lo recogió", 360), (col("Comunicados", "Enlace"), "Enlace", 50)],
       "Comunicados y quién los recogió", orden=(SUMA("Comunicados", "Medios que lo recogen"), "Descending"))
 
-paginas = [g1, gh, g2, g3, g4, p1, p2, s1, p3, p4, p5, pa, p6, p7, t1, c1, p8, p9, p10]
+paginas = [gh, g2, g3, g4, p1, p2, s1, p3, p4, p5, pa, p6, p7, t1, c1, p8, p9, p10]
 escribir_reporte(str(REPORTE), paginas)
 
 # Como en el ICBF: todas las páginas menos la primera ocultas en la barra de Power BI; se navega con botones y el navegador.

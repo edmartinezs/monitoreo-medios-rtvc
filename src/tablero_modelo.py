@@ -61,7 +61,6 @@ TABLAS = {
                                         ("recogidas", "Notas que lo recogen", "int"), ("medios", "Medios que lo recogen", "int"),
                                         ("ejemplos", "Medios (ejemplos)", "text"), ("recogido", "Recogido", "text")]),
     "Roles": ("roles.csv", [("rol", "Rol", "text"), ("orden", "Orden", "int")]),
-    "Resumen": ("resumen.csv", [("orden", "Orden", "int"), ("titulo", "Punto", "text"), ("texto", "Qué dicen los datos", "text")]),
     "Fechas": ("fechas.csv", [("fecha", "Fecha", "date"), ("mes", "Mes", "text"), ("orden_mes", "Orden mes", "int"),
                               ("semana", "Semana", "text"), ("orden_semana", "Orden semana", "int")]),
     "Temas": ("temas.csv", [("tema", "Tema", "text"), ("orden", "Orden", "int")]),
@@ -76,11 +75,11 @@ TABLAS = {
 }
 ORDEN = {("Fechas", "Mes"): "Orden mes", ("Fechas", "Semana"): "Orden semana", ("Temas", "Tema"): "Orden",
          ("Tonos", "Tono"): "Orden", ("Semanas", "Semana del termómetro"): "Orden", ("Roles", "Rol"): "Orden",
-         ("Historias", "Duración"): "Orden duración", ("Resumen", "Punto"): "Orden"}
+         ("Historias", "Duración"): "Orden duración"}
 OCULTAS = {("Notas", "Id nota"), ("Marcas", "Id nota"), ("Actores", "Id nota"), ("Fechas", "Orden mes"), ("Fechas", "Orden semana"),
            ("Temas", "Orden"), ("Tonos", "Orden"), ("Tonos", "Color"), ("Notas", "Tema"), ("Notas", "Tono"),
            ("Notas", "Fecha"), ("Historias", "Id historia"), ("Semanas", "Orden"), ("Roles", "Orden"),
-           ("Historias", "Orden duración"), ("Resumen", "Orden"), ("Notas", "Rol"), ("Pares", "Fecha"), ("Comunicados", "Fecha")}
+           ("Historias", "Orden duración"), ("Notas", "Rol"), ("Pares", "Fecha"), ("Comunicados", "Fecha")}
 RELACIONES = [  # (desde tabla, columna, hacia tabla, columna, ambas direcciones)
     ("Notas", "Fecha", "Fechas", "Fecha", False),
     ("Notas", "Tema", "Temas", "Tema", False),

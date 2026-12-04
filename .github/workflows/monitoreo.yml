@@ -1,5 +1,5 @@
 # Monitoreo de medios RTVC: corrida completa 3 veces al día (6:00, 12:00 y 18:00 hora de Colombia, UTC-5).
-# Captura -> limpieza -> tema y tono -> historias -> boletín -> datos del tablero -> resumen -> verificación de cifras.
+# Captura -> limpieza -> tema y tono -> historias -> boletín -> datos del tablero -> verificación de cifras.
 # Lo capturado (data/crudo, captura_log) se guarda siempre; el resto solo si la verificación de cifras pasa.
 name: Monitoreo RTVC
 

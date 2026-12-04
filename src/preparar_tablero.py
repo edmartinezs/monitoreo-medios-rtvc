@@ -13,7 +13,7 @@ Lee data/notas.csv, data/historias.csv, data/captura_log.csv y data/crudo/pares_
                      alertas por departamento del ICBF
   pares.csv          menciones de otros medios públicos y de RTVC (búsquedas de la entidad), con el mismo método
   fechas.csv, temas.csv, tonos.csv, roles.csv, captura.csv, corte.csv
-Solo notas desde INICIO. Orden de corrida: ... -> historias.py -> preparar_tablero.py -> resumen.py
+Solo notas desde INICIO. Orden de corrida: ... -> historias.py -> preparar_tablero.py -> verificar_cifras.py
 """
 import csv
 import json

@@ -1,16 +1,16 @@
 # -*- coding: utf-8 -*-
 """
-verificar_cifras.py - Recalcula por otro camino las cifras que muestra el tablero y el resumen para la gerencia,
+verificar_cifras.py - Recalcula por otro camino las cifras que muestra el tablero,
 y las compara. Si una cifra no cuadra, sale con error (código 1) y lo dice.
 
-Camino A: lo que se le entrega a Power BI (tablero/datos/*.csv) y el texto de resumen.csv.
+Camino A: lo que se le entrega a Power BI (tablero/datos/*.csv).
 Camino B: se cuentan de nuevo desde data/notas.csv y data/historias.csv (salida de limpiar/clasificar/historias),
           con código escrito aparte, sin importar preparar_tablero.py.
 Además revisa la calidad: enlaces repetidos, notas de dominios propios contadas como de otros medios, fechas fuera
 del periodo y notas sin historia.
 
 Salida: VERIFICACION_CIFRAS.md (se reescribe en cada corrida).
-Orden de corrida: ... -> preparar_tablero.py -> resumen.py -> verificar_cifras.py
+Orden de corrida: ... -> preparar_tablero.py -> verificar_cifras.py
 """
 import csv
 import json
@@ -39,7 +39,6 @@ def main():
     pro_a = [n for n in notas_a if n["tipo"] == "Medios de RTVC"]
     hist_a = leer(D / "historias.csv")
     sem_a = leer(D / "semanas.csv")
-    resumen = " ".join(r["texto"] for r in leer(D / "resumen.csv"))
     corte = max(date.fromisoformat(n["fecha"][:10]) for n in ter_b + pro_b)
 
     filas = []   # (cifra, tablero, recalculada, dónde se ve)
@@ -47,8 +46,6 @@ def main():
     def comparar(cifra, a, b, donde):
         filas.append((cifra, a, b, donde))
 
-    def en_resumen(cifra, texto):
-        filas.append((cifra, "en el texto" if texto in resumen else "NO está", "«" + texto + "»", "Resumen para la gerencia"))
 
     # --- volumen y tono
     comparar("Menciones en otros medios (desde 01/08)", len(ter_a), len(ter_b), "Panorama, tarjeta Menciones")
@@ -155,18 +152,6 @@ def main():
     comparar("Marcas por encima de lo normal (14 días)", sum(a["alerta"] == "Por encima de lo normal" for a in al_a), arriba, "Termómetro")
     comparar("Marcas en la tabla de alertas", len(al_a), len(fechas_m), "Termómetro")
 
-    # --- que el resumen diga lo mismo
-    ini7 = corte - timedelta(days=6)
-    t7 = [n for n in ter_b if date.fromisoformat(n["fecha"][:10]) >= ini7]
-    en_resumen("Menciones de los últimos 7 días", f"{len(t7)} menciones en {len({n['medio'] for n in t7})} medios")
-    pct = round(100 * neg_den / len(neg_b))
-    en_resumen("Negativas desde 01/08 y parte que nace de denuncias", f"De {len(neg_b)} menciones negativas o mixtas desde el 01/08, {neg_den} ({pct} %)")
-    en_resumen("Semanas con alerta", f"hubo {len(alertas)} semanas fuera de lo normal")
-    en_resumen("Peso de Bogotá en la agenda propia", f"{round(100 * bog_b / len(ubic_b))} % son de Bogotá")
-    if com_b:
-        en_resumen("Comunicados recogidos", f"De {len(com_b)} comunicados de rtvc.gov.co, {rec_b} ({round(100 * rec_b / len(com_b))} %)")
-    en_resumen("Eco de lo propio", f"{len(eco)} de esas historias aparecen también en otros medios, y en {len(primero)} RTVC publicó primero")
-
     # --- calidad
     cfg = json.loads((RAIZ / "config" / "consultas.json").read_text(encoding="utf-8"))
     propios = tuple(cfg["medios_propios"]["dominios"])
@@ -186,7 +171,7 @@ def main():
     ult_par = max((p["fecha"] for p in pares if p["canal"] != "RTVC"), default="-")
     c = Counter(p["canal"] for p in pares)
 
-    malas = [f for f in filas if str(f[1]) != str(f[2]) and not (f[3] == "Resumen para la gerencia" and f[1] == "en el texto")]
+    malas = [f for f in filas if str(f[1]) != str(f[2])]
     lineas = [
         "# Verificación de cifras del tablero",
         "",
@@ -201,7 +186,7 @@ def main():
         "|---|---|---|---|---|",
     ]
     for cifra, a, b, donde in filas:
-        ok = (a == "en el texto") if donde == "Resumen para la gerencia" else str(a) == str(b)
+        ok = str(a) == str(b)
         lineas.append(f"| {cifra} | {a} | {b} | {donde} | {'Sí' if ok else '**No**'} |")
     lineas += ["", "## Controles de calidad", "", "| Control | Resultado |", "|---|---|"]
     lineas += [f"| {k} | {v} |" for k, v in calidad]
