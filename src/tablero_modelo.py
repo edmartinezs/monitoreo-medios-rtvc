@@ -52,6 +52,9 @@ TABLAS = {
         ("medios", "Medios semana", "int"), ("historia_clave", "Historia que más pesó", "text"),
         ("medios_historia_clave", "Medios de la historia clave", "int"), ("alerta", "Alerta", "text"),
         ("motivo_alerta", "Motivo de la alerta", "text")]),
+    "AlertasMarca": ("alertas_marca.csv", [("marca", "Marca con alerta", "text"), ("recientes", "Últimos 14 días", "int"),
+                                           ("esperados", "Esperado en 14 días", "num1"), ("negativas_recientes", "Negativas o mixtas (14 días)", "int"),
+                                           ("alerta", "Estado de la marca", "text")]),
     "Pares": ("pares.csv", [("canal", "Canal", "text"), ("fecha", "Fecha", "date"), ("titulo", "Título", "text"),
                             ("medio", "Medio", "text"), ("tema", "Tema", "text"), ("tono", "Tono", "text")]),
     "Comunicados": ("comunicados.csv", [("fecha", "Fecha", "date"), ("titulo", "Comunicado", "text"), ("enlace", "Enlace", "url"),
@@ -89,10 +92,10 @@ RELACIONES = [  # (desde tabla, columna, hacia tabla, columna, ambas direcciones
     ("Marcas", "Id nota", "Notas", "Id nota", True),   # el filtro de marca baja a las notas
     ("Actores", "Id nota", "Notas", "Id nota", True),  # el filtro de actor baja a las notas
 ]
-M_TIPO = {"lat": "type number", "lon": "type number", "date": "type date", "int": "Int64.Type", "num": "type number", "pct": "type number", "num2": "type number"}
-TMDL_TIPO = {"lat": "double", "lon": "double", "date": "dateTime", "int": "int64", "num": "double", "pct": "double", "text": "string", "url": "string",
+M_TIPO = {"num1": "type number", "lat": "type number", "lon": "type number", "date": "type date", "int": "Int64.Type", "num": "type number", "pct": "type number", "num2": "type number"}
+TMDL_TIPO = {"num1": "double", "lat": "double", "lon": "double", "date": "dateTime", "int": "int64", "num": "double", "pct": "double", "text": "string", "url": "string",
              "num2": "double"}
-FORMATO = {"date": "dd/mm/yyyy", "num": "#,0", "pct": "0%", "int": "#,0", "num2": "0.00"}
+FORMATO = {"num1": "0.0", "date": "dd/mm/yyyy", "num": "#,0", "pct": "0%", "int": "#,0", "num2": "0.00"}
 
 TER = 'Notas[Tipo] = "Otros medios"'
 PRO = 'Notas[Tipo] = "Medios de RTVC"'
@@ -144,6 +147,12 @@ MEDIDAS = [  # (nombre, DAX, formato)
     ("Días hasta 3 medios (mediana)", "MEDIAN(Historias[Días hasta 3 medios])", "0"),
     ("Actores nombrados", f"CALCULATE(DISTINCTCOUNT(Actores[Actor]), {TER})", "#,0"),
     ("Menciones con algún actor", f"CALCULATE(DISTINCTCOUNT(Actores[Id nota]), {TER})", "#,0"),
+    # títulos que dicen qué quedó por fuera (como el ICBF)
+    ("Título tipo de medio",
+     '"Menciones por tipo de medio (" & FORMAT(DIVIDE(CALCULATE([Menciones], Notas[Tipo de medio] = "Sin clasificar"), [Menciones]), "0%") & " sin clasificar)"', None),
+    ("Título territorio",
+     '"Por departamento, 10 principales (" & FORMAT(DIVIDE([Publicaciones propias] - [Publicaciones con lugar], [Publicaciones propias]), "0%") & " de lo propio no nombra lugar)"', None),
+    ("Marcas por encima de lo normal", 'CALCULATE(COUNTROWS(AlertasMarca), AlertasMarca[Estado de la marca] = "Por encima de lo normal")', "#,0"),
     ("Negativas que nacen de denuncias", 'CALCULATE([Menciones negativas o mixtas], Notas[Nace de denuncia] = "Sí")', "#,0"),
     ("Porcentaje de negativas que nacen de denuncias", "DIVIDE([Negativas que nacen de denuncias], [Menciones negativas o mixtas])", "0%"),
     ("Menciones como servicio", 'CALCULATE([Menciones], Notas[Rol] = "Servicio")', "#,0"),

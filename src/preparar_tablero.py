@@ -9,6 +9,8 @@ Lee data/notas.csv, data/historias.csv, data/captura_log.csv y data/crudo/pares_
   historias.csv      una fila por historia con notas en el periodo: medios, duración, si sigue activa, origen
   notas_actores.csv  una fila por nota y actor nombrado en el título (config/actores.json)
   semanas.csv        termómetro semanal: menciones, % negativo (solo con base suficiente), historia que más pesó y alerta
+  alertas_marca.csv  por marca: menciones de los últimos 14 días frente a lo esperado (8 quincenas anteriores), como las
+                     alertas por departamento del ICBF
   pares.csv          menciones de otros medios públicos y de RTVC (búsquedas de la entidad), con el mismo método
   fechas.csv, temas.csv, tonos.csv, roles.csv, captura.csv, corte.csv
 Solo notas desde INICIO. Orden de corrida: ... -> historias.py -> preparar_tablero.py -> resumen.py
@@ -138,6 +140,16 @@ def main():
     notas = sorted([n for n in periodo if n["tipo_fuente"] in TIPO], key=lambda n: n["fecha"])
     corte = max(date.fromisoformat(n["fecha"][:10]) for n in notas)
 
+    # un nombre por medio (como el ICBF): «Cápsulas de Carreño» y «Capsulas de Carreño» son el mismo dominio
+    nombres = defaultdict(Counter)
+    for n in notas:
+        if n["dominio"]:
+            nombres[n["dominio"].lower().removeprefix("www.")][n["medio"]] += 1
+    for n in notas:
+        d = n["dominio"].lower().removeprefix("www.")
+        if d in nombres:
+            n["medio"] = nombres[d].most_common(1)[0][0]
+
     # historias que nacieron de una denuncia de la propia entidad (alguna nota con rol Denunciante)
     por_h = defaultdict(list)
     for n in notas:
@@ -246,6 +258,32 @@ def main():
         previas.append(len(g))
         s += timedelta(days=7)
 
+    # ---- alertas por marca: últimos 14 días frente a las 8 quincenas anteriores (como las alertas por departamento del ICBF)
+    alertas_m = []
+    por_marca = defaultdict(list)
+    for f in ter:
+        for m in f["marcas"].split("; "):
+            if m and m not in ("Programas", "Comunicados"):   # son formas de captura (desde 26/11), no marcas: alerta falsa
+                por_marca[m].append(date.fromisoformat(f["fecha"]))
+    neg_marca = Counter(m for f in ter if f["tono"] in ("Negativo", "Mixto") and (corte - date.fromisoformat(f["fecha"])).days < 14
+                        for m in f["marcas"].split("; ") if m)
+    for m, fechas_m in sorted(por_marca.items()):
+        quincenas = [sum(0 <= (corte - d).days - 14 * k < 14 for d in fechas_m) for k in range(9)]
+        recientes, previas_q = quincenas[0], [q for k, q in enumerate(quincenas[1:], 1)
+                                              if corte - timedelta(days=14 * k + 13) >= date.fromisoformat(INICIO)]
+        esperado = statistics.mean(previas_q) if previas_q else 0
+        desv = statistics.pstdev(previas_q) if len(previas_q) > 1 else 0
+        if len(previas_q) < 3:
+            estado = "Sin base"
+        elif recientes >= 5 and recientes > esperado + 1.5 * max(desv, 1):
+            estado = "Por encima de lo normal"
+        elif esperado >= 5 and recientes < esperado - 1.5 * max(desv, 1):
+            estado = "Por debajo de lo normal"
+        else:
+            estado = "Normal"
+        alertas_m.append({"marca": m, "recientes": recientes, "esperados": round(esperado, 1),
+                          "negativas_recientes": neg_marca[m], "alerta": estado})
+
     # ---- comparación con otros medios públicos (mismo método: Google News, sin dominios propios, mismas reglas)
     pares, descartes_pares = [], Counter()
     hasta_pares = "0000"
@@ -282,8 +320,12 @@ def main():
 
     # ---- dimensiones, captura y corte
     fechas, d = [], date.fromisoformat(INICIO)
+    fin_de_mes = (corte.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
     while d <= corte:
-        fechas.append({"fecha": d.isoformat(), "mes": f"{MESES[d.month]} {d.year}", "orden_mes": d.year * 100 + d.month,
+        # el mes del corte, si no ha terminado, se marca: con 4 días parece una caída al lado de meses de 30 (lección del ICBF)
+        en_curso = (d.year, d.month) == (corte.year, corte.month) and corte < fin_de_mes
+        fechas.append({"fecha": d.isoformat(), "mes": f"{MESES[d.month]} {d.year}" + (" (en curso)" if en_curso else ""),
+                       "orden_mes": d.year * 100 + d.month,
                        "semana": f"Sem. {lunes(d):%d/%m}", "orden_semana": lunes(d).strftime("%Y%m%d")})
         d += timedelta(days=1)
     rj = json.loads((RAIZ / "config" / "temas_tono.json").read_text(encoding="utf-8"))
@@ -304,6 +346,7 @@ def main():
     escribir("notas_actores.csv", actores_f, ["id_nota", "actor", "grupo"])
     escribir("historias.csv", historias, list(historias[0]))
     escribir("semanas.csv", semanas, list(semanas[0]))
+    escribir("alertas_marca.csv", alertas_m, ["marca", "recientes", "esperados", "negativas_recientes", "alerta"])
     escribir("pares.csv", pares, ["canal", "fecha", "titulo", "medio", "tema", "tono"])
     escribir("fechas.csv", fechas, list(fechas[0]))
     escribir("temas.csv", temas, ["tema", "orden"])

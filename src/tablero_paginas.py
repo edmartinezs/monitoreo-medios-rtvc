@@ -127,7 +127,9 @@ def tarjeta(p, x, y, w, medida, etiqueta, h=78):
 
 
 def vco_grafico(titulo_txt):
-    return {"title": [{"properties": {"show": L("true"), "text": L("'" + titulo_txt.replace("'", "''") + "'")}}],
+    """titulo_txt: texto fijo, o una medida (dict) para un título que cambia con los datos."""
+    texto_t = {"expr": titulo_txt} if isinstance(titulo_txt, dict) else L("'" + titulo_txt.replace("'", "''") + "'")
+    return {"title": [{"properties": {"show": L("true"), "text": texto_t}}],
             "dropShadow": [{"properties": {"show": L("true"), "position": L("'Inner'"), "color": C(P["sombra"])}}]}
 
 
@@ -205,6 +207,19 @@ def agregar(p, tipo, x, y, w, h, q, **kw):
     return nombre
 
 
+def top_n(nombre, tabla_, campo, medida, n=10):
+    """Filtro «N principales» por una medida (como el ICBF): evita la barra de desplazamiento en gráficos largos."""
+    c = {"Column": {"Expression": {"SourceRef": {"Source": "b"}}, "Property": campo}}
+    sub = {"Version": 2, "From": [{"Name": "b", "Entity": tabla_, "Type": 0}, {"Name": "m", "Entity": "Medidas", "Type": 0}],
+           "Select": [{**c, "Name": "field"}],
+           "OrderBy": [{"Direction": 2, "Expression": {"Measure": {"Expression": {"SourceRef": {"Source": "m"}}, "Property": medida}}}],
+           "Top": n}
+    return [{"name": nombre, "field": col(tabla_, campo), "type": "TopN",
+             "filter": {"Version": 2, "From": [{"Name": "subquery", "Expression": {"Subquery": {"Query": sub}}, "Type": 2},
+                                               {"Name": "b", "Entity": tabla_, "Type": 0}],
+                        "Where": [{"Condition": {"In": {"Expressions": [c], "Table": {"SourceRef": {"Source": "subquery"}}}}}]}}]
+
+
 def filtro_visual(nombre, tabla_, columna, valores):
     return [{"name": nombre, "field": col(tabla_, columna), "type": "Categorical",
              "filter": filtro_valores(tabla_, columna, valores)}]
@@ -274,7 +289,8 @@ for i, (m, et) in enumerate([("Menciones", "Menciones"), ("Medios que mencionan"
     tarjeta(p1, X0 + i * 226, 142, 216, med(m), et)
 barras_series(p1, "columnChart", X0, 230, 560, 232, col("Fechas", "Semana"), col("Tonos", "Tono"), med("Menciones"),
               "Menciones por semana y tono", TONOS, etiquetas=False)
-barras(p1, "clusteredBarChart", 720, 230, 550, 232, col("Notas", "Medio"), med("Menciones"), "Medios que más mencionan a RTVC")
+barras(p1, "clusteredBarChart", 720, 230, 550, 232, col("Notas", "Medio"), med("Menciones"), "Medios que más mencionan a RTVC (10 principales)",
+       filtros=top_n("t10p", "Notas", "Medio", "Menciones"))
 tabla(p1, X0, 472, 740, 238, [(col("Historias", "Historia"), "Historia", 380), (med("Primera mención"), "Primera", 70),
                               (col("Historias", "Tono de la historia"), "Tono", 70), (med("Menciones"), "Menciones", 70),
                               (med("Medios que mencionan"), "Medios", 60)],
@@ -313,9 +329,9 @@ matriz(p4, 720, 432, 550, 278, [col("Temas", "Tema")], [col("Fechas", "Mes")], m
 p5 = nueva("medios", 1, "¿Quién habla de RTVC y quién abre las historias?",
            "Tipo de medio: lista fija (config/tipos_medio.json), sin cifras de audiencia. «Abre» la historia el primer medio que no es "
            "de RTVC en publicarla (por fecha; si fueron varios el mismo día, «Varios el mismo día»).", [MARCA, TEMA, "periodo"])
-barras(p5, "clusteredBarChart", X0, 142, 360, 220, col("Notas", "Tipo de medio"), med("Menciones"), "Menciones por tipo de medio")
+barras(p5, "clusteredBarChart", X0, 142, 360, 220, col("Notas", "Tipo de medio"), med("Menciones"), med("Título tipo de medio"))
 barras(p5, "clusteredBarChart", X0, 372, 360, 338, col("Historias", "Medio que abrió"), med("Historias de 3 o más medios"),
-       "Quién abre las historias que llegan a 3 o más medios")
+       "Quién abre las historias de 3+ medios (10 principales)", filtros=top_n("t10a", "Historias", "Medio que abrió", "Historias de 3 o más medios"))
 tabla(p5, 520, 142, 750, 568, [(col("Notas", "Medio"), "Medio", 190), (col("Notas", "Tipo de medio"), "Tipo", 130),
                                (col("Notas", "País del medio"), "País", 80),
                                (med("Menciones"), "Menciones", 75), (med("Historias con menciones"), "Historias", 70),
@@ -326,7 +342,8 @@ tabla(p5, 520, 142, 750, 568, [(col("Notas", "Medio"), "Medio", 190), (col("Nota
 pa = nueva("actores", 1, "¿Quién aparece en los titulares sobre RTVC?",
            "Lista fija de directivos, autoridades, políticos e instituciones (config/actores.json), igual para cualquier gobierno. "
            "Contar a un actor no dice si es fuente, crítico o señalado: hay que leer los títulos.", [MARCA, TEMA, "periodo"])
-barras(pa, "clusteredBarChart", X0, 142, 420, 568, col("Actores", "Actor"), med("Menciones"), "Menciones que nombran a cada actor")
+barras(pa, "clusteredBarChart", X0, 142, 420, 568, col("Actores", "Actor"), med("Menciones"), "Menciones que nombran a cada actor (15 principales)",
+       filtros=top_n("t15x", "Actores", "Actor", "Menciones", 15))
 matriz(pa, 580, 142, 690, 250, [col("Actores", "Grupo de actor")], [col("Fechas", "Mes")], med("Menciones"), "Menciones por grupo y mes")
 tabla(pa, 580, 402, 690, 308, [(col("Fechas", "Fecha"), "Fecha", 70), (col("Actores", "Actor"), "Actor", 120),
                                (col("Notas", "Medio"), "Medio", 110), (col("Notas", "Título"), "Título", 330),
@@ -466,12 +483,16 @@ for v in g1.visuales:
 # ---- Termómetro
 g2 = nueva("termometro", 0, "¿Cómo va la cobertura semana a semana?",
            "% negativo o mixto solo en semanas con 15 menciones o más (con menos, un par de notas mueve mucho el porcentaje). "
-           "Alerta si el volumen o el tono negativo se salen de lo normal; la tabla dice qué historia la explica. "
+           "Alerta si el volumen o el tono negativo se salen de lo normal; la tabla dice qué historia la explica. Por marca: "
+           "lo esperado es el promedio de las 8 quincenas anteriores. "
            "Desde el 26/11/2026 hay más fuentes: parte del aumento es por método.", [])
 linea(g2, X0, 142, 560, 250, col("Semanas", "Semana del termómetro"), SUMA("Semanas", "Porcentaje negativo semana"),
       "% negativo o mixto por semana (semanas con 15+ menciones)")
-barras(g2, "columnChart", 720, 142, 550, 250, col("Semanas", "Semana del termómetro"), SUMA("Semanas", "Menciones semana"),
-       "Menciones por semana", orden=False)
+tabla(g2, 720, 142, 550, 250, [(col("AlertasMarca", "Marca con alerta"), "Marca", 130), (SUMA("AlertasMarca", "Últimos 14 días"), "Últimos 14 días", 85),
+                               ({"Aggregation": {"Expression": col("AlertasMarca", "Esperado en 14 días"), "Function": 0}}, "Esperado", 70),
+                               (SUMA("AlertasMarca", "Negativas o mixtas (14 días)"), "Negativas o mixtas", 85),
+                               (col("AlertasMarca", "Estado de la marca"), "Estado", 140)],
+      "Alertas por marca: últimos 14 días frente a lo esperado", orden=(SUMA("AlertasMarca", "Últimos 14 días"), "Descending"))
 tabla(g2, X0, 402, W, 308, [(col("Semanas", "Semana del termómetro"), "Semana", 80), (SUMA("Semanas", "Menciones semana"), "Menciones", 70),
                             (SUMA("Semanas", "Porcentaje negativo semana"), "% negativo", 70),
                             (col("Semanas", "Alerta"), "Alerta", 55),
@@ -542,7 +563,7 @@ agregar(t1, "map", X0, 230, 560, 480, q_mapa, objects={"legend": [{"properties":
         "dataPoint": [{"properties": {"fill": C(P["acento"])}}]},
         vco=vco_grafico("Publicaciones propias por lugar (el tamaño indica cuántas)"), filtros=SIN_UBICAR)
 barras(t1, "clusteredBarChart", 720, 230, 270, 480, col("Notas", "Departamento"), med("Publicaciones propias"),
-       "Por departamento", color_barra=P["acento"], filtros=SIN_UBICAR)
+       med("Título territorio"), color_barra=P["acento"], filtros=SIN_UBICAR + top_n("t10d", "Notas", "Departamento", "Publicaciones propias"))
 tabla(t1, 1000, 230, 270, 480, [(col("Notas", "Lugar"), "Lugar", 150), (med("Publicaciones propias"), "Publicaciones", 70)],
       "Lugares nombrados", orden=(med("Publicaciones propias"), "Descending"), filtros=SIN_UBICAR)
 

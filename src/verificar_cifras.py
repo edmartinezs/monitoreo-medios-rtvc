@@ -53,8 +53,9 @@ def main():
     # --- volumen y tono
     comparar("Menciones en otros medios (desde 01/08)", len(ter_a), len(ter_b), "Panorama, tarjeta Menciones")
     comparar("Publicaciones propias", len(pro_a), len(pro_b), "Lo que publica RTVC")
-    comparar("Medios distintos que mencionan", len({n["medio"] for n in ter_a}), len({n["medio"] for n in ter_b}),
-             "Panorama, tarjeta Medios")
+    # un medio por dominio (sin dominio, por nombre), contado aparte
+    comparar("Medios distintos que mencionan", len({n["medio"] for n in ter_a}),
+             len({(n["dominio"].lower().removeprefix("www.") or n["medio"]) for n in ter_b}), "Panorama, tarjeta Medios")
     neg_b = [n for n in ter_b if n["tono"] in ("negativo", "mixto")]
     pos_b = [n for n in ter_b if n["tono"] == "positivo"]
     comparar("Menciones negativas o mixtas", sum(n["tono"] in ("Negativo", "Mixto") for n in ter_a), len(neg_b), "Panorama, Tono")
@@ -137,6 +138,22 @@ def main():
     rec_b = sum(int(c["medios"]) > 0 for c in com_b)
     comparar("Comunicados buscados", len(com_a), len(com_b), "Comunicados")
     comparar("Comunicados recogidos por otros medios", sum(c["recogido"] == "Sí" for c in com_a), rec_b, "Comunicados")
+
+    # --- alertas por marca, con la regla escrita de nuevo (14 días frente a las 8 quincenas anteriores)
+    al_a = leer(D / "alertas_marca.csv")
+    fechas_m = defaultdict(list)
+    for n in ter_a:
+        for m in n["marcas"].split("; "):
+            if m and m not in ("Programas", "Comunicados"):
+                fechas_m[m].append((corte - date.fromisoformat(n["fecha"])).days)
+    arriba = 0
+    for m, dias in fechas_m.items():
+        q = [sum(14 * k <= x < 14 * (k + 1) for x in dias) for k in range(9)]
+        prev = [q[k] for k in range(1, 9) if corte - timedelta(days=14 * k + 13) >= date.fromisoformat(INICIO)]
+        if len(prev) >= 3 and q[0] >= 5 and q[0] > statistics.mean(prev) + 1.5 * max(statistics.pstdev(prev), 1):
+            arriba += 1
+    comparar("Marcas por encima de lo normal (14 días)", sum(a["alerta"] == "Por encima de lo normal" for a in al_a), arriba, "Termómetro")
+    comparar("Marcas en la tabla de alertas", len(al_a), len(fechas_m), "Termómetro")
 
     # --- que el resumen diga lo mismo
     ini7 = corte - timedelta(days=6)
