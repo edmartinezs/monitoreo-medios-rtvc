@@ -1,24 +1,24 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvcnoticias.com,RTVC Noticias,Colombia,propio,625,1
-rtvc.es,Radio Televisión Canaria,España,homonimo,484,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,625,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,499,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,416,1
-senalcolombia.tv,Señal Colombia,Colombia,propio,228,1
-radionica.rocks,Radionica,Colombia,propio,218,2
-rtvc.gov.co,www.rtvc.gov.co,Colombia,propio,79,2
-infobae.com,Infobae,Mixto,tercero,70,1
+senalcolombia.tv,Señal Colombia,Sin dato,propio,228,1
+radionica.rocks,Radionica,Sin dato,propio,218,2
+rtvc.gov.co,www.rtvc.gov.co,Colombia,propio,81,2
+infobae.com,Infobae,Sin dato,tercero,71,1
 senalmemoria.co,Señal Memoria,Colombia,propio,59,1
-pulzo.com,Pulzo,Colombia,tercero,35,1
-eltiempo.com,El Tiempo,Colombia,tercero,27,1
-semana.com,Revista Semana,Colombia,tercero,24,1
+pulzo.com,Pulzo,Sin dato,tercero,35,1
+eltiempo.com,El Tiempo,Sin dato,tercero,27,1
+semana.com,Revista Semana,Sin dato,tercero,24,1
 canalinstitucional.tv,Canal Institucional,Sin dato,propio,22,1
 caracol.com.co,Caracol Radio,Colombia,tercero,18,1
 elnuevodia.com.co,El Nuevo Dia (Colombia),Colombia,tercero,16,1
-elespectador.com,El Espectador,Colombia,tercero,16,1
-lasillavacia.com,La Silla Vacía,Colombia,tercero,15,1
-cambiocolombia.com,CAMBIO Colombia,Colombia,tercero,15,1
-elcolombiano.com,El Colombiano,Colombia,tercero,14,1
+elespectador.com,El Espectador,Sin dato,tercero,16,1
+lasillavacia.com,La Silla Vacía,Sin dato,tercero,15,1
+cambiocolombia.com,CAMBIO Colombia,Sin dato,tercero,15,1
+elcolombiano.com,El Colombiano,Sin dato,tercero,14,1
 elpais.com.co,El País,Colombia,tercero,12,1
-minuto60.com,Minuto60,Colombia,tercero,10,1
+minuto60.com,Minuto60,Sin dato,tercero,10,1
 lafm.com.co,La FM,Colombia,tercero,10,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
 diariodelsur.com.co,Diario del Sur,Colombia,tercero,9,1
@@ -29,41 +29,43 @@ laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
 defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,6,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
-cablenoticias.com,cablenoticias,Colombia,tercero,4,1
+cablenoticias.com,cablenoticias,Sin dato,tercero,4,1
 elexpediente.co,El Expediente,Colombia,tercero,4,1
-facebook.com,Facebook,Mixto,tercero,4,1
+facebook.com,Facebook,Sin dato,tercero,4,1
 eldiario.es,elDiario.es,España,homonimo,4,1
 eje21.com.co,Eje21,Colombia,tercero,4,1
 capsulas.com.co,Cápsulas de Carreño,Colombia,tercero,4,2
-diariolalibertad.com,Diario La Libertad,Colombia,ruido,4,1
-kienyke.com,Kienyke,Colombia,tercero,4,1
-minuto30.com,Minuto30,Colombia,tercero,4,1
+diariolalibertad.com,Diario La Libertad,Sin dato,ruido,4,1
+kienyke.com,Kienyke,Sin dato,tercero,4,1
+minuto30.com,Minuto30,Sin dato,tercero,4,1
 canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
-bluradio.com,Blu Radio,Colombia,tercero,4,1
-colombia.com,Colombia.com,Colombia,tercero,4,1
+bluradio.com,Blu Radio,Sin dato,tercero,4,1
+colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
 elblogoferoz.com,Elblogoferoz,Sin dato,homonimo,3,1
 diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,3,1
-hsbnoticias.com,HSB Noticias,Colombia,tercero,3,1
-atlanticohoy.com,Atlántico Hoy,Exterior,homonimo,3,1
-telesurtv.net,teleSUR,Mixto,tercero,3,1
+hsbnoticias.com,HSB Noticias,Sin dato,tercero,3,1
+atlanticohoy.com,Atlántico Hoy,Sin dato,homonimo,3,1
+telesurtv.net,teleSUR,Sin dato,tercero,3,1
 bolavip.com,Bolavip Perú,Sin dato,ruido,3,2
 cwmas.com.co,CW+ Noticias,Colombia,tercero,3,1
-noticiascaracol.com,Noticias Caracol,Colombia,tercero,3,1
+noticiascaracol.com,Noticias Caracol,Sin dato,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 alpunto.com.co,Al Punto,Colombia,tercero,3,1
 canariasenpleno.com,Canarias en Pleno,Sin dato,homonimo,3,1
 revistaraya.com,Revista Raya,Sin dato,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
-elolfato.com,El Olfato,Colombia,tercero,2,1
-boyacaradio.com,Boyaca Radio,Colombia,tercero,2,1
-opanoticias.com,Opanoticias,Colombia,tercero,2,1
-vanguardia.com,Vanguardia,Colombia,tercero,2,1
+elcomentariodigital.com,www.elcomentariodigital.com,Sin dato,ruido,2,1
+lalinternaazul2.wordpress.com,La Linterna Azul,Sin dato,tercero,2,1
+elolfato.com,El Olfato,Sin dato,tercero,2,1
+boyacaradio.com,Boyaca Radio,Sin dato,tercero,2,1
+opanoticias.com,Opanoticias,Sin dato,tercero,2,1
+vanguardia.com,Vanguardia,Sin dato,tercero,2,1
 agenciapi.co,Agencia de Periodismo Investigativo,Colombia,tercero,2,1
 diarioportal.com,Portal Liberación,Sin dato,homonimo,2,1
 cronica.com.mx,La Crónica de Hoy,México,homonimo,2,1
 elpais.com,EL PAÍS,Sin dato,tercero,2,1
-elirreverenteibague.com,El Irreverente,Colombia,tercero,2,1
+elirreverenteibague.com,El Irreverente,Sin dato,tercero,2,1
 agenciademedioshoynoticias.com,Agencia de Medios Hoy Noticias,Sin dato,tercero,2,1
 canarias7.es,Canarias7,España,homonimo,2,1
 soachailustrada.com,Soacha Ilustrada,Sin dato,tercero,2,1
@@ -71,27 +73,29 @@ espanol.radio.cz,Radio Prague International,Sin dato,tercero,2,1
 leanotas.com,leanotas.com,Sin dato,tercero,2,1
 cybernews.com,Cybernews,Sin dato,tercero,2,1
 asuntoslegales.com.co,Asuntos Legales,Colombia,tercero,2,1
-diariodelnorte.net,Diario del Norte,Colombia,tercero,2,1
+diariodelnorte.net,Diario del Norte,Sin dato,tercero,2,1
 proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,2,1
 canaltrece.com.co,Canal Trece,Colombia,tercero,2,1
 elnuevosiglo.com.co,El Nuevo Siglo,Colombia,tercero,2,1
-zonacero.com,Zona Cero,Colombia,tercero,2,1
-lapatria.com,La Patria,Colombia,tercero,2,1
-perfil.com,Perfil,Exterior,homonimo,2,1
+zonacero.com,Zona Cero,Sin dato,tercero,2,1
+lapatria.com,La Patria,Sin dato,tercero,2,1
+perfil.com,Perfil,Sin dato,homonimo,2,1
 lanacion.com.co,La Nación.com.co,Colombia,tercero,2,1
 lavozdelanzarote.com,La Voz de Lanzarote,Sin dato,homonimo,2,1
-libertaddigital.com,Libertad Digital,Exterior,homonimo,2,1
+libertaddigital.com,Libertad Digital,Sin dato,homonimo,2,1
 forbes.co,Forbes Colombia,Colombia,tercero,2,1
 365scores.com,365Scores,Sin dato,tercero,2,1
 acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
-analisisurbano.org,Análisis Urbano,Colombia,tercero,1,1
+elinformador.com.co,"EL INFORMADOR - Santa Marta, Colombia",Colombia,tercero,1,1
+analisisurbano.org,Análisis Urbano,Sin dato,tercero,1,1
 maldita.es,Maldita.es,España,homonimo,1,1
 canal44.com,El Canal de las Noticias,Sin dato,ruido,1,1
 expresoqueretaro.com,Expreso Querétaro,Sin dato,ruido,1,1
 desopinion.com,Desopinión,Colombia,tercero,1,1
+laradio1029.com.ar,La Radio 102.9,Argentina,homonimo,1,1
 portaldecadiz.com,Portal de Cádiz,Sin dato,ruido,1,1
 qhuboibague.com,Q'hubo Ibagué,Colombia,tercero,1,1
 prensa.cba.gov.ar,Prensa Cba,Argentina,homonimo,1,1
@@ -101,22 +105,21 @@ universidadeshoy.com.ar,Universidades Hoy,Argentina,homonimo,1,1
 radioformula.com.mx,Radio Fórmula,México,homonimo,1,1
 eluniversal.com.mx,El Universal,México,homonimo,1,1
 imagenradio.com.mx,Imagen Radio,México,homonimo,1,1
-elcomentariodigital.com,www.elcomentariodigital.com,Sin dato,homonimo,1,1
 diarioelzondasj.com.ar,El Zonda,Argentina,homonimo,1,1
 pagina12.com.ar,Página|12,Argentina,homonimo,1,1
 canariasdiario.com,Canariasdiario.com,Sin dato,homonimo,1,1
 oem.com.mx,El Sol de México,México,homonimo,1,1
 neeo.es,Neeo,España,homonimo,1,1
-lu17.com,LA17,Exterior,homonimo,1,1
+lu17.com,LA17,Sin dato,tercero,1,1
 dosyahaber.com,Dosya Haber,Sin dato,tercero,1,1
 delsurdiario.com,Del Sur Diario,Sin dato,homonimo,1,1
 noticiasargentinas.com,Agencia Noticias Argentinas,Sin dato,homonimo,1,1
 puertodelacruz.com,PUERTODELACRUZ.COM,Sin dato,tercero,1,1
 eldoradoradio.cundinamarca.gov.co,El Dorado Radio 99.5 FM,Colombia,tercero,1,1
 alertaqronoticias.com,AlertaQro,Sin dato,ruido,1,1
-codiceinformativo.com,Códice Informativo,Exterior,homonimo,1,1
+codiceinformativo.com,Códice Informativo,Sin dato,ruido,1,1
 noticiasurbanas.com.ar,Noticias Urbanas,Argentina,homonimo,1,1
-eldiaonline.com,El Día de Gualeguaychú,Exterior,homonimo,1,1
+eldiaonline.com,El Día de Gualeguaychú,Sin dato,ruido,1,1
 canalsurpatagonia.cl,Canal Sur Patagonia,Chile,homonimo,1,1
 lavozdetandil.com.ar,La Voz de Tandil,Argentina,homonimo,1,1
 publimetro.co,Publimetro Colombia,Colombia,tercero,1,1
@@ -125,20 +128,20 @@ ewtnnews.com,EWTN News,Sin dato,tercero,1,1
 alternativacaribe.info,Alternativa Caribe,Sin dato,tercero,1,1
 cholilaonline.ar,» Cholila Online,Argentina,homonimo,1,1
 fundssociety.com,Funds Society,Sin dato,ruido,1,1
-noticiasdiaadia.com,Noticias Día a Día,Colombia,ruido,1,1
+noticiasdiaadia.com,Noticias Día a Día,Sin dato,ruido,1,1
 uniradioinforma.com,Uniradio Informa,Sin dato,ruido,1,1
 eldinero.com.do,Periódico elDinero,República Dominicana,homonimo,1,1
 masencarnacion.com,Más Encarnación,Sin dato,ruido,1,1
 debate.com.mx,Debate,México,homonimo,1,1
 crcom.gov.co,| Comisión de Regulación de Comunicaciones - CRC,Colombia,tercero,1,1
 radiomundial.com.ve,Yvke Mundial,Venezuela,homonimo,1,1
-periodismopublico.com,Periodismo Público,Colombia,tercero,1,1
-chicanoticias.com,Chica Noticias,Colombia,tercero,1,1
+periodismopublico.com,Periodismo Público,Sin dato,tercero,1,1
+chicanoticias.com,Chica Noticias,Sin dato,tercero,1,1
 eldiario.com.co,"El Diario - Noticias Pereira, Colombia y el Mundo",Colombia,tercero,1,1
-telemedellin.tv,Telemedellín,Colombia,tercero,1,1
-cronicadelquindio.com,Crónica del Quindio,Colombia,tercero,1,1
-diariocordoba.com,Diario Córdoba,Exterior,homonimo,1,1
-cibercuba.com,CiberCuba,Exterior,homonimo,1,1
+telemedellin.tv,Telemedellín,Sin dato,tercero,1,1
+cronicadelquindio.com,Crónica del Quindio,Sin dato,tercero,1,1
+diariocordoba.com,Diario Córdoba,Sin dato,tercero,1,1
+cibercuba.com,CiberCuba,Sin dato,ruido,1,1
 regionmardelplata.com,Región Mar del Plata,Sin dato,ruido,1,1
 eldeportivo.com.co,El Deportivo,Colombia,tercero,1,1
 riodoce.mx,Ríodoce,México,homonimo,1,1
@@ -148,32 +151,31 @@ teleantioquia.co,Teleantioquia,Colombia,tercero,1,1
 vamosmisevillafc.com,Vamos Mi Sevilla,Sin dato,ruido,1,1
 extra.ec,Diario Extra,Ecuador,homonimo,1,1
 lagaceta.com.ar,La Gaceta,Argentina,homonimo,1,1
-laizquierdadiario.com,La Izquierda Diario,Exterior,homonimo,1,1
-aporrea.org,Aporrea,Exterior,homonimo,1,1
-radioguatapuri.com,Radio Guatapurí,Colombia,tercero,1,1
+laizquierdadiario.com,La Izquierda Diario,Sin dato,homonimo,1,1
+aporrea.org,Aporrea,Sin dato,tercero,1,1
+radioguatapuri.com,Radio Guatapurí,Sin dato,tercero,1,1
 tn.com.ar,TN,Argentina,homonimo,1,1
 induambiente.com,Induambiente,Sin dato,ruido,1,1
 luznoticias.mx,Luz Noticias,México,homonimo,1,1
-notirasa.com,Noticieros Cadena RASA,Exterior,homonimo,1,1
+notirasa.com,Noticieros Cadena RASA,Sin dato,ruido,1,1
 anbariloche.com.ar,ANBariloche,Argentina,homonimo,1,1
 elperuano.pe,El Peruano,Perú,homonimo,1,1
 pulsonoticias.com.ar,Pulso noticias,Argentina,homonimo,1,1
-reporteindigo.com,Reporte Indigo,Exterior,homonimo,1,1
+reporteindigo.com,Reporte Indigo,Sin dato,ruido,1,1
 nayaritnoticias.com,Nayarit Noticias,Sin dato,ruido,1,1
 diariodecuyo.com.ar,Diario de Cuyo,Argentina,homonimo,1,1
-lalinternaazul2.wordpress.com,La Linterna Azul,Sin dato,tercero,1,1
 elfrente.com.co,El Frente,Colombia,tercero,1,1
 estrelladigital.com.co,Estrella Digital Colombia,Colombia,tercero,1,1
 aprensamalaga.com,Asociación de la Prensa de Málaga,Sin dato,ruido,1,1
 uao.edu.co,Universidad Autónoma de Occidente,Colombia,ruido,1,1
 larazon.co,LA RAZÓN.CO,Colombia,tercero,1,1
 notasdeactualidad.com,Notas de Actualidad,Sin dato,tercero,1,1
-h13n.com,Hora 13 Noticias,Colombia,tercero,1,1
+h13n.com,Hora 13 Noticias,Sin dato,tercero,1,1
 deportesrcn.com,Deportes RCN,Sin dato,tercero,1,1
 realpolitik.com.ar,REALPOLITIK,Argentina,homonimo,1,1
 osalto.gal,El Salto - Galiza,Sin dato,tercero,1,1
 infocielo.com,Infocielo,Sin dato,ruido,1,1
-orain.eus,ORAIN,Exterior,homonimo,1,1
+orain.eus,ORAIN,Sin dato,ruido,1,1
 diario.infoperiodistas.info,infoperiodistas,Sin dato,ruido,1,1
 buzos.com.mx,Buzos de la noticia,México,homonimo,1,1
 moncloa.com,MONCLOA.COM,Sin dato,ruido,1,1
@@ -186,14 +188,14 @@ forbes.es,Forbes España,España,homonimo,1,1
 noticiascoopercom.co,Noticias Coopercom,Colombia,tercero,1,1
 primertiempo.co,PrimerTiempo.CO,Colombia,tercero,1,1
 centrodeinformacion.manizales.gov.co,Centro de Información – Alcaldía de Manizales,Colombia,ruido,1,1
-france24.com,France 24,Mixto,tercero,1,1
+france24.com,France 24,Sin dato,tercero,1,1
 rtve.es,RTVE.es,España,tercero,1,1
 elpilon.com.co,El Pilón,Colombia,tercero,1,1
 lmneuquen.com,Lmneuquen.com,Sin dato,ruido,1,1
 record.com.mx,Récord,México,homonimo,1,1
 mineducacion.gov.co,Ministerio de Educación Nacional,Colombia,tercero,1,1
 infocronos.com.ar,Cronos noticias,Argentina,homonimo,1,1
-rfi.fr,RFI,Exterior,tercero,1,1
+rfi.fr,RFI,Sin dato,tercero,1,1
 rsf.org,RSF,Sin dato,tercero,1,1
 valledelcauca.gov.co,Gobernación del valle,Colombia,ruido,1,1
 defensoria.gov.co,Defensoría del Pueblo de Colombia,Colombia,tercero,1,1
@@ -206,14 +208,14 @@ elcronista.co,El Cronista,Colombia,tercero,1,1
 entrecejayceja.co,Entre Ceja y Ceja,Colombia,tercero,1,1
 alponiente.com,Al Poniente,Sin dato,tercero,1,1
 elarmadillo.co,El Armadillo,Colombia,tercero,1,1
-valoraanalitik.com,Valora Analitik,Colombia,tercero,1,1
+valoraanalitik.com,Valora Analitik,Sin dato,tercero,1,1
 emisoraatlantico.com.co,Emisora Atlántico 1070 AM,Colombia,tercero,1,1
 pluralidadz.com,Pluralidad Z,Sin dato,tercero,1,1
 eldia.es,Eldía,España,homonimo,1,1
-elnacional.com,El Nacional,Mixto,tercero,1,1
+elnacional.com,El Nacional,Sin dato,tercero,1,1
 uexternado.edu.co,Universidad Externado de Colombia,Colombia,tercero,1,1
 noticias.imer.mx,IMER Noticias,México,homonimo,1,1
 radiomiraflores.net.ve,Radio Miraflores,Venezuela,homonimo,1,1
 ciudadccs.info,CiudadCCS,Sin dato,tercero,1,1
-theobjective.com,The Objective,Exterior,homonimo,1,1
+theobjective.com,The Objective,Sin dato,tercero,1,1
 cristalinacundinamarca.com,cristalina cundinamarca,Sin dato,tercero,1,1
