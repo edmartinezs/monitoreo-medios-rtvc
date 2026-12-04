@@ -101,7 +101,8 @@ def main():
                 salvada = (ancla or any(term in normalizar(n["titulo"]) for term in ctx)
                            or "Programa: " in n["marcas"]            # programa de la lista fija en el título (capturar_ampliada)
                            or "Comunicado RTVC" in n["marcas"]       # recoge un comunicado de rtvc.gov.co
-                           or n.get("mencion_resumen") == "si")      # RTVC en el resumen del feed regional
+                           or n.get("mencion_resumen") == "si"       # RTVC en el resumen del feed regional
+                           or n.get("mencion_cuerpo") == "si")       # RTVC en el cuerpo de la nota (leer_cuerpo.py)
                 n["tipo_fuente"] = "tercero" if salvada else "sin_mencion"
                 if not salvada:
                     n["motivo"] = "sin nombre en el título ni historia que lo tenga"

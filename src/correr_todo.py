@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
-PASOS = [["capturar.py"], ["capturar_pares.py"], ["capturar_ampliada.py"], ["rastrear_comunicados.py", "--max", "15"], ["limpiar.py"], ["clasificar.py"], ["historias.py"], ["boletin.py", "--dias", "1"], ["preparar_tablero.py"], ["verificar_cifras.py"]]
+PASOS = [["capturar.py"], ["capturar_pares.py"], ["capturar_ampliada.py"], ["rastrear_comunicados.py", "--max", "15"], ["limpiar.py"], ["leer_cuerpo.py"], ["clasificar.py"], ["historias.py"], ["boletin.py", "--dias", "1"], ["preparar_tablero.py"], ["verificar_cifras.py"]]
 
 for paso in PASOS:
     print(f"== {' '.join(paso)}", flush=True)

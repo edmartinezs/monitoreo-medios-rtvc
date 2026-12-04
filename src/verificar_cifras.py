@@ -74,6 +74,8 @@ def main():
     act_a = Counter(r["actor"] for r in leer(D / "notas_actores.csv") if r["id_nota"] in ids_ter_a)
     for a in act_cfg[:6]:
         comparar(f"Menciones que nombran a {a['actor']}", act_a[a["actor"]], sum(nombra(n["titulo"], a) for n in ter_b), "Actores")
+    comparar("Menciones con RTVC solo en el cuerpo", sum(n["donde_menciona"] == "Cuerpo" for n in ter_a),
+             sum(n["mencion_titulo"] == "no" and n.get("mencion_cuerpo") == "si" for n in ter_b), "Detalle, columna Dónde")
     comparar("Menciones con RTVC como servicio", sum(n["rol"] == "Servicio" for n in ter_a),
              sum(n["rol"] == "Servicio" for n in ter_b), "Papel de RTVC")
 

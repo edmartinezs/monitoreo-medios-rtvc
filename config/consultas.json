@@ -166,6 +166,14 @@
       "caisau"
     ]
   },
+  "cuerpo": {
+    "_nota": "Lectura del cuerpo de las notas cuyo título no nombra a RTVC (src/leer_cuerpo.py, desde el 04/12/2026). Cuenta como mención en el cuerpo si aparece un término fuerte que no sea un crédito de foto o video. Los términos débiles ('radio nacional', 'medios públicos') no bastan solos: hay radios nacionales de otros países. Se guarda solo la frase de la mención (repositorio público), no el texto completo.",
+    "terminos_fuertes": ["rtvc", "inravision", "senal colombia", "radionica", "rtvcplay", "rtvc play", "senal memoria",
+                         "canal institucional", "emisoras de paz", "emisora de paz", "emisoras de la reconciliacion",
+                         "sistema de medios publicos", "radio nacional de colombia", "rtvc noticias"],
+    "credito": ["imagen", "foto", "fotografia", "cortesia", "credito", "video", "tomada de", "fuente"],
+    "max_por_corrida": 20
+  },
   "terminos_marca": [
     "rtvc",
     "inravision",

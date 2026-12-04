@@ -77,6 +77,12 @@ def main():
             n.update(tema="", temas="", tono="", tono_senales="", rol="")
         else:
             n.update(clasificar_titulo(n["titulo"], rg))
+            if n.get("mencion_titulo") == "no" and n.get("mencion_cuerpo") == "si" and n.get("frase_cuerpo"):
+                # RTVC solo en el cuerpo: el título habla de otra cosa, así que su tono no es hacia RTVC. Tampoco se saca de la
+                # frase suelta (probado el 04/12/2026: «un hallazgo permitió recuperar material» salía negativo). Tono neutro;
+                # el papel (servicio, fuente) sí sale de la frase. El tema sigue saliendo del título.
+                c = clasificar_titulo(n["frase_cuerpo"], rg)
+                n.update(tono="neutro", rol=c["rol"], tono_senales="solo en el cuerpo (sin tono)")
 
     with open(DATA / "notas.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos)

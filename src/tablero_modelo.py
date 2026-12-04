@@ -32,7 +32,8 @@ TABLAS = {
         ("enlace", "Enlace", "url"), ("lugar", "Lugar", "text"), ("departamento", "Departamento", "text"),
         ("lat", "Latitud", "lat"), ("lon", "Longitud", "lon"), ("ubicacion", "Ubicación", "text"),
         ("tipo_medio", "Tipo de medio", "text"), ("hora_colombia", "Hora (Colombia)", "text"),
-        ("ultimas_24h", "Últimas 24 horas", "text")]),
+        ("ultimas_24h", "Últimas 24 horas", "text"), ("donde_menciona", "Dónde menciona", "text"),
+        ("frase_cuerpo", "Frase del cuerpo", "text"), ("cuerpo", "Lectura del cuerpo", "text")]),
     "Marcas": ("notas_marcas.csv", [("id_nota", "Id nota", "text"), ("marca", "Marca", "text")]),
     "Actores": ("notas_actores.csv", [("id_nota", "Id nota", "text"), ("actor", "Actor", "text"), ("grupo", "Grupo de actor", "text")]),
     "Historias": ("historias.csv", [
@@ -146,6 +147,8 @@ MEDIDAS = [  # (nombre, DAX, formato)
     ("Días hasta 3 medios (mediana)", "MEDIAN(Historias[Días hasta 3 medios])", "0"),
     ("Actores nombrados", f"CALCULATE(DISTINCTCOUNT(Actores[Actor]), {TER})", "#,0"),
     ("Menciones con algún actor", f"CALCULATE(DISTINCTCOUNT(Actores[Id nota]), {TER})", "#,0"),
+    ("Menciones en el cuerpo", 'CALCULATE([Menciones], Notas[Dónde menciona] = "Cuerpo")', "#,0"),
+    ("Cuerpos sin leer", 'CALCULATE(COUNTROWS(Notas), Notas[Lectura del cuerpo] = "No se pudo leer")', "#,0"),
     # títulos que dicen qué quedó por fuera (como el ICBF)
     ("Título tipo de medio",
      '"Menciones por tipo de medio (" & FORMAT(DIVIDE(CALCULATE([Menciones], Notas[Tipo de medio] = "Sin clasificar"), [Menciones]), "0%") & " sin clasificar)"', None),

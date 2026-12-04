@@ -352,12 +352,13 @@ tabla(pa, 580, 402, 690, 308, [(col("Fechas", "Fecha"), "Fecha", 70), (col("Acto
 
 # ---- 6. Detalle (otros medios)
 p6 = nueva("detalle", 1, "Cada mención, una por una.",
-           "«Palabras del tono» muestra qué palabras del título dieron el tono, para revisar cada caso. "
+           "«Palabras del tono» muestra qué palabras dieron el tono. «Dónde»: título, cuerpo (RTVC solo en el texto de la nota; "
+           "el tono sale de la frase que la nombra) u otra regla. "
            "Use «Exportar datos» (menú …) para descargar.", [MARCA, TONO, MEDIO, "periodo"])
-tabla(p6, X0, 142, W, 568, [(col("Fechas", "Fecha"), "Fecha", 70), (col("Notas", "Medio"), "Medio", 130),
-                            (col("Notas", "Título"), "Título", 430), (col("Temas", "Tema"), "Tema", 130),
-                            (col("Tonos", "Tono"), "Tono", 65), (col("Notas", "Señales de tono"), "Palabras del tono", 120),
-                            (col("Notas", "Enlace"), "Enlace", 50)],
+tabla(p6, X0, 142, W, 568, [(col("Fechas", "Fecha"), "Fecha", 68), (col("Notas", "Medio"), "Medio", 110),
+                            (col("Notas", "Título"), "Título", 330), (col("Notas", "Dónde menciona"), "Dónde", 60),
+                            (col("Notas", "Frase del cuerpo"), "Frase del cuerpo", 230), (col("Tonos", "Tono"), "Tono", 60),
+                            (col("Notas", "Señales de tono"), "Palabras del tono", 110), (col("Notas", "Enlace"), "Enlace", 45)],
       "Menciones en otros medios", orden=(col("Fechas", "Fecha"), "Descending"), filtros=SOLO_OTROS)
 
 # ---- 7. Agenda propia
@@ -390,8 +391,9 @@ p9 = nueva("captura", 1, "¿La captura está funcionando?",
            "Revise el registro de consultas.", ["periodo"])
 for i, (m, et) in enumerate([("Notas en el periodo", "Notas en el periodo"), ("Consultas con error", "Consultas con error"),
                              ("Homónimos descartados", "Homónimos descartados"),
-                             ("Sin mención descartadas", "Sin mención de RTVC (descartadas)")]):
-    tarjeta(p9, X0 + i * 282, 142, 272, med(m), et)
+                             ("Sin mención descartadas", "Sin RTVC ni en título ni en cuerpo"),
+                             ("Cuerpos sin leer", "Notas que no se pudieron leer")]):
+    tarjeta(p9, X0 + i * 226, 142, 216, med(m), et)
 barras_series(p9, "columnChart", X0, 230, W, 220, col("Fechas", "Fecha"), col("Notas", "Tipo"), med("Notas en el periodo"),
               "Notas capturadas por día", TIPOS, etiquetas=False)
 tabla(p9, X0, 460, W, 250, [(col("Captura", "Momento"), "Momento", 110), (col("Captura", "Fuente"), "Fuente", 90),
@@ -409,8 +411,9 @@ BLOQUES = [
     ("Palabras", "Mención: nota de un medio que no es de RTVC y nombra a RTVC o una marca. Publicación propia: nota de un "
      "medio de RTVC. Historia: notas sobre lo mismo. Homónimo: nota sobre otra entidad con el mismo nombre (p. ej. Radio "
      "Televisión Canaria), descartada."),
-    ("Fuentes", "Google News (RSS, varias búsquedas por marca) y los RSS de los sitios de RTVC. Se captura varias veces al "
-     "día; el histórico desde el 01/08/2026 se rellenó por ventanas de pocos días."),
+    ("Fuentes", "Google News (varias búsquedas por marca) y los RSS de los sitios de RTVC, 3 veces al día; histórico desde el "
+     "01/08/2026. Si el título no nombra a RTVC, se lee el cuerpo de la nota: cuenta si la nombra (no un crédito de foto). "
+     "Solo se guarda la frase de la mención."),
     ("Tema y tono", "Reglas sobre el título (config/temas_tono.json). El tono es hacia RTVC como entidad: una irregularidad o "
      "investigación en RTVC es negativa sin importar quién la denuncie. Aciertan cerca del 85 % en revisiones manuales."),
     ("Qué NO se afirma", "Un tono negativo alto no significa que RTVC trabaje mal: refleja lo que cubrió la prensa, incluidos "

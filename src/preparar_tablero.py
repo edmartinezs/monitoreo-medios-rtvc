@@ -178,6 +178,10 @@ def main():
             "enlace": n["link"], **lugar(geo.ubicar(n["titulo"])),
             "tipo_medio": tipo_medio(n["dominio"]) if n["tipo_fuente"] == "tercero" else "Medio de RTVC",
             "hora_colombia": hc.strftime("%Y-%m-%d %H:%M") if hc else "", "ultimas_24h": "Sí" if reciente else "No",
+            "donde_menciona": ("Título" if n["mencion_titulo"] == "si" else "Cuerpo" if n.get("mencion_cuerpo") == "si"
+                               else "Otra regla") if n["tipo_fuente"] == "tercero" else "Medio de RTVC",
+            "frase_cuerpo": n.get("frase_cuerpo", ""),
+            "cuerpo": {"leido": "Leído", "no se pudo leer": "No se pudo leer"}.get(n.get("cuerpo_estado", ""), "No hizo falta"),
         })
         marcas += [{"id_nota": nid, "marca": m} for m in ms]
         actores_f += [{"id_nota": nid, "actor": a, "grupo": g} for a, g in actores_de(n["titulo"], actores)]

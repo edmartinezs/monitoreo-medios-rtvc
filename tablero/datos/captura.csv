@@ -544,3 +544,6 @@ momento,fecha,fuente,consulta,periodo,traidas,nuevas,estado,error
 2026-12-03 22:54,2026-12-03,google_news_comunicados,totalmente restaurada hinojosa completa pecados after:2026-11-29 before:2026-12-08,2026-11-30,7,7,Bien,
 2026-12-03 22:54,2026-12-03,google_news_comunicados,radionovela legendaria nacional episodio kaliman after:2026-11-30 before:2026-12-09,2026-12-01,1,0,Bien,
 2026-12-03 22:54,2026-12-03,google_news_comunicados,preocupacion comunicacion violencia recientes amenazas after:2026-12-01 before:2026-12-10,2026-12-02,13,2,Bien,
+2026-12-04 09:38,2026-12-04,lectura_cuerpo,notas sin RTVC en el título,100 pendientes,4,4,Bien,
+2026-12-04 09:40,2026-12-04,lectura_cuerpo,notas sin RTVC en el título,96 pendientes,14,11,Error,Google News bloqueó (429): se sigue en la próxima corrida
+2026-12-04 09:41,2026-12-04,lectura_cuerpo,notas sin RTVC en el título,82 pendientes,0,0,Bien,
