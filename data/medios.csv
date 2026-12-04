@@ -1,12 +1,12 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,625,1
-rtvc.es,Radio Televisión Canaria,España,homonimo,499,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,416,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,631,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,511,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,419,1
 senalcolombia.tv,Señal Colombia,Sin dato,propio,228,1
 radionica.rocks,Radionica,Sin dato,propio,218,2
-rtvc.gov.co,www.rtvc.gov.co,Colombia,propio,81,2
+rtvc.gov.co,RTVC,Colombia,propio,84,2
 infobae.com,Infobae,Sin dato,tercero,71,1
-senalmemoria.co,Señal Memoria,Colombia,propio,59,1
+senalmemoria.co,Señal Memoria,Colombia,propio,60,1
 pulzo.com,Pulzo,Sin dato,tercero,35,1
 eltiempo.com,El Tiempo,Sin dato,tercero,27,1
 semana.com,Revista Semana,Sin dato,tercero,24,1
@@ -28,11 +28,11 @@ ifmnoticias.com,IFM Noticias,Sin dato,tercero,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
 defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,6,1
+eldiario.es,elDiario.es,España,homonimo,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
 cablenoticias.com,cablenoticias,Sin dato,tercero,4,1
 elexpediente.co,El Expediente,Colombia,tercero,4,1
 facebook.com,Facebook,Sin dato,tercero,4,1
-eldiario.es,elDiario.es,España,homonimo,4,1
 eje21.com.co,Eje21,Colombia,tercero,4,1
 capsulas.com.co,Cápsulas de Carreño,Colombia,tercero,4,2
 diariolalibertad.com,Diario La Libertad,Sin dato,ruido,4,1
@@ -89,9 +89,12 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+emisoranuevaepoca.com.co,Emisora Nueva Época,Colombia,tercero,1,1
+educacion.chihuahua.gob.mx,Secretaría de Educación y Deporte,México,homonimo,1,1
 elinformador.com.co,"EL INFORMADOR - Santa Marta, Colombia",Colombia,tercero,1,1
 analisisurbano.org,Análisis Urbano,Sin dato,tercero,1,1
 maldita.es,Maldita.es,España,homonimo,1,1
+dereporteros.com,de reporteros,Sin dato,ruido,1,1
 canal44.com,El Canal de las Noticias,Sin dato,ruido,1,1
 expresoqueretaro.com,Expreso Querétaro,Sin dato,ruido,1,1
 desopinion.com,Desopinión,Colombia,tercero,1,1
