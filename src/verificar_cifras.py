@@ -59,9 +59,23 @@ def main():
     pos_b = [n for n in ter_b if n["tono"] == "positivo"]
     comparar("Menciones negativas o mixtas", sum(n["tono"] in ("Negativo", "Mixto") for n in ter_a), len(neg_b), "Panorama, Tono")
     comparar("Menciones positivas", sum(n["tono"] == "Positivo" for n in ter_a), len(pos_b), "Panorama, Tono")
-    comparar("Tono neto", round((sum(n["tono"] == "Positivo" for n in ter_a) - sum(n["tono"] == "Negativo" for n in ter_a))
-                                / len(ter_a), 2),
-             round((len(pos_b) - sum(n["tono"] == "negativo" for n in ter_b)) / len(ter_b), 2), "Panorama, tarjeta Tono neto")
+    # tipo de medio, con la lista leída aquí de nuevo (solo la lista; las reglas por terminación no se repiten)
+    tipos = json.loads((RAIZ / "config" / "tipos_medio.json").read_text(encoding="utf-8"))
+    nacionales = set(tipos["Nacional"])
+    comparar("Menciones en medios nacionales", sum(n["tipo_medio"] == "Nacional" for n in ter_a),
+             sum(n["dominio"].lower().removeprefix("www.") in nacionales for n in ter_b), "Medios, tipo de medio")
+    # actores, buscando de nuevo los patrones en los títulos
+    import re as _re
+    sys.path.insert(0, str(RAIZ / "src"))
+    from comun import normalizar
+    act_cfg = json.loads((RAIZ / "config" / "actores.json").read_text(encoding="utf-8"))["actores"]
+    def nombra(titulo, a):
+        tt = " " + normalizar(titulo) + " "
+        return any(_re.search(pt, tt) for pt in a["patrones"])
+    ids_ter_a = {n["id_nota"] for n in ter_a}
+    act_a = Counter(r["actor"] for r in leer(D / "notas_actores.csv") if r["id_nota"] in ids_ter_a)
+    for a in act_cfg[:6]:
+        comparar(f"Menciones que nombran a {a['actor']}", act_a[a["actor"]], sum(nombra(n["titulo"], a) for n in ter_b), "Actores")
     comparar("Menciones con RTVC como servicio", sum(n["rol"] == "Servicio" for n in ter_a),
              sum(n["rol"] == "Servicio" for n in ter_b), "Papel de RTVC")
 
@@ -125,6 +139,9 @@ def main():
     comparar("Comunicados recogidos por otros medios", sum(c["recogido"] == "Sí" for c in com_a), rec_b, "Comunicados")
 
     # --- que el resumen diga lo mismo
+    ini7 = corte - timedelta(days=6)
+    t7 = [n for n in ter_b if date.fromisoformat(n["fecha"][:10]) >= ini7]
+    en_resumen("Menciones de los últimos 7 días", f"{len(t7)} menciones en {len({n['medio'] for n in t7})} medios")
     pct = round(100 * neg_den / len(neg_b))
     en_resumen("Negativas desde 01/08 y parte que nace de denuncias", f"De {len(neg_b)} menciones negativas o mixtas desde el 01/08, {neg_den} ({pct} %)")
     en_resumen("Semanas con alerta", f"hubo {len(alertas)} semanas fuera de lo normal")

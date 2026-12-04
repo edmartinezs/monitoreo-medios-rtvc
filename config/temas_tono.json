@@ -327,7 +327,13 @@
       "quiebra",
       "colapso",
       "abandon",
-      "no quiere periodistas"
+      "no quiere periodistas",
+      "contamina",
+      "infiltra",
+      "arremet",
+      "depuracion",
+      "contratos millonarios",
+      "revisa(r|n)? (los )?contratos"
     ],
     "positivo": [
       "\\bgana",
@@ -339,7 +345,7 @@
       "estren",
       "regresa",
       "exito",
-      "historic",
+      "(?<!pacto )historic",
       "lider",
       "confianza",
       "alianza",

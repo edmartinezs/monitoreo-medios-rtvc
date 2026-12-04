@@ -30,8 +30,11 @@ TABLAS = {
         ("senales_tono", "Señales de tono", "text"), ("rol", "Rol", "text"), ("id_historia", "Id historia", "text"),
         ("nace_de_denuncia", "Nace de denuncia", "text"), ("marcas", "Marcas", "text"),
         ("enlace", "Enlace", "url"), ("lugar", "Lugar", "text"), ("departamento", "Departamento", "text"),
-        ("lat", "Latitud", "lat"), ("lon", "Longitud", "lon"), ("ubicacion", "Ubicación", "text")]),
+        ("lat", "Latitud", "lat"), ("lon", "Longitud", "lon"), ("ubicacion", "Ubicación", "text"),
+        ("tipo_medio", "Tipo de medio", "text"), ("hora_colombia", "Hora (Colombia)", "text"),
+        ("ultimas_24h", "Últimas 24 horas", "text")]),
     "Marcas": ("notas_marcas.csv", [("id_nota", "Id nota", "text"), ("marca", "Marca", "text")]),
+    "Actores": ("notas_actores.csv", [("id_nota", "Id nota", "text"), ("actor", "Actor", "text"), ("grupo", "Grupo de actor", "text")]),
     "Historias": ("historias.csv", [
         ("id_historia", "Id historia", "text"), ("titulo", "Historia", "text"), ("primera", "Primera nota", "date"),
         ("ultima", "Última nota", "date"), ("dias", "Días", "int"), ("duracion", "Duración", "text"),
@@ -40,11 +43,12 @@ TABLAS = {
         ("quien_publico_primero", "Quién publicó primero", "text"), ("llego_a_otros", "Llegó a otros medios", "text"),
         ("nace_de_denuncia", "Historia nace de denuncia", "text"),
         ("tema", "Tema de la historia", "text"), ("tono", "Tono de la historia", "text"),
-        ("medios_principales", "Medios principales", "text")]),
+        ("medios_principales", "Medios principales", "text"), ("medio_que_abrio", "Medio que abrió", "text"),
+        ("dias_a_3_medios", "Días hasta 3 medios", "int"), ("medios_24h", "Medios en 24 h", "int"), ("crece_hoy", "Crece hoy", "text")]),
     "Semanas": ("semanas.csv", [
         ("semana_inicio", "Inicio de semana", "date"), ("semana", "Semana del termómetro", "text"), ("orden", "Orden", "int"),
         ("menciones", "Menciones semana", "int"), ("negativas", "Negativas semana", "int"), ("positivas", "Positivas semana", "int"),
-        ("pct_negativo", "Porcentaje negativo semana", "pct"), ("tono_neto", "Tono neto semana", "num2"),
+        ("pct_negativo", "Porcentaje negativo semana", "pct"), ("base_suficiente", "Base suficiente", "text"),
         ("medios", "Medios semana", "int"), ("historia_clave", "Historia que más pesó", "text"),
         ("medios_historia_clave", "Medios de la historia clave", "int"), ("alerta", "Alerta", "text"),
         ("motivo_alerta", "Motivo de la alerta", "text")]),
@@ -70,7 +74,7 @@ TABLAS = {
 ORDEN = {("Fechas", "Mes"): "Orden mes", ("Fechas", "Semana"): "Orden semana", ("Temas", "Tema"): "Orden",
          ("Tonos", "Tono"): "Orden", ("Semanas", "Semana del termómetro"): "Orden", ("Roles", "Rol"): "Orden",
          ("Historias", "Duración"): "Orden duración", ("Resumen", "Punto"): "Orden"}
-OCULTAS = {("Notas", "Id nota"), ("Marcas", "Id nota"), ("Fechas", "Orden mes"), ("Fechas", "Orden semana"),
+OCULTAS = {("Notas", "Id nota"), ("Marcas", "Id nota"), ("Actores", "Id nota"), ("Fechas", "Orden mes"), ("Fechas", "Orden semana"),
            ("Temas", "Orden"), ("Tonos", "Orden"), ("Tonos", "Color"), ("Notas", "Tema"), ("Notas", "Tono"),
            ("Notas", "Fecha"), ("Historias", "Id historia"), ("Semanas", "Orden"), ("Roles", "Orden"),
            ("Historias", "Orden duración"), ("Resumen", "Orden"), ("Notas", "Rol"), ("Pares", "Fecha"), ("Comunicados", "Fecha")}
@@ -83,6 +87,7 @@ RELACIONES = [  # (desde tabla, columna, hacia tabla, columna, ambas direcciones
     ("Pares", "Fecha", "Fechas", "Fecha", False),
     ("Comunicados", "Fecha", "Fechas", "Fecha", False),
     ("Marcas", "Id nota", "Notas", "Id nota", True),   # el filtro de marca baja a las notas
+    ("Actores", "Id nota", "Notas", "Id nota", True),  # el filtro de actor baja a las notas
 ]
 M_TIPO = {"lat": "type number", "lon": "type number", "date": "type date", "int": "Int64.Type", "num": "type number", "pct": "type number", "num2": "type number"}
 TMDL_TIPO = {"lat": "double", "lon": "double", "date": "dateTime", "int": "int64", "num": "double", "pct": "double", "text": "string", "url": "string",
@@ -124,7 +129,21 @@ MEDIDAS = [  # (nombre, DAX, formato)
     ("Texto errores", '"de " & FORMAT([Consultas], "#,0") & " consultas registradas"', None),
     ("Notas en el periodo", "COUNTROWS(Notas)", "#,0"),
     # para la gerencia
-    ("Tono neto", "DIVIDE([Menciones positivas] - [Menciones negativas o mixtas], [Menciones])", "+0.00;-0.00;0.00"),
+    # % de tono solo con base suficiente (15 menciones); con menos, los números absolutos
+    ("Negativo o mixto (con base)",
+     'IF([Menciones] < 15, FORMAT([Menciones negativas o mixtas], "#,0") & " de " & FORMAT([Menciones], "#,0"), '
+     'FORMAT([Porcentaje negativo], "0%") & " (" & FORMAT([Menciones negativas o mixtas], "#,0") & " de " & FORMAT([Menciones], "#,0") & ")")', None),
+    ("Menciones 24 h", 'CALCULATE([Menciones], Notas[Últimas 24 horas] = "Sí")', "#,0"),
+    ("Medios 24 h", 'CALCULATE([Medios que mencionan], Notas[Últimas 24 horas] = "Sí")', "#,0"),
+    ("Publicaciones propias 24 h", 'CALCULATE([Publicaciones propias], Notas[Últimas 24 horas] = "Sí")', "#,0"),
+    ("Historias que crecen hoy", 'CALCULATE(COUNTROWS(Historias), Historias[Crece hoy] = "Sí")', "#,0"),
+    ("Menciones en medios nacionales", 'CALCULATE([Menciones], Notas[Tipo de medio] = "Nacional")', "#,0"),
+    ("Porcentaje en medios nacionales", "DIVIDE([Menciones en medios nacionales], [Menciones])", "0%"),
+    ("Medios sin clasificar", 'CALCULATE([Medios que mencionan], Notas[Tipo de medio] = "Sin clasificar")', "#,0"),
+    ("Historias de 3 o más medios", "CALCULATE(COUNTROWS(Historias), Historias[Medios de la historia] >= 3)", "#,0"),
+    ("Días hasta 3 medios (mediana)", "MEDIAN(Historias[Días hasta 3 medios])", "0"),
+    ("Actores nombrados", f"CALCULATE(DISTINCTCOUNT(Actores[Actor]), {TER})", "#,0"),
+    ("Menciones con algún actor", f"CALCULATE(DISTINCTCOUNT(Actores[Id nota]), {TER})", "#,0"),
     ("Negativas que nacen de denuncias", 'CALCULATE([Menciones negativas o mixtas], Notas[Nace de denuncia] = "Sí")', "#,0"),
     ("Porcentaje de negativas que nacen de denuncias", "DIVIDE([Negativas que nacen de denuncias], [Menciones negativas o mixtas])", "0%"),
     ("Menciones como servicio", 'CALCULATE([Menciones], Notas[Rol] = "Servicio")', "#,0"),

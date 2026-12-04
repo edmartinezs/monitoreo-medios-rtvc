@@ -1,7 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-resumen.py - Resumen ejecutivo automático para la gerencia: ocho puntos en frases cortas, calculados con los
-datos del tablero (tablero/datos/*.csv). Cada punto es un hecho con su cifra; al final, lo que NO se afirma.
+resumen.py - Resumen ejecutivo automático para la gerencia, en frases cortas, calculadas con los datos del tablero
+(tablero/datos/*.csv). Sin IA: plantillas fijas que se llenan con conteos. Cada punto es un hecho con su cifra; al final,
+lo que NO se afirma.
+
+Reglas (03/12/2026):
+  - No se cita una nota suelta elegida por su tono (el tono sale de reglas sobre el título y puede fallar en un caso).
+  - Porcentajes de tono y variaciones solo con MIN_BASE menciones o más; con menos, se dan los números absolutos.
 
 Salidas:
   tablero/datos/resumen.csv                    los puntos, para la página «Resumen» del tablero
@@ -19,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comun import RAIZ  # noqa: E402
 
 DATOS = RAIZ / "tablero" / "datos"
+MIN_BASE = 15
 SALIDAS = RAIZ / "salidas"
 
 
@@ -36,10 +42,21 @@ def miles(x):
 
 
 def variacion(actual, anterior):
-    if not anterior:
-        return ""
-    v = round(100 * (actual - anterior) / anterior)
-    return f" ({'+' if v >= 0 else ''}{v} % frente a los 7 días anteriores)"
+    """Con bases pequeñas un porcentaje engaña (5 -> 29 es «+480 %»): se dan los dos números."""
+    if actual >= MIN_BASE and anterior >= MIN_BASE:
+        v = round(100 * (actual - anterior) / anterior)
+        return f" ({'+' if v >= 0 else ''}{v} % frente a los 7 días anteriores, que tuvieron {anterior})"
+    return f" (los 7 días anteriores: {anterior})"
+
+
+def tono_con_base(neg, pos, total):
+    if total >= MIN_BASE:
+        return f"{neg} negativas o mixtas ({pct(neg, total)}) y {pos} positivas ({pct(pos, total)})"
+    return f"{neg} negativas o mixtas y {pos} positivas (menos de {MIN_BASE} menciones: no se calculan porcentajes)"
+
+
+def plural(n, uno, varios):
+    return f"{n} {uno if n == 1 else varios}"
 
 
 def eco_comunicados():
@@ -68,18 +85,34 @@ def main():
     pos7 = sum(n["tono"] == "Positivo" for n in t7)
     puntos = []
 
-    # 1. la semana
-    puntos.append(("La semana", f"Del {ini7:%d/%m} al {corte:%d/%m}: {len(t7)} menciones en {len({n['medio'] for n in t7})} medios"
-                   f"{variacion(len(t7), len(t_ant))}. Tono: {pct(neg7, len(t7))} negativo o mixto, {pct(pos7, len(t7))} positivo."))
+    # 1. últimas 24 horas (el tablero se actualiza 3 veces al día)
+    t24 = [n for n in ter if n.get("ultimas_24h") == "Sí"]
+    if t24:
+        m24 = defaultdict(set)
+        for n in t24:
+            m24[n["id_historia"]].add(n["medio"])
+        k = max(m24, key=lambda x: (len(m24[x]), x))
+        puntos.append(("Últimas 24 horas", f"{plural(len(t24), 'mención', 'menciones')} en {plural(len({n['medio'] for n in t24}), 'medio', 'medios')}. "
+                       f"La historia con más medios: «{historias.get(k, {}).get('titulo', '')[:110]}» ({plural(len(m24[k]), 'medio', 'medios')})."))
+    else:
+        puntos.append(("Últimas 24 horas", "Sin menciones nuevas en otros medios en las últimas 24 horas."))
 
-    # 2. historia de la semana
+    # 2. la semana
+    nac7 = sum(n.get("tipo_medio") == "Nacional" for n in t7)
+    puntos.append(("La semana", f"Del {ini7:%d/%m} al {corte:%d/%m}: {len(t7)} menciones en {len({n['medio'] for n in t7})} medios"
+                   f"{variacion(len(t7), len(t_ant))}; {nac7} en medios nacionales. Tono: {tono_con_base(neg7, pos7, len(t7))}."))
+
+    # 3. historia de la semana (sin tono: es una sola historia y el tono por reglas puede fallar en un caso)
     medios_h = defaultdict(set)
     for n in t7:
         medios_h[n["id_historia"]].add(n["medio"])
     if medios_h:
-        k = max(medios_h, key=lambda x: len(medios_h[x]))
+        k = max(medios_h, key=lambda x: (len(medios_h[x]), x))
         h = historias.get(k, {})
-        puntos.append(("Historia de la semana", f"«{h.get('titulo', '')}»: {len(medios_h[k])} medios, tono {h.get('tono', '').lower()}."))
+        abrio = h.get("medio_que_abrio", "")
+        extra = f" La publicó primero {abrio}." if abrio and abrio != "Varios el mismo día" else (
+            " La publicaron varios medios el mismo día." if abrio else "")
+        puntos.append(("Historia de la semana", f"«{h.get('titulo', '')}»: {plural(len(medios_h[k]), 'medio', 'medios')} en los últimos 7 días.{extra}"))
 
     # 3. alertas
     ult = semanas[-1] if semanas else {}
@@ -94,11 +127,12 @@ def main():
             texto += f"; la más crítica, la del {peor['semana'][5:]} ({peor['motivo_alerta']}), por «{peor['historia_clave'][:90]}»"
         puntos.append(("Alertas", texto + "."))
 
-    # 4. lo positivo
-    positivas = [n for n in t7 if n["tono"] == "Positivo"] or [n for n in ter if n["tono"] == "Positivo"][-5:]
-    if positivas:
-        n = positivas[-1]
-        puntos.append(("Lo positivo", f"«{n['titulo']}» ({n['medio']}, {n['fecha'][8:10]}/{n['fecha'][5:7]})."))
+    # 4. quién aparece en los titulares (lista fija config/actores.json, igual para cualquier periodo)
+    ids_ter = {n["id_nota"] for n in ter}
+    act = Counter(a["actor"] for a in leer("notas_actores.csv") if a["id_nota"] in ids_ter)
+    if act:
+        puntos.append(("Quién aparece", "Actores más nombrados en los títulos de otros medios desde el 01/08: "
+                       + ", ".join(f"{k} ({v})" for k, v in act.most_common(5)) + "."))
 
     # 5. papel de RTVC en lo negativo (periodo completo)
     neg = [n for n in ter if n["tono"] in ("Negativo", "Mixto")]
@@ -143,8 +177,11 @@ def main():
 
     no_afirma = ("Qué NO se afirma: el tono mide cómo quedó parada la entidad en los titulares, no si su gestión es buena o mala, "
                  "ni se atribuye a un gobierno. Solo medios web (sin radio, TV, impresos ni redes). Tema y tono salen de reglas "
-                 "sobre el título y aciertan cerca del 85 % en revisiones manuales. Desde el 26/11/2026 se suman búsquedas por programa y "
-                 "RSS de medios regionales: parte del aumento de las últimas semanas se debe al método, no a más noticias.")
+                 f"sobre el título y aciertan cerca del 85 % en revisiones manuales; por eso los porcentajes de tono se dan solo con {MIN_BASE} "
+                 "menciones o más y no se cita una nota suelta por su tono. Contar a un actor no dice si es fuente, crítico o señalado. "
+                 "Desde el 26/11/2026 se suman búsquedas por programa y el rastreo de comunicados: parte del aumento de las últimas "
+                 "semanas se debe al método, no a más noticias. Una misma noticia contada con titulares muy distintos puede quedar "
+                 "partida en varias historias.")
 
     with open(DATOS / "resumen.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["orden", "titulo", "texto"])

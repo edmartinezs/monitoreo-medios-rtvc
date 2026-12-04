@@ -1,0 +1,28 @@
+{
+  "_nota": "Actores que aparecen en los títulos de las menciones (03/12/2026). Lista fija definida antes de ver los resultados y aplicada igual a cualquier gobierno o periodo. Solo directivos, autoridades, políticos e instituciones; NO se listan personas que aparecen como víctimas, denunciantes particulares o periodistas. Los patrones van sobre el título normalizado (minúsculas, sin tildes); el borde de palabra se escribe \\\\b. Una nota puede nombrar varios actores.",
+  "actores": [
+    {"actor": "Ángela María Mora", "grupo": "Directivos de RTVC", "patrones": ["angela maria mora", "angela mora"]},
+    {"actor": "Wilber Correa", "grupo": "Directivos de RTVC", "patrones": ["wilber correa"]},
+    {"actor": "Sandra Elena Preciado", "grupo": "Directivos de RTVC", "patrones": ["sandra elena preciado"]},
+    {"actor": "Andrea Carolina Holguín", "grupo": "Directivos de RTVC", "patrones": ["andrea carolina holguin"]},
+    {"actor": "Hollman Morris", "grupo": "Exdirectivos de RTVC", "patrones": ["hollman morris", "holman morris"]},
+    {"actor": "Abelardo de la Espriella", "grupo": "Presidencia y Gobierno", "patrones": ["de la espriella"]},
+    {"actor": "Gustavo Petro", "grupo": "Presidencia y Gobierno", "patrones": ["\\bpetro\\b"]},
+    {"actor": "Presidencia (sin nombre)", "grupo": "Presidencia y Gobierno", "patrones": ["\\bpresidencia\\b"]},
+    {"actor": "MinTIC", "grupo": "Presidencia y Gobierno", "patrones": ["mintic", "ministra (de las )?tic", "ministerio (de las )?tic", "alexandra falla"]},
+    {"actor": "Iván Cepeda", "grupo": "Congreso y política", "patrones": ["ivan cepeda"]},
+    {"actor": "Daniel Briceño", "grupo": "Congreso y política", "patrones": ["daniel briceno"]},
+    {"actor": "María Fernanda Cabal", "grupo": "Congreso y política", "patrones": ["maria fernanda cabal"]},
+    {"actor": "María José Pizarro", "grupo": "Congreso y política", "patrones": ["maria jose pizarro"]},
+    {"actor": "Congreso (sin nombre)", "grupo": "Congreso y política", "patrones": ["\\bcongres", "\\bsenador", "representante a la camara", "debate de control"]},
+    {"actor": "Fiscalía", "grupo": "Control, justicia y regulación", "patrones": ["fiscalia", "\\bfiscal\\b"]},
+    {"actor": "Procuraduría", "grupo": "Control, justicia y regulación", "patrones": ["procuradur"]},
+    {"actor": "Contraloría", "grupo": "Control, justicia y regulación", "patrones": ["contralor"]},
+    {"actor": "Jueces y tribunales", "grupo": "Control, justicia y regulación", "patrones": ["\\bjue(z|za|ces)\\b", "tribunal", "consejo de estado", "corte constitucional", "corte suprema", "\\btutela"]},
+    {"actor": "SIC", "grupo": "Control, justicia y regulación", "patrones": ["\\bsic\\b", "superintendencia de industria"]},
+    {"actor": "CRC", "grupo": "Control, justicia y regulación", "patrones": ["\\bcrc\\b", "comision de regulacion"]},
+    {"actor": "Defensoría del Pueblo", "grupo": "Control, justicia y regulación", "patrones": ["defensoria"]},
+    {"actor": "FLIP", "grupo": "Organizaciones de prensa", "patrones": ["\\bflip\\b", "fundacion para la libertad de prensa"]},
+    {"actor": "Reporteros sin Fronteras", "grupo": "Organizaciones de prensa", "patrones": ["reporteros sin fronteras", "\\brsf\\b"]}
+  ]
+}

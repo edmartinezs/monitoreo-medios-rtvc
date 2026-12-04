@@ -211,9 +211,10 @@ def filtro_visual(nombre, tabla_, columna, valores):
 
 
 # ---------------------------------------------------------------- secciones y páginas
-SEC0 = [("resumen", "Resumen"), ("termometro", "Termómetro"), ("pares", "Frente a pares"), ("papel", "Papel de RTVC")]
+SEC0 = [("resumen", "Resumen"), ("hoy", "Últimas 24 horas"), ("termometro", "Termómetro"), ("pares", "Frente a pares"),
+        ("papel", "Papel de RTVC")]
 SEC1 = [("panorama", "Panorama"), ("historias", "Historias"), ("seguimiento", "Seguimiento"), ("marcas", "Marcas"),
-        ("temas", "Temas y tono"), ("medios", "Medios"), ("detalle", "Detalle")]
+        ("temas", "Temas y tono"), ("medios", "Medios"), ("actores", "Actores"), ("detalle", "Detalle")]
 SEC2 = [("agenda", "Agenda propia"), ("territorio", "Territorio"), ("comunicados", "Comunicados"), ("publicaciones", "Publicaciones")]
 COMUNES = [("captura", "Captura"), ("guia", "Guía")]
 TODAS = SEC0 + SEC1 + SEC2 + COMUNES
@@ -265,10 +266,10 @@ X0, W = 150, 1120   # área de contenido, como en el ICBF
 
 # ---- 1. Panorama
 p1 = nueva("panorama", 1, "¿Cuánto y cómo se habla de RTVC?",
-           "Menciones = notas de medios que no son de RTVC y nombran a RTVC o a una de sus marcas. Una caída brusca puede "
-           "ser una falla de captura: ver «Salud de la captura».", [MARCA, TEMA, "periodo"])
+           "Menciones = notas de medios que no son de RTVC y nombran a RTVC o a una de sus marcas. El tono se da en % solo "
+           "con 15 menciones o más. Una caída brusca puede ser una falla de captura: ver «Captura».", [MARCA, TEMA, "periodo"])
 for i, (m, et) in enumerate([("Menciones", "Menciones"), ("Medios que mencionan", "Medios que mencionan"),
-                             ("Historias con menciones", "Historias"), ("Porcentaje negativo", "Tono negativo o mixto"),
+                             ("Historias con menciones", "Historias"), ("Negativo o mixto (con base)", "Negativo o mixto"),
                              ("Publicaciones propias", "Publicaciones propias")]):
     tarjeta(p1, X0 + i * 226, 142, 216, med(m), et)
 barras_series(p1, "columnChart", X0, 230, 560, 232, col("Fechas", "Semana"), col("Tonos", "Tono"), med("Menciones"),
@@ -309,13 +310,28 @@ barras_series(p4, "hundredPercentStackedColumnChart", 720, 142, 550, 280, col("F
 matriz(p4, 720, 432, 550, 278, [col("Temas", "Tema")], [col("Fechas", "Mes")], med("Menciones"), "Menciones por tema y mes")
 
 # ---- 5. Medios
-p5 = nueva("medios", 1, "¿Quién habla de RTVC?",
-           "Solo medios que no son de RTVC. Pendiente: mapa de municipios mencionados.", [MARCA, TEMA, "periodo"])
-barras(p5, "clusteredBarChart", X0, 142, 480, 568, col("Notas", "Medio"), med("Menciones"), "Menciones por medio")
-tabla(p5, 640, 142, 630, 568, [(col("Notas", "Medio"), "Medio", 200), (col("Notas", "País del medio"), "País", 90),
-                               (med("Menciones"), "Menciones", 80), (med("Historias con menciones"), "Historias", 80),
+p5 = nueva("medios", 1, "¿Quién habla de RTVC y quién abre las historias?",
+           "Tipo de medio: lista fija (config/tipos_medio.json), sin cifras de audiencia. «Abre» la historia el primer medio que no es "
+           "de RTVC en publicarla (por fecha; si fueron varios el mismo día, «Varios el mismo día»).", [MARCA, TEMA, "periodo"])
+barras(p5, "clusteredBarChart", X0, 142, 360, 220, col("Notas", "Tipo de medio"), med("Menciones"), "Menciones por tipo de medio")
+barras(p5, "clusteredBarChart", X0, 372, 360, 338, col("Historias", "Medio que abrió"), med("Historias de 3 o más medios"),
+       "Quién abre las historias que llegan a 3 o más medios")
+tabla(p5, 520, 142, 750, 568, [(col("Notas", "Medio"), "Medio", 190), (col("Notas", "Tipo de medio"), "Tipo", 130),
+                               (col("Notas", "País del medio"), "País", 80),
+                               (med("Menciones"), "Menciones", 75), (med("Historias con menciones"), "Historias", 70),
                                (med("Porcentaje negativo"), "% negativo o mixto", 100)],
       "Medios que mencionan a RTVC", orden=(med("Menciones"), "Descending"))
+
+# ---- Actores (sección 1)
+pa = nueva("actores", 1, "¿Quién aparece en los titulares sobre RTVC?",
+           "Lista fija de directivos, autoridades, políticos e instituciones (config/actores.json), igual para cualquier gobierno. "
+           "Contar a un actor no dice si es fuente, crítico o señalado: hay que leer los títulos.", [MARCA, TEMA, "periodo"])
+barras(pa, "clusteredBarChart", X0, 142, 420, 568, col("Actores", "Actor"), med("Menciones"), "Menciones que nombran a cada actor")
+matriz(pa, 580, 142, 690, 250, [col("Actores", "Grupo de actor")], [col("Fechas", "Mes")], med("Menciones"), "Menciones por grupo y mes")
+tabla(pa, 580, 402, 690, 308, [(col("Fechas", "Fecha"), "Fecha", 70), (col("Actores", "Actor"), "Actor", 120),
+                               (col("Notas", "Medio"), "Medio", 110), (col("Notas", "Título"), "Título", 330),
+                               (col("Notas", "Enlace"), "Enlace", 40)],
+      "Títulos (filtre un actor en el gráfico)", orden=(col("Fechas", "Fecha"), "Descending"), filtros=SOLO_OTROS)
 
 # ---- 6. Detalle (otros medios)
 p6 = nueva("detalle", 1, "Cada mención, una por una.",
@@ -382,12 +398,12 @@ BLOQUES = [
      "investigación en RTVC es negativa sin importar quién la denuncie. Aciertan cerca del 85 % en revisiones manuales."),
     ("Qué NO se afirma", "Un tono negativo alto no significa que RTVC trabaje mal: refleja lo que cubrió la prensa, incluidos "
      "hallazgos que denunció la propia entidad. El tono no se atribuye a un gobierno. Sin radio, TV, impresos ni redes."),
-    ("Para la gerencia", "Tono neto = (positivas − negativas) / menciones, de −1 a +1. Alerta: semana con volumen 1,5 desviaciones "
-     "sobre las 8 anteriores, o con 60 % o más de tono negativo (mínimo 15 menciones). Pares: mismas reglas y "
-     "nombre en el título, para todos; RTVC solo en las fechas que ya tienen captura de pares."),
-    ("Territorio y comunicados", "Lugar: municipio o departamento que nombra el título (DIVIPOLA, con reglas para no confundir "
-     "lugares del exterior). Comunicado recogido: un medio que no es de RTVC publica, en los 8 días siguientes, un título con buena "
-     "parte de las mismas palabras."),
+    ("Para la gerencia", "Tono: % de menciones negativas o mixtas, solo con 15 menciones o más (con menos, los números). Alerta: "
+     "semana con volumen 1,5 desviaciones sobre las 8 anteriores, o con 60 % o más negativo. Últimas 24 horas: por hora de "
+     "publicación; Google News da solo la fecha de muchas notas. Pares: mismas reglas para todos."),
+    ("Listas fijas", "Tipo de medio (config/tipos_medio.json) y actores (config/actores.json): se definen antes de ver resultados. "
+     "Lugar: municipio o departamento del título (DIVIPOLA). Comunicado recogido: otro medio publica en 8 días un título con "
+     "buena parte de las mismas palabras."),
     ("Cifras verificadas", "Cada actualización recalcula por otro camino las cifras del tablero y del resumen, y revisa enlaces "
      "repetidos y dominios propios mal contados (VERIFICACION_CIFRAS.md). Si algo no cuadra, la actualización se detiene."),
 ]
@@ -418,9 +434,28 @@ SUMA = lambda t, c: {"Aggregation": {"Expression": col(t, c), "Function": 0}}  #
 g1 = nueva("resumen", 0, "Lo esencial en una mirada.",
            "Los puntos se escriben solos con cada actualización, a partir de los mismos datos del tablero. También salen como "
            "página para enviar por correo (salidas/resumen_gerencia_*.html).", ["periodo"])
-for i, (m, et) in enumerate([("Menciones", "Menciones en otros medios"), ("Tono neto", "Tono neto (−1 a +1)"),
-                             ("Historias activas", "Historias activas hoy"), ("Semanas con alerta", "Semanas con alerta")]):
+for i, (m, et) in enumerate([("Menciones", "Menciones en otros medios"), ("Negativo o mixto (con base)", "Negativo o mixto"),
+                             ("Menciones 24 h", "Menciones últimas 24 h"), ("Semanas con alerta", "Semanas con alerta")]):
     tarjeta(g1, X0 + i * 282, 142, 272, med(m), et)
+
+# ---- Últimas 24 horas: lo del día (el tablero se actualiza a las 6:00, 12:00 y 18:00)
+gh = nueva("hoy", 0, "¿Qué salió en las últimas 24 horas?",
+           "Notas publicadas en las 24 horas antes de la última actualización (6:00, 12:00 y 18:00). Google News da solo la fecha "
+           "de muchas notas: esas se cuentan desde las 2:00 de ese día. Una historia «crece» si la publican 3 o más medios en 24 horas.", [])
+SOLO_24 = filtro_visual("f24", "Notas", "Últimas 24 horas", ["'Sí'"])
+for i, (m, et) in enumerate([("Menciones 24 h", "Menciones en otros medios"), ("Medios 24 h", "Medios distintos"),
+                             ("Historias que crecen hoy", "Historias que crecen (3+ medios)"),
+                             ("Publicaciones propias 24 h", "Publicaciones propias")]):
+    tarjeta(gh, X0 + i * 282, 142, 272, med(m), et)
+tabla(gh, X0, 230, W, 300, [(col("Notas", "Hora (Colombia)"), "Hora (Colombia)", 100), (col("Notas", "Medio"), "Medio", 130),
+                            (col("Notas", "Tipo de medio"), "Tipo", 100), (col("Notas", "Título"), "Título", 470),
+                            (col("Temas", "Tema"), "Tema", 120), (col("Tonos", "Tono"), "Tono", 60), (col("Notas", "Enlace"), "Enlace", 45)],
+      "Menciones en otros medios, últimas 24 horas", orden=(col("Notas", "Hora (Colombia)"), "Descending"),
+      filtros=SOLO_OTROS + SOLO_24)
+tabla(gh, X0, 540, W, 170, [(col("Historias", "Historia"), "Historia", 560), (med("Medios que mencionan"), "Medios en 24 h", 90),
+                            (col("Historias", "Medio que abrió"), "La abrió", 150), (med("Primera mención"), "Desde", 75),
+                            (col("Historias", "Crece hoy"), "Crece", 55)],
+      "Historias con notas en las últimas 24 horas", orden=(med("Medios que mencionan"), "Descending"), filtros=SOLO_24)
 t_res = tabla(g1, X0, 230, W, 480, [(col("Resumen", "Punto"), "Punto", 170), (col("Resumen", "Qué dicen los datos"), "Qué dicen los datos", 900)],
               "Resumen automático para la gerencia", orden=(col("Resumen", "Punto"), "Ascending"))
 for v in g1.visuales:
@@ -429,17 +464,19 @@ for v in g1.visuales:
         v["visual"]["objects"]["columnHeaders"][0]["properties"]["fontSize"] = L("11D")
 
 # ---- Termómetro
-g2 = nueva("termometro", 0, "¿Cómo va la imagen semana a semana?",
-           "Tono neto: positivas menos negativas, sobre el total (−1 a +1). Una semana se marca con alerta si el volumen o el tono "
-           "negativo se salen de lo normal; la tabla dice qué historia la explica.", [])
-linea(g2, X0, 142, 560, 250, col("Semanas", "Semana del termómetro"), SUMA("Semanas", "Tono neto semana"), "Tono neto por semana")
+g2 = nueva("termometro", 0, "¿Cómo va la cobertura semana a semana?",
+           "% negativo o mixto solo en semanas con 15 menciones o más (con menos, un par de notas mueve mucho el porcentaje). "
+           "Alerta si el volumen o el tono negativo se salen de lo normal; la tabla dice qué historia la explica. "
+           "Desde el 26/11/2026 hay más fuentes: parte del aumento es por método.", [])
+linea(g2, X0, 142, 560, 250, col("Semanas", "Semana del termómetro"), SUMA("Semanas", "Porcentaje negativo semana"),
+      "% negativo o mixto por semana (semanas con 15+ menciones)")
 barras(g2, "columnChart", 720, 142, 550, 250, col("Semanas", "Semana del termómetro"), SUMA("Semanas", "Menciones semana"),
        "Menciones por semana", orden=False)
 tabla(g2, X0, 402, W, 308, [(col("Semanas", "Semana del termómetro"), "Semana", 80), (SUMA("Semanas", "Menciones semana"), "Menciones", 70),
                             (SUMA("Semanas", "Porcentaje negativo semana"), "% negativo", 70),
-                            (SUMA("Semanas", "Tono neto semana"), "Tono neto", 70), (col("Semanas", "Alerta"), "Alerta", 55),
+                            (col("Semanas", "Alerta"), "Alerta", 55),
                             (col("Semanas", "Motivo de la alerta"), "Por qué", 190),
-                            (col("Semanas", "Historia que más pesó"), "Historia que más pesó", 520)],
+                            (col("Semanas", "Historia que más pesó"), "Historia que más pesó", 590)],
       "Semana a semana: qué historia explica cada cambio", orden=(col("Semanas", "Semana del termómetro"), "Descending"))
 
 # ---- Frente a pares
@@ -474,15 +511,15 @@ s1 = nueva("seguimiento", 1, "¿Cuánto duran las historias y cuáles siguen viv
            "Una historia sigue activa si tuvo una nota en los últimos 3 días. Cada punto del gráfico es una historia: más arriba, "
            "más medios; más a la derecha, más días en los medios.", [MARCA, TEMA, "periodo"])
 for i, (m, et) in enumerate([("Historias con menciones", "Historias con menciones"), ("Historias de varios medios", "De 2 o más medios"),
-                             ("Historias activas", "Activas hoy"), ("Días promedio de historias de varios medios", "Días que duran (2+ medios)")]):
+                             ("Historias activas", "Activas hoy"), ("Días hasta 3 medios (mediana)", "Días hasta llegar a 3 medios")]):
     tarjeta(s1, X0 + i * 282, 142, 272, med(m), et)
 dispersion(s1, X0, 230, 560, 480, col("Historias", "Historia"), SUMA("Historias", "Días"), SUMA("Historias", "Medios de la historia"),
            "Cada historia: medios y días en los medios",
            filtros=filtro_visual("fm", "Historias", "Quién publicó primero", ["'RTVC'", "'Otro medio'"]))
 barras(s1, "columnChart", 720, 230, 550, 200, col("Historias", "Duración"), med("Historias con menciones"),
        "¿Cuántos días duran? (historias con menciones)", orden=False)
-tabla(s1, 720, 440, 550, 270, [(col("Historias", "Historia"), "Historia", 300), (med("Medios que mencionan"), "Medios", 55),
-                               (med("Última mención"), "Última", 75)],
+tabla(s1, 720, 440, 550, 270, [(col("Historias", "Historia"), "Historia", 250), (med("Medios que mencionan"), "Medios", 55),
+                               (col("Historias", "Medio que abrió"), "La abrió", 110), (med("Última mención"), "Última", 75)],
       "Historias activas", orden=(med("Medios que mencionan"), "Descending"),
       filtros=filtro_visual("fa", "Historias", "Estado", ["'Activa'"]))
 
@@ -524,7 +561,7 @@ tabla(c1, X0, 440, W, 270, [(col("Comunicados", "Fecha"), "Fecha", 70), (col("Co
                             (col("Comunicados", "Medios (ejemplos)"), "Quién lo recogió", 360), (col("Comunicados", "Enlace"), "Enlace", 50)],
       "Comunicados y quién los recogió", orden=(SUMA("Comunicados", "Medios que lo recogen"), "Descending"))
 
-paginas = [g1, g2, g3, g4, p1, p2, s1, p3, p4, p5, p6, p7, t1, c1, p8, p9, p10]
+paginas = [g1, gh, g2, g3, g4, p1, p2, s1, p3, p4, p5, pa, p6, p7, t1, c1, p8, p9, p10]
 escribir_reporte(str(REPORTE), paginas)
 
 # Como en el ICBF: todas las páginas menos la primera ocultas en la barra de Power BI; se navega con botones y el navegador.

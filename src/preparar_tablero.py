@@ -7,13 +7,15 @@ Lee data/notas.csv, data/historias.csv, data/captura_log.csv y data/crudo/pares_
                      con rol de RTVC y si la nota está en una historia que nació de una denuncia de la propia entidad
   notas_marcas.csv   una fila por nota y marca
   historias.csv      una fila por historia con notas en el periodo: medios, duración, si sigue activa, origen
-  semanas.csv        termómetro semanal: menciones, tono neto, historia que más pesó y alerta por desvío
+  notas_actores.csv  una fila por nota y actor nombrado en el título (config/actores.json)
+  semanas.csv        termómetro semanal: menciones, % negativo (solo con base suficiente), historia que más pesó y alerta
   pares.csv          menciones de otros medios públicos y de RTVC (búsquedas de la entidad), con el mismo método
   fechas.csv, temas.csv, tonos.csv, roles.csv, captura.csv, corte.csv
 Solo notas desde INICIO. Orden de corrida: ... -> historias.py -> preparar_tablero.py -> resumen.py
 """
 import csv
 import json
+import re
 import statistics
 import sys
 from collections import Counter, defaultdict
@@ -36,6 +38,10 @@ ROLES = [("Señalada o protagonista", 1), ("Denunciante", 2), ("Fuente", 3), ("S
 MESES = ["", "Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"]
 DIAS_ACTIVA = 3          # una historia sigue activa si tuvo una nota en los últimos 3 días
 EXTRANJEROS = (".es", ".mx", ".ar", ".pe", ".cl", ".ve", ".ec", ".uy", ".py", ".bo", ".us")
+MIN_BASE = 15            # con menos menciones en la semana no se calcula porcentaje de tono (muy volátil)
+CRECE = 3                # una historia «crece hoy» si la publicaron 3 o más medios en las últimas 24 horas
+COLOMBIA = timezone(timedelta(hours=-5))
+INSTITUCIONAL = (".gov.co", ".edu.co", ".org.co", ".gov", ".org")
 
 
 def leer(ruta):
@@ -95,8 +101,35 @@ def lugar(r):
     return {"lugar": "", "departamento": "", "lat": "", "lon": "", "ubicacion": "Sin ubicar"}
 
 
-def tono_neto(pos, neg, total):
-    return round((pos - neg) / total, 2) if total else 0
+class TipoMedio:
+    """Tipo del medio por dominio (config/tipos_medio.json): lista fija, luego reglas por terminación."""
+    def __init__(self):
+        cfg = json.loads((RAIZ / "config" / "tipos_medio.json").read_text(encoding="utf-8"))
+        self.mapa = {d: k for k, v in cfg.items() if isinstance(v, list) for d in v}
+
+    def __call__(self, dominio):
+        d = (dominio or "").lower().removeprefix("www.")
+        if d in self.mapa:
+            return self.mapa[d]
+        if d.endswith(INSTITUCIONAL):
+            return "Institucional u organización"
+        if d.endswith(EXTRANJEROS) or d.endswith((".fr", ".cz", ".do", ".it", ".uk", ".de", ".br")):
+            return "Internacional"
+        return "Sin clasificar"
+
+
+def actores_de(titulo, actores):
+    t = " " + normalizar(titulo) + " "
+    return [(a["actor"], a["grupo"]) for a in actores if any(re.search(pt, t) for pt in a["patrones"])]
+
+
+def hora_colombia(n):
+    """Google News entrega la hora en UTC; los RSS (propios y regionales) ya traen la hora local de Colombia."""
+    if len(n["fecha"]) < 16:
+        return None
+    dt = datetime.strptime(n["fecha"][:16], "%Y-%m-%d %H:%M")
+    fuentes = n.get("fuentes_captura", "")
+    return dt - timedelta(hours=5) if ("google" in fuentes or "comunicado" in fuentes) else dt
 
 
 def main():
@@ -112,9 +145,16 @@ def main():
     de_denuncia = {k for k, g in por_h.items() if any(x["rol"] == "Denunciante" for x in g)}
 
     geo = Geocodificador(RAIZ / "data" / "referencia" / "divipola.csv")
-    filas, marcas = [], []
+    tipo_medio = TipoMedio()
+    actores = json.loads((RAIZ / "config" / "actores.json").read_text(encoding="utf-8"))["actores"]
+    ahora_col = datetime.now(timezone.utc).astimezone(COLOMBIA).replace(tzinfo=None)
+    hora_de = {}
+    filas, marcas, actores_f = [], [], []
     for i, n in enumerate(notas, 1):
         nid = f"N{i:05d}"
+        hc = hora_colombia(n)
+        hora_de[id(n)] = hc
+        reciente = hc is not None and timedelta(hours=-2) <= ahora_col - hc <= timedelta(hours=24)
         ms = list(dict.fromkeys(etiqueta_marca(m.strip()) for m in n["marcas"].split(";")
                                 if m.strip() and m.strip() != "(publicación propia)"))
         filas.append({
@@ -124,8 +164,11 @@ def main():
             "senales_tono": n["tono_senales"], "rol": n["rol"] or ROLES[0][0], "id_historia": n["id_historia"],
             "nace_de_denuncia": "Sí" if n["id_historia"] in de_denuncia else "No", "marcas": "; ".join(ms),
             "enlace": n["link"], **lugar(geo.ubicar(n["titulo"])),
+            "tipo_medio": tipo_medio(n["dominio"]) if n["tipo_fuente"] == "tercero" else "Medio de RTVC",
+            "hora_colombia": hc.strftime("%Y-%m-%d %H:%M") if hc else "", "ultimas_24h": "Sí" if reciente else "No",
         })
         marcas += [{"id_nota": nid, "marca": m} for m in ms]
+        actores_f += [{"id_nota": nid, "actor": a, "grupo": g} for a, g in actores_de(n["titulo"], actores)]
 
     # ---- historias
     historias = []
@@ -137,6 +180,19 @@ def main():
         pro = [x for x in g if x["tipo_fuente"] == "propio"]
         ultima = max(x["fecha"][:10] for x in g)
         primero_rtvc = bool(pro) and (not ter or min(x["fecha"] for x in pro) < min(x["fecha"] for x in ter))
+        # velocidad en DÍAS (no horas: Google News da solo la fecha de la mayoría de las notas, con hora fija 07:00/08:00).
+        # Quién abrió la historia en otros medios (o «Varios el mismo día») y cuántos días tardó en llegar al 3.er medio distinto.
+        orden_t = sorted(ter, key=lambda x: x["fecha"][:10])
+        dia0 = orden_t[0]["fecha"][:10] if orden_t else ""
+        abrieron = sorted({x["medio"] for x in orden_t if x["fecha"][:10] == dia0})
+        vistos_m, dias3 = [], ""
+        for x in orden_t:
+            if x["medio"] not in vistos_m:
+                vistos_m.append(x["medio"])
+                if len(vistos_m) == 3:
+                    dias3 = (date.fromisoformat(x["fecha"][:10]) - date.fromisoformat(dia0)).days
+                    break
+        medios24 = {x["medio"] for x in ter if hora_de.get(id(x)) and ahora_col - hora_de[id(x)] <= timedelta(hours=24)}
         historias.append({
             "id_historia": h["id_historia"], "titulo": h["titulo"], "primera": min(x["fecha"][:10] for x in g),
             "ultima": ultima, "dias": h["dias"],
@@ -149,6 +205,9 @@ def main():
             "llego_a_otros": "Sí" if ter and pro else ("No" if pro else "-"),
             "nace_de_denuncia": "Sí" if h["id_historia"] in de_denuncia else "No",
             "tema": h["tema"] or "Otros", "tono": (h["tono"] or "neutro").capitalize(), "medios_principales": h["medios"],
+            "medio_que_abrio": (abrieron[0] if len(abrieron) == 1 else "Varios el mismo día") if abrieron else "",
+            "dias_a_3_medios": dias3,
+            "medios_24h": len(medios24), "crece_hoy": "Sí" if len(medios24) >= CRECE else "No",
         })
 
     # ---- termómetro semanal (solo otros medios) con alerta por desvío frente a las 8 semanas anteriores
@@ -178,7 +237,8 @@ def main():
         semanas.append({
             "semana_inicio": s.isoformat(), "semana": f"Sem. {s:%d/%m}", "orden": s.strftime("%Y%m%d"),
             "menciones": len(g), "negativas": neg, "positivas": pos,
-            "pct_negativo": round(neg / len(g), 2) if g else 0, "tono_neto": tono_neto(pos, neg, len(g)),
+            "pct_negativo": round(neg / len(g), 2) if len(g) >= MIN_BASE else "",
+            "base_suficiente": "Sí" if len(g) >= MIN_BASE else "No",
             "medios": len({f["medio"] for f in g}),
             "historia_clave": titulo_h.get(clave, "")[:140], "medios_historia_clave": len(medios_h[clave]) if clave else 0,
             "alerta": "Sí" if motivos else "No", "motivo_alerta": "; ".join(motivos),
@@ -236,11 +296,12 @@ def main():
                         "consulta": c["consulta"], "periodo": c["periodo"], "traidas": c["traidas"] or 0,
                         "nuevas": c["nuevas"] or 0, "estado": "Error" if c["error"] else "Bien", "error": c["error"][:120]})
     desc = Counter(n["tipo_fuente"] for n in periodo)
-    corte_f = [{"fecha_corte": datetime.now().strftime("%Y-%m-%d %H:%M"), "inicio": INICIO,
+    corte_f = [{"fecha_corte": ahora_col.strftime("%Y-%m-%d %H:%M"), "inicio": INICIO,
                 "homonimos": desc["homonimo"], "ruido": desc["ruido"], "sin_mencion": desc["sin_mencion"]}]
 
     escribir("notas.csv", filas, list(filas[0]))
     escribir("notas_marcas.csv", marcas, ["id_nota", "marca"])
+    escribir("notas_actores.csv", actores_f, ["id_nota", "actor", "grupo"])
     escribir("historias.csv", historias, list(historias[0]))
     escribir("semanas.csv", semanas, list(semanas[0]))
     escribir("pares.csv", pares, ["canal", "fecha", "titulo", "medio", "tema", "tono"])
