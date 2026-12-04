@@ -1542,34 +1542,33 @@ N00923,Señal Colombia
 N00924,Señal Colombia
 N00925,Radiónica
 N00926,Radiónica
-N00927,Señal Memoria
-N00928,RTVC
-N00929,Comunicados
+N00927,RTVCPlay
+N00928,Señal Memoria
 N00929,RTVC
-N00930,Canal Institucional
+N00930,Comunicados
 N00930,RTVC
-N00930,RTVCPlay
+N00931,Canal Institucional
 N00931,RTVC
+N00931,RTVCPlay
 N00932,RTVC
-N00932,RTVC Noticias
-N00933,Comunicados
 N00933,RTVC
+N00933,RTVC Noticias
+N00934,Comunicados
 N00934,RTVC
 N00935,RTVC
-N00935,RTVC Noticias
 N00936,RTVC
+N00936,RTVC Noticias
 N00937,RTVC
 N00938,RTVC
 N00939,RTVC
 N00940,RTVC
 N00941,RTVC
 N00942,RTVC
-N00942,RTVC Noticias
-N00942,Señal Colombia
 N00943,RTVC
+N00943,RTVC Noticias
+N00943,Señal Colombia
 N00944,RTVC
 N00945,RTVC
-N00945,RTVC Noticias
 N00946,RTVC
 N00946,RTVC Noticias
 N00947,RTVC
@@ -1578,382 +1577,378 @@ N00948,RTVC
 N00948,RTVC Noticias
 N00949,RTVC
 N00949,RTVC Noticias
-N00950,Directivos
 N00950,RTVC
+N00950,RTVC Noticias
+N00951,Directivos
 N00951,RTVC
-N00952,Emisoras de Paz
 N00952,RTVC
-N00952,RTVC Noticias
-N00952,Radio Nacional
+N00953,Emisoras de Paz
+N00953,RTVC
 N00953,RTVC Noticias
-N00954,Radio Nacional
+N00953,Radio Nacional
+N00954,RTVC Noticias
 N00955,Radio Nacional
-N00956,Emisoras de Paz
 N00956,Radio Nacional
+N00957,Emisoras de Paz
 N00957,Radio Nacional
-N00958,Emisoras de Paz
+N00958,Radio Nacional
 N00959,Emisoras de Paz
-N00960,Señal Colombia
+N00960,Emisoras de Paz
 N00961,Señal Colombia
 N00962,Señal Colombia
 N00963,Señal Colombia
 N00964,Señal Colombia
-N00965,Canal Institucional
-N00966,Radiónica
+N00965,Señal Colombia
+N00966,Canal Institucional
 N00967,Radiónica
-N00968,Señal Memoria
-N00969,RTVC
+N00968,Radiónica
+N00969,Señal Memoria
 N00970,RTVC
 N00971,RTVC
 N00972,RTVC
-N00973,Comunicados
 N00973,RTVC
+N00974,Comunicados
 N00974,RTVC
 N00975,RTVC
 N00976,RTVC
-N00976,RTVCPlay
-N00976,Señal Colombia
 N00977,RTVC
+N00977,RTVCPlay
+N00977,Señal Colombia
 N00978,RTVC
 N00979,RTVC
-N00980,Comunicados
 N00980,RTVC
+N00981,Comunicados
 N00981,RTVC
-N00981,RTVC Noticias
 N00982,RTVC
+N00982,RTVC Noticias
 N00983,RTVC
-N00983,Señal Memoria
 N00984,RTVC
-N00984,Señal Colombia
 N00984,Señal Memoria
 N00985,RTVC
-N00985,RTVC Noticias
+N00985,Señal Colombia
+N00985,Señal Memoria
 N00986,RTVC
 N00986,RTVC Noticias
 N00987,RTVC
 N00987,RTVC Noticias
 N00988,RTVC
+N00988,RTVC Noticias
 N00989,RTVC
-N00989,RTVC Noticias
 N00990,RTVC
 N00990,RTVC Noticias
 N00991,RTVC
-N00991,Señal Colombia
-N00991,Señal Memoria
-N00992,RTVC Noticias
-N00993,Radio Nacional
+N00991,RTVC Noticias
+N00992,RTVC
+N00992,Señal Colombia
+N00992,Señal Memoria
+N00993,RTVC Noticias
 N00994,Radio Nacional
-N00994,Señal Colombia
 N00995,Radio Nacional
-N00996,Señal Colombia
+N00995,Señal Colombia
+N00996,Radio Nacional
 N00997,Señal Colombia
-N00998,Radiónica
+N00998,Señal Colombia
 N00999,Radiónica
 N01000,Radiónica
 N01001,Radiónica
-N01002,RTVC
+N01002,Radiónica
 N01003,RTVC
 N01004,RTVC
-N01005,RTVC Noticias
-N01006,RTVC Noticias
-N01007,Radio Nacional
-N01008,Señal Colombia
-N01009,Señal Colombia
-N01010,Radiónica
-N01011,RTVC
-N01011,Radio Nacional
+N01005,RTVC
+N01006,RTVC
+N01007,RTVC Noticias
+N01008,RTVC Noticias
+N01009,Radio Nacional
+N01010,Señal Colombia
 N01011,Señal Colombia
-N01011,Señal Memoria
-N01012,RTVC
-N01012,Señal Colombia
-N01012,Señal Memoria
+N01012,Radiónica
 N01013,RTVC
+N01013,Radio Nacional
+N01013,Señal Colombia
 N01013,Señal Memoria
-N01014,RTVC Noticias
-N01015,RTVC Noticias
-N01016,Radio Nacional
-N01017,Radio Nacional
-N01018,Emisoras de Paz
-N01019,Emisoras de Paz
-N01020,Radiónica
-N01021,Canal Institucional
-N01022,RTVC
-N01022,RTVC Noticias
+N01014,RTVC
+N01014,Señal Colombia
+N01014,Señal Memoria
+N01015,RTVC
+N01015,Señal Memoria
+N01016,RTVC Noticias
+N01017,RTVC Noticias
+N01018,Radio Nacional
+N01019,Radio Nacional
+N01020,Emisoras de Paz
+N01021,Emisoras de Paz
+N01022,Radiónica
 N01023,Canal Institucional
-N01023,RTVC
-N01023,RTVCPlay
-N01023,Radio Nacional
-N01023,Señal Colombia
-N01023,Señal Memoria
+N01024,RTVC
 N01024,RTVC Noticias
-N01025,RTVC Noticias
+N01025,Canal Institucional
+N01025,RTVC
+N01025,RTVCPlay
+N01025,Radio Nacional
+N01025,Señal Colombia
+N01025,Señal Memoria
 N01026,RTVC Noticias
 N01027,RTVC Noticias
-N01028,Radio Nacional
-N01029,Radio Nacional
+N01028,RTVC Noticias
+N01029,RTVC Noticias
 N01030,Radio Nacional
 N01031,Radio Nacional
 N01032,Radio Nacional
 N01033,Radio Nacional
 N01034,Radio Nacional
-N01035,Radiónica
-N01036,Señal Memoria
-N01037,RTVC
-N01037,RTVCPlay
-N01037,Señal Memoria
-N01038,Directivos
-N01038,RTVC
+N01035,Radio Nacional
+N01036,Radio Nacional
+N01037,Radiónica
+N01038,Señal Memoria
 N01039,RTVC
+N01039,RTVCPlay
+N01039,Señal Memoria
+N01040,Directivos
 N01040,RTVC
 N01041,RTVC
-N01042,Directivos
 N01042,RTVC
 N01043,RTVC
+N01044,Directivos
 N01044,RTVC
 N01045,RTVC
-N01046,Directivos
 N01046,RTVC
-N01047,Directivos
 N01047,RTVC
+N01048,Directivos
 N01048,RTVC
+N01049,Directivos
 N01049,RTVC
-N01049,Señal Colombia
-N01049,Señal Memoria
 N01050,RTVC
-N01051,Directivos
 N01051,RTVC
+N01051,Señal Colombia
+N01051,Señal Memoria
 N01052,RTVC
-N01052,Señal Colombia
-N01052,Señal Memoria
+N01053,Directivos
 N01053,RTVC
-N01054,Directivos
 N01054,RTVC
+N01054,Señal Colombia
+N01054,Señal Memoria
 N01055,RTVC
+N01056,Directivos
 N01056,RTVC
-N01057,Comunicados
-N01057,Directivos
 N01057,RTVC
-N01058,Canal Institucional
-N01058,RTVC Noticias
-N01059,RTVC Noticias
+N01058,RTVC
+N01059,Comunicados
+N01059,Directivos
+N01059,RTVC
+N01060,Canal Institucional
 N01060,RTVC Noticias
-N01061,Canal Institucional
 N01061,RTVC Noticias
 N01062,RTVC Noticias
+N01063,Canal Institucional
 N01063,RTVC Noticias
 N01064,RTVC Noticias
-N01065,Emisoras de Paz
-N01065,Radio Nacional
-N01066,Radio Nacional
-N01066,Señal Memoria
+N01065,RTVC Noticias
+N01066,RTVC Noticias
 N01067,Emisoras de Paz
 N01067,Radio Nacional
 N01068,Radio Nacional
-N01069,Directivos
+N01068,Señal Memoria
 N01069,Emisoras de Paz
 N01069,Radio Nacional
 N01070,Radio Nacional
+N01071,Directivos
+N01071,Emisoras de Paz
 N01071,Radio Nacional
-N01072,Emisoras de Paz
-N01073,Emisoras de Paz
+N01072,Radio Nacional
+N01073,Radio Nacional
 N01074,Emisoras de Paz
-N01075,Señal Colombia
-N01076,Señal Colombia
-N01076,Señal Memoria
-N01077,Canal Institucional
-N01078,Radiónica
-N01079,Radiónica
+N01075,Emisoras de Paz
+N01076,Emisoras de Paz
+N01077,Señal Colombia
+N01078,Señal Colombia
+N01078,Señal Memoria
+N01079,Canal Institucional
 N01080,Radiónica
-N01081,RTVC
-N01082,Canal Institucional
-N01082,RTVC
-N01082,RTVCPlay
-N01082,Radio Nacional
+N01081,Radiónica
 N01082,Radiónica
-N01082,Señal Memoria
 N01083,RTVC
-N01083,RTVC Noticias
+N01084,Canal Institucional
 N01084,RTVC
-N01084,Señal Colombia
+N01084,RTVCPlay
+N01084,Radio Nacional
+N01084,Radiónica
 N01084,Señal Memoria
 N01085,RTVC
-N01086,RTVC Noticias
-N01087,RTVC Noticias
+N01085,RTVC Noticias
+N01086,RTVC
+N01086,Señal Colombia
+N01086,Señal Memoria
+N01087,RTVC
 N01088,RTVC Noticias
 N01089,RTVC Noticias
 N01090,RTVC Noticias
 N01091,RTVC Noticias
-N01092,Radio Nacional
-N01093,Radio Nacional
-N01094,Emisoras de Paz
-N01095,Emisoras de Paz
-N01096,Señal Colombia
-N01097,Señal Colombia
-N01098,RTVCPlay
+N01092,RTVC Noticias
+N01093,RTVC Noticias
+N01094,Radio Nacional
+N01095,Radio Nacional
+N01096,Emisoras de Paz
+N01097,Emisoras de Paz
 N01098,Señal Colombia
-N01099,Canal Institucional
-N01100,Radiónica
-N01101,Radiónica
+N01099,Señal Colombia
+N01100,RTVCPlay
+N01100,Señal Colombia
+N01101,Canal Institucional
 N01102,Radiónica
 N01103,Radiónica
 N01104,Radiónica
 N01105,Radiónica
 N01106,Radiónica
-N01107,Canal Institucional
-N01108,Canal Institucional
-N01108,RTVC
-N01108,RTVCPlay
-N01108,Radio Nacional
-N01108,Señal Memoria
-N01109,Directivos
-N01109,RTVC
-N01110,RTVC Noticias
-N01111,RTVC Noticias
+N01107,Radiónica
+N01108,Radiónica
+N01109,Canal Institucional
+N01110,Canal Institucional
+N01110,RTVC
+N01110,RTVCPlay
+N01110,Radio Nacional
+N01110,Señal Memoria
+N01111,Directivos
+N01111,RTVC
 N01112,RTVC Noticias
-N01113,Radio Nacional
-N01114,Emisoras de Paz
-N01114,Radio Nacional
+N01113,RTVC Noticias
+N01114,RTVC Noticias
 N01115,Radio Nacional
 N01116,Emisoras de Paz
-N01117,Emisoras de Paz
+N01116,Radio Nacional
+N01117,Radio Nacional
 N01118,Emisoras de Paz
-N01119,Señal Colombia
-N01119,Señal Memoria
-N01120,Señal Colombia
-N01120,Señal Memoria
+N01119,Emisoras de Paz
+N01120,Emisoras de Paz
 N01121,Señal Colombia
+N01121,Señal Memoria
 N01122,Señal Colombia
+N01122,Señal Memoria
 N01123,Señal Colombia
 N01124,Señal Colombia
-N01125,Radiónica
-N01126,Radiónica
+N01125,Señal Colombia
+N01126,Señal Colombia
 N01127,Radiónica
-N01128,RTVC
-N01128,Señal Memoria
-N01129,RTVC Noticias
-N01130,RTVC Noticias
+N01128,Radiónica
+N01129,Radiónica
+N01130,RTVC
+N01130,Señal Memoria
 N01131,RTVC Noticias
-N01132,Emisoras de Paz
-N01132,Radio Nacional
-N01133,Radio Nacional
+N01132,RTVC Noticias
+N01133,RTVC Noticias
+N01134,Emisoras de Paz
 N01134,Radio Nacional
-N01135,Emisoras de Paz
 N01135,Radio Nacional
-N01136,Emisoras de Paz
-N01137,Señal Colombia
-N01138,Radiónica
-N01139,Canal Institucional
-N01139,RTVC
-N01139,RTVCPlay
-N01139,Radio Nacional
-N01139,Señal Memoria
-N01140,RTVC
+N01136,Radio Nacional
+N01137,Emisoras de Paz
+N01137,Radio Nacional
+N01138,Emisoras de Paz
+N01139,Señal Colombia
+N01140,Radiónica
+N01141,Canal Institucional
 N01141,RTVC
-N01141,RTVC Noticias
+N01141,RTVCPlay
+N01141,Radio Nacional
+N01141,Señal Memoria
 N01142,RTVC
-N01142,RTVC Noticias
-N01142,Radio Nacional
 N01143,RTVC
 N01143,RTVC Noticias
 N01144,RTVC
 N01144,RTVC Noticias
+N01144,Radio Nacional
 N01145,RTVC
 N01145,RTVC Noticias
-N01145,Radio Nacional
 N01146,RTVC
 N01146,RTVC Noticias
+N01147,RTVC
+N01147,RTVC Noticias
 N01147,Radio Nacional
-N01148,Radio Nacional
-N01149,Emisoras de Paz
+N01148,RTVC
+N01148,RTVC Noticias
 N01149,Radio Nacional
-N01150,Emisoras de Paz
-N01151,Señal Colombia
-N01152,Señal Colombia
-N01153,Radiónica
-N01154,RTVC
-N01155,RTVC
-N01155,RTVC Noticias
+N01150,Radio Nacional
+N01151,Emisoras de Paz
+N01151,Radio Nacional
+N01152,Emisoras de Paz
+N01153,Señal Colombia
+N01154,Señal Colombia
+N01155,Radiónica
 N01156,RTVC
-N01157,RTVC
-N01157,RTVC Noticias
 N01157,Radio Nacional
+N01158,RTVC
 N01158,RTVC Noticias
-N01159,RTVC Noticias
+N01159,RTVC
+N01160,RTVC
+N01160,RTVC Noticias
 N01160,Radio Nacional
-N01161,Emisoras de Paz
-N01161,Radio Nacional
-N01162,Emisoras de Paz
-N01162,Radio Nacional
-N01163,Radio Nacional
+N01161,RTVC
+N01162,RTVC Noticias
+N01163,RTVC Noticias
 N01164,Radio Nacional
+N01165,Emisoras de Paz
 N01165,Radio Nacional
-N01166,Señal Colombia
-N01167,Señal Memoria
-N01168,RTVC
-N01169,RTVC
-N01170,RTVC
-N01171,RTVC
+N01166,Emisoras de Paz
+N01166,Radio Nacional
+N01167,Radio Nacional
+N01168,Radio Nacional
+N01169,Radio Nacional
+N01170,Señal Colombia
+N01171,Señal Memoria
 N01172,RTVC
-N01172,Señal Colombia
-N01172,Señal Memoria
 N01173,RTVC
-N01173,RTVC Noticias
-N01173,Radio Nacional
 N01174,RTVC
-N01174,RTVC Noticias
-N01174,RTVCPlay
 N01175,RTVC
-N01175,RTVC Noticias
-N01175,Radio Nacional
 N01176,RTVC
+N01176,Señal Colombia
+N01176,Señal Memoria
 N01177,RTVC
+N01177,RTVC Noticias
+N01177,Radio Nacional
 N01178,RTVC
+N01178,RTVC Noticias
+N01178,RTVCPlay
+N01179,RTVC
 N01179,RTVC Noticias
 N01179,Radio Nacional
-N01180,Radio Nacional
-N01181,Radio Nacional
-N01182,Radio Nacional
+N01180,RTVC
+N01181,RTVC
+N01182,RTVC
+N01183,RTVC Noticias
 N01183,Radio Nacional
-N01184,Emisoras de Paz
 N01184,Radio Nacional
-N01185,Emisoras de Paz
 N01185,Radio Nacional
 N01186,Radio Nacional
-N01187,Emisoras de Paz
 N01187,Radio Nacional
+N01188,Emisoras de Paz
 N01188,Radio Nacional
-N01188,Señal Colombia
-N01189,Señal Colombia
-N01190,Señal Colombia
-N01191,Radiónica
-N01192,Radiónica
-N01193,Radiónica
-N01194,RTVC
-N01194,RTVCPlay
-N01194,Radio Nacional
-N01194,Señal Memoria
-N01195,RTVC
-N01195,Señal Colombia
-N01195,Señal Memoria
-N01196,RTVC
-N01197,Canal Institucional
-N01197,RTVC
-N01197,RTVCPlay
-N01197,Radio Nacional
-N01197,Señal Colombia
-N01197,Señal Memoria
+N01189,Emisoras de Paz
+N01189,Radio Nacional
+N01190,Radio Nacional
+N01191,Emisoras de Paz
+N01191,Radio Nacional
+N01192,Radio Nacional
+N01192,Señal Colombia
+N01193,Señal Colombia
+N01194,Señal Colombia
+N01195,Radiónica
+N01196,Radiónica
+N01197,Radiónica
 N01198,RTVC
-N01198,RTVC Noticias
 N01199,RTVC
-N01199,RTVC Noticias
+N01199,RTVCPlay
+N01199,Radio Nacional
+N01199,Señal Memoria
 N01200,RTVC
-N01200,RTVC Noticias
+N01200,Señal Colombia
+N01200,Señal Memoria
 N01201,RTVC
-N01201,RTVC Noticias
-N01201,Radio Nacional
+N01202,Canal Institucional
 N01202,RTVC
-N01202,RTVC Noticias
+N01202,RTVCPlay
+N01202,Radio Nacional
+N01202,Señal Colombia
+N01202,Señal Memoria
 N01203,RTVC
+N01203,RTVC Noticias
 N01204,RTVC
 N01204,RTVC Noticias
 N01205,RTVC
@@ -1961,288 +1956,293 @@ N01205,RTVC Noticias
 N01206,RTVC
 N01206,RTVC Noticias
 N01206,Radio Nacional
-N01207,Canal Institucional
 N01207,RTVC
-N01207,Señal Colombia
+N01207,RTVC Noticias
 N01208,RTVC
-N01208,Señal Colombia
-N01208,Señal Memoria
+N01209,RTVC
 N01209,RTVC Noticias
+N01210,RTVC
 N01210,RTVC Noticias
+N01211,RTVC
+N01211,RTVC Noticias
 N01211,Radio Nacional
-N01211,Señal Colombia
-N01212,Emisoras de Paz
-N01212,Radio Nacional
-N01213,Radio Nacional
-N01214,Radio Nacional
-N01215,Radio Nacional
+N01212,Canal Institucional
+N01212,RTVC
+N01212,Señal Colombia
+N01213,RTVC
+N01213,Señal Colombia
+N01213,Señal Memoria
+N01214,RTVC Noticias
+N01215,RTVC Noticias
+N01216,Radio Nacional
 N01216,Señal Colombia
-N01216,Señal Memoria
-N01217,Radiónica
-N01218,Radiónica
-N01219,Radiónica
-N01220,Radiónica
+N01217,Emisoras de Paz
+N01217,Radio Nacional
+N01218,Radio Nacional
+N01219,Radio Nacional
+N01220,Radio Nacional
+N01221,Señal Colombia
 N01221,Señal Memoria
-N01222,Canal Institucional
-N01222,Directivos
-N01222,RTVC
-N01222,RTVCPlay
-N01222,Señal Memoria
-N01223,Canal Institucional
-N01223,RTVC
-N01223,RTVCPlay
-N01223,Señal Colombia
-N01223,Señal Memoria
-N01224,Canal Institucional
-N01224,RTVC
-N01224,RTVC Noticias
-N01224,RTVCPlay
-N01224,Radio Nacional
-N01224,Señal Colombia
-N01224,Señal Memoria
-N01225,Canal Institucional
-N01225,RTVC
-N01225,RTVC Noticias
-N01225,Radio Nacional
-N01225,Señal Colombia
-N01226,RTVC
-N01226,RTVC Noticias
-N01226,Radio Nacional
+N01222,Radiónica
+N01223,Radiónica
+N01224,Radiónica
+N01225,Radiónica
+N01226,Señal Memoria
 N01227,Canal Institucional
+N01227,Directivos
 N01227,RTVC
+N01227,RTVCPlay
+N01227,Señal Memoria
+N01228,Canal Institucional
 N01228,RTVC
+N01228,RTVCPlay
+N01228,Señal Colombia
+N01228,Señal Memoria
+N01229,Canal Institucional
 N01229,RTVC
-N01230,Directivos
+N01229,RTVC Noticias
+N01229,RTVCPlay
+N01229,Radio Nacional
+N01229,Señal Colombia
+N01229,Señal Memoria
+N01230,Canal Institucional
 N01230,RTVC
-N01230,RTVCPlay
+N01230,RTVC Noticias
 N01230,Radio Nacional
 N01230,Señal Colombia
-N01230,Señal Memoria
 N01231,RTVC
+N01231,RTVC Noticias
+N01231,Radio Nacional
+N01232,Canal Institucional
 N01232,RTVC
-N01232,RTVCPlay
 N01233,RTVC
-N01233,Señal Colombia
-N01233,Señal Memoria
 N01234,RTVC
+N01235,Directivos
 N01235,RTVC
+N01235,RTVCPlay
+N01235,Radio Nacional
+N01235,Señal Colombia
+N01235,Señal Memoria
 N01236,RTVC
-N01236,RTVC Noticias
 N01237,RTVC
-N01237,RTVC Noticias
+N01237,RTVCPlay
 N01238,RTVC
-N01238,RTVC Noticias
+N01238,Señal Colombia
+N01238,Señal Memoria
 N01239,RTVC
 N01240,RTVC
-N01241,Radio Nacional
-N01242,Directivos
-N01242,Radio Nacional
-N01243,Radio Nacional
-N01244,Emisoras de Paz
-N01244,Radio Nacional
-N01245,Radio Nacional
-N01246,RTVC
-N01247,RTVC
-N01248,RTVC
-N01248,Señal Memoria
-N01249,RTVC
-N01250,RTVC
+N01241,RTVC
+N01241,RTVC Noticias
+N01242,RTVC
+N01242,RTVC Noticias
+N01243,RTVC
+N01243,RTVC Noticias
+N01244,RTVC
+N01245,RTVC
+N01246,Radio Nacional
+N01247,Directivos
+N01247,Radio Nacional
+N01248,Radio Nacional
+N01249,Emisoras de Paz
+N01249,Radio Nacional
+N01250,Radio Nacional
 N01251,RTVC
 N01252,RTVC
 N01253,RTVC
+N01253,Señal Memoria
 N01254,RTVC
 N01255,RTVC
 N01256,RTVC
-N01256,Señal Colombia
-N01257,Directivos
 N01257,RTVC
-N01257,Señal Colombia
 N01258,RTVC
 N01259,RTVC
 N01260,RTVC
 N01261,RTVC
+N01261,Señal Colombia
+N01262,Directivos
 N01262,RTVC
+N01262,Señal Colombia
 N01263,RTVC
 N01264,RTVC
 N01265,RTVC
 N01266,RTVC
 N01267,RTVC
-N01268,Comunicados
 N01268,RTVC
 N01269,RTVC
-N01269,RTVC Noticias
-N01269,Radio Nacional
 N01270,RTVC
 N01271,RTVC
 N01272,RTVC
-N01272,RTVC Noticias
+N01273,Comunicados
 N01273,RTVC
-N01273,RTVC Noticias
 N01274,RTVC
 N01274,RTVC Noticias
+N01274,Radio Nacional
 N01275,RTVC
-N01275,RTVC Noticias
 N01276,RTVC
-N01276,Radio Nacional
 N01277,RTVC
+N01277,RTVC Noticias
 N01278,RTVC
 N01278,RTVC Noticias
-N01278,Radio Nacional
 N01279,RTVC
+N01279,RTVC Noticias
 N01280,RTVC
+N01280,RTVC Noticias
 N01281,RTVC
+N01281,Radio Nacional
 N01282,RTVC
+N01283,RTVC
 N01283,RTVC Noticias
-N01284,Radio Nacional
-N01285,Emisoras de Paz
-N01285,Radio Nacional
-N01286,Radio Nacional
-N01287,Radio Nacional
-N01288,Emisoras de Paz
-N01288,Radio Nacional
+N01283,Radio Nacional
+N01284,RTVC
+N01285,RTVC
+N01286,RTVC
+N01287,RTVC
+N01288,RTVC Noticias
 N01289,Radio Nacional
+N01290,Emisoras de Paz
 N01290,Radio Nacional
 N01291,Radio Nacional
 N01292,Radio Nacional
 N01293,Emisoras de Paz
-N01294,Señal Colombia
-N01295,Señal Colombia
-N01296,Radiónica
-N01297,Directivos
-N01298,Directivos
-N01298,RTVC
-N01299,Directivos
-N01299,RTVC
-N01299,Señal Memoria
-N01300,RTVC
-N01301,RTVC
-N01301,RTVC Noticias
-N01301,Radio Nacional
-N01302,RTVC
-N01302,RTVC Noticias
+N01293,Radio Nacional
+N01294,Radio Nacional
+N01295,Radio Nacional
+N01296,Radio Nacional
+N01297,Radio Nacional
+N01298,Emisoras de Paz
+N01299,Señal Colombia
+N01300,Señal Colombia
+N01301,Radiónica
+N01302,Directivos
+N01303,Directivos
 N01303,RTVC
-N01303,RTVC Noticias
-N01303,Radio Nacional
+N01304,Directivos
 N01304,RTVC
-N01304,RTVC Noticias
+N01304,Señal Memoria
 N01305,RTVC
 N01306,RTVC
+N01306,RTVC Noticias
+N01306,Radio Nacional
 N01307,RTVC
 N01307,RTVC Noticias
+N01308,RTVC
 N01308,RTVC Noticias
+N01308,Radio Nacional
+N01309,RTVC
 N01309,RTVC Noticias
-N01310,Emisoras de Paz
-N01310,Radio Nacional
-N01311,Radio Nacional
-N01312,Radio Nacional
-N01313,Radio Nacional
-N01314,Emisoras de Paz
-N01314,Radio Nacional
+N01310,RTVC
+N01311,RTVC
+N01312,RTVC
+N01312,RTVC Noticias
+N01313,RTVC Noticias
+N01314,RTVC Noticias
+N01315,Emisoras de Paz
 N01315,Radio Nacional
-N01316,Emisoras de Paz
-N01317,Emisoras de Paz
-N01318,Señal Colombia
-N01319,Radiónica
-N01320,Radiónica
-N01321,Radiónica
-N01322,RTVC
-N01322,Señal Colombia
-N01322,Señal Memoria
-N01323,RTVC
-N01323,RTVC Noticias
-N01324,RTVC
-N01324,RTVC Noticias
-N01325,RTVC
-N01325,RTVC Noticias
-N01325,Radio Nacional
-N01326,RTVC Noticias
-N01327,Radio Nacional
-N01328,Radio Nacional
-N01329,Radio Nacional
+N01316,Radio Nacional
+N01317,Radio Nacional
+N01318,Radio Nacional
+N01319,Emisoras de Paz
+N01319,Radio Nacional
+N01320,Radio Nacional
+N01321,Emisoras de Paz
+N01322,Emisoras de Paz
+N01323,Señal Colombia
+N01324,Radiónica
+N01325,Radiónica
+N01326,Radiónica
+N01327,RTVC
+N01327,Señal Colombia
+N01327,Señal Memoria
+N01328,RTVC
+N01328,RTVC Noticias
+N01329,RTVC
+N01329,RTVC Noticias
+N01330,RTVC
+N01330,RTVC Noticias
 N01330,Radio Nacional
-N01331,Radio Nacional
-N01332,Señal Colombia
-N01333,Señal Colombia
-N01334,RTVC
-N01335,RTVC
-N01336,RTVC
+N01331,RTVC Noticias
+N01332,Radio Nacional
+N01333,Radio Nacional
+N01334,Radio Nacional
+N01335,Radio Nacional
 N01336,Radio Nacional
-N01336,Señal Colombia
-N01336,Señal Memoria
-N01337,RTVC
-N01338,RTVC Noticias
-N01338,Radio Nacional
-N01339,RTVC Noticias
-N01340,RTVC Noticias
-N01341,RTVC Noticias
-N01342,RTVC Noticias
+N01337,Señal Colombia
+N01338,Señal Colombia
+N01339,RTVC
+N01340,RTVC
+N01341,RTVC
+N01341,Radio Nacional
+N01341,Señal Colombia
+N01341,Señal Memoria
+N01342,RTVC
 N01343,RTVC Noticias
+N01343,Radio Nacional
 N01344,RTVC Noticias
 N01345,RTVC Noticias
 N01346,RTVC Noticias
-N01347,Radio Nacional
-N01348,Radio Nacional
-N01349,Radio Nacional
-N01350,Señal Colombia
-N01351,Señal Colombia
-N01351,Señal Memoria
-N01352,Radiónica
-N01353,Radiónica
-N01354,Radiónica
-N01355,Señal Memoria
-N01356,Canal Institucional
-N01357,RTVC
-N01358,RTVC Noticias
-N01359,RTVC Noticias
-N01360,RTVC Noticias
-N01361,RTVC Noticias
-N01362,RTVC Noticias
-N01363,Radio Nacional
-N01364,Señal Colombia
-N01365,Radiónica
-N01366,Radiónica
-N01367,Radiónica
-N01368,Canal Institucional
-N01368,RTVC
-N01369,RTVC Noticias
-N01370,RTVC Noticias
-N01371,RTVC Noticias
-N01372,RTVC Noticias
-N01373,RTVC Noticias
+N01347,RTVC Noticias
+N01348,RTVC Noticias
+N01349,RTVC Noticias
+N01350,RTVC Noticias
+N01351,RTVC Noticias
+N01352,Radio Nacional
+N01353,Radio Nacional
+N01354,Radio Nacional
+N01355,Señal Colombia
+N01356,Señal Colombia
+N01356,Señal Memoria
+N01357,Radiónica
+N01358,Radiónica
+N01359,Radiónica
+N01360,Señal Memoria
+N01361,Canal Institucional
+N01362,RTVC
+N01363,RTVC Noticias
+N01364,RTVC Noticias
+N01365,RTVC Noticias
+N01366,RTVC Noticias
+N01367,RTVC Noticias
+N01368,Radio Nacional
+N01369,Señal Colombia
+N01370,Radiónica
+N01371,Radiónica
+N01372,Radiónica
+N01373,Canal Institucional
+N01373,RTVC
 N01374,RTVC Noticias
 N01375,RTVC Noticias
 N01376,RTVC Noticias
 N01377,RTVC Noticias
 N01378,RTVC Noticias
-N01379,Radio Nacional
-N01380,Radio Nacional
-N01381,Radio Nacional
-N01382,Radio Nacional
-N01383,Emisoras de Paz
-N01383,Radio Nacional
-N01384,Señal Colombia
-N01384,Señal Memoria
-N01385,Señal Colombia
-N01386,Señal Colombia
-N01387,Señal Colombia
-N01387,Señal Memoria
-N01388,Canal Institucional
-N01388,Señal Colombia
-N01388,Señal Memoria
+N01379,RTVC Noticias
+N01380,RTVC Noticias
+N01381,RTVC Noticias
+N01382,RTVC Noticias
+N01383,RTVC Noticias
+N01384,Radio Nacional
+N01385,Radio Nacional
+N01386,Radio Nacional
+N01387,Radio Nacional
+N01388,Emisoras de Paz
+N01388,Radio Nacional
 N01389,Señal Colombia
-N01390,Radiónica
-N01391,Radiónica
-N01392,RTVC
-N01393,RTVC
-N01394,Canal Institucional
-N01394,RTVC
-N01394,RTVCPlay
-N01394,Radio Nacional
-N01395,RTVC Noticias
-N01396,RTVC Noticias
-N01397,RTVC Noticias
-N01398,RTVC Noticias
-N01399,RTVC Noticias
+N01389,Señal Memoria
+N01390,Señal Colombia
+N01391,Señal Colombia
+N01392,Señal Colombia
+N01392,Señal Memoria
+N01393,Canal Institucional
+N01393,Señal Colombia
+N01393,Señal Memoria
+N01394,Señal Colombia
+N01395,Radiónica
+N01396,Radiónica
+N01397,RTVC
+N01398,RTVC
+N01399,Canal Institucional
+N01399,RTVC
+N01399,RTVCPlay
+N01399,Radio Nacional
 N01400,RTVC Noticias
 N01401,RTVC Noticias
 N01402,RTVC Noticias
@@ -2251,803 +2251,785 @@ N01404,RTVC Noticias
 N01405,RTVC Noticias
 N01406,RTVC Noticias
 N01407,RTVC Noticias
-N01408,Radio Nacional
-N01409,Radio Nacional
-N01409,Señal Colombia
-N01410,Radio Nacional
-N01411,Radio Nacional
-N01412,Radio Nacional
-N01413,Emisoras de Paz
+N01408,RTVC Noticias
+N01409,RTVC Noticias
+N01410,RTVC Noticias
+N01411,RTVC Noticias
+N01412,RTVC Noticias
+N01413,Radio Nacional
+N01414,Radio Nacional
 N01414,Señal Colombia
-N01415,Señal Colombia
-N01416,Radiónica
-N01417,Radiónica
-N01418,Radiónica
-N01419,RTVC
-N01420,Canal Institucional
-N01420,Emisoras de Paz
-N01420,RTVC
-N01420,RTVCPlay
-N01420,Radio Nacional
-N01421,RTVC
-N01422,RTVC
-N01422,RTVC Noticias
-N01422,Radio Nacional
-N01423,RTVC
-N01424,Canal Institucional
-N01424,Emisoras de Paz
+N01415,Radio Nacional
+N01416,Radio Nacional
+N01417,Radio Nacional
+N01418,Emisoras de Paz
+N01419,Señal Colombia
+N01420,Señal Colombia
+N01421,Radiónica
+N01422,Radiónica
+N01423,Radiónica
 N01424,RTVC
-N01424,RTVC Noticias
+N01425,Canal Institucional
+N01425,Emisoras de Paz
 N01425,RTVC
-N01425,Señal Colombia
-N01426,RTVC Noticias
+N01425,RTVCPlay
+N01425,Radio Nacional
+N01426,RTVC
+N01427,RTVC
 N01427,RTVC Noticias
-N01428,RTVC Noticias
+N01427,Radio Nacional
+N01428,RTVC
+N01429,Canal Institucional
+N01429,Emisoras de Paz
+N01429,RTVC
 N01429,RTVC Noticias
-N01430,RTVC Noticias
+N01430,RTVC
+N01430,Señal Colombia
 N01431,RTVC Noticias
 N01432,RTVC Noticias
 N01433,RTVC Noticias
 N01434,RTVC Noticias
 N01435,RTVC Noticias
-N01436,Radio Nacional
-N01437,Emisoras de Paz
-N01437,Radio Nacional
-N01438,Radio Nacional
-N01439,Radio Nacional
-N01440,Emisoras de Paz
-N01441,Emisoras de Paz
-N01442,Señal Colombia
-N01443,Señal Colombia
-N01444,Señal Colombia
-N01445,Señal Colombia
-N01446,Radiónica
-N01447,Radiónica
-N01448,Radiónica
-N01449,Directivos
-N01450,Directivos
-N01451,RTVC
-N01452,RTVC
-N01453,Canal Institucional
-N01453,Emisoras de Paz
-N01453,RTVC
-N01453,RTVC Noticias
+N01436,RTVC Noticias
+N01437,RTVC Noticias
+N01438,RTVC Noticias
+N01439,RTVC Noticias
+N01440,RTVC Noticias
+N01441,Radio Nacional
+N01442,Emisoras de Paz
+N01442,Radio Nacional
+N01443,Radio Nacional
+N01444,Radio Nacional
+N01445,Emisoras de Paz
+N01446,Emisoras de Paz
+N01447,Señal Colombia
+N01448,Señal Colombia
+N01449,Señal Colombia
+N01450,Señal Colombia
+N01451,Radiónica
+N01452,Radiónica
+N01453,Radiónica
 N01454,Directivos
-N01454,RTVC
-N01455,RTVC
+N01455,Directivos
 N01456,RTVC
 N01457,RTVC
-N01458,Comunicados
+N01458,Canal Institucional
+N01458,Emisoras de Paz
 N01458,RTVC
+N01458,RTVC Noticias
+N01459,Directivos
 N01459,RTVC
-N01459,Señal Colombia
 N01460,RTVC
-N01460,Señal Colombia
-N01460,Señal Memoria
 N01461,RTVC
 N01462,RTVC
-N01462,RTVC Noticias
-N01463,Canal Institucional
+N01463,Comunicados
 N01463,RTVC
-N01463,RTVCPlay
-N01464,RTVC Noticias
-N01465,RTVC Noticias
-N01466,RTVC Noticias
+N01464,RTVC
+N01464,Señal Colombia
+N01465,RTVC
+N01465,Señal Colombia
+N01465,Señal Memoria
+N01466,RTVC
+N01467,RTVC
 N01467,RTVC Noticias
-N01468,Radio Nacional
-N01469,Radio Nacional
-N01470,Radio Nacional
-N01471,Radio Nacional
-N01472,Señal Colombia
-N01473,Señal Colombia
-N01474,Señal Colombia
-N01475,Señal Colombia
-N01476,Señal Colombia
+N01468,Canal Institucional
+N01468,RTVC
+N01468,RTVCPlay
+N01469,RTVC Noticias
+N01470,RTVC Noticias
+N01471,RTVC Noticias
+N01472,RTVC Noticias
+N01473,Radio Nacional
+N01474,Radio Nacional
+N01475,Radio Nacional
+N01476,Radio Nacional
 N01477,Señal Colombia
-N01478,Radiónica
-N01479,Radiónica
-N01480,Radiónica
-N01481,Radiónica
-N01482,Radiónica
-N01483,Señal Memoria
+N01478,Señal Colombia
+N01479,Señal Colombia
+N01480,Señal Colombia
+N01481,Señal Colombia
+N01482,Señal Colombia
+N01483,Radiónica
 N01484,Radiónica
-N01485,RTVC
-N01485,Señal Colombia
-N01485,Señal Memoria
-N01486,RTVC Noticias
-N01487,RTVC Noticias
-N01488,RTVC Noticias
-N01489,RTVC Noticias
-N01490,RTVC Noticias
-N01491,Canal Institucional
-N01491,Radio Nacional
-N01492,Emisoras de Paz
-N01492,Radio Nacional
-N01493,Radio Nacional
-N01494,Canal Institucional
-N01495,Radiónica
-N01496,Radiónica
+N01485,Radiónica
+N01486,Radiónica
+N01487,Radiónica
+N01488,Señal Memoria
+N01489,Radiónica
+N01490,RTVC
+N01490,Señal Colombia
+N01490,Señal Memoria
+N01491,RTVC Noticias
+N01492,RTVC Noticias
+N01493,RTVC Noticias
+N01494,RTVC Noticias
+N01495,RTVC Noticias
+N01496,Canal Institucional
+N01496,Radio Nacional
+N01497,Emisoras de Paz
 N01497,Radio Nacional
-N01498,Canal Institucional
-N01498,RTVC
-N01498,RTVC Noticias
+N01498,Radio Nacional
 N01499,Canal Institucional
-N01499,RTVC
-N01499,RTVCPlay
-N01499,Radio Nacional
-N01500,RTVC Noticias
-N01501,RTVC Noticias
-N01502,RTVC Noticias
-N01503,Radio Nacional
+N01500,Radiónica
+N01501,Radiónica
+N01502,Radio Nacional
+N01503,Canal Institucional
+N01503,RTVC
+N01503,RTVC Noticias
+N01504,Canal Institucional
+N01504,RTVC
+N01504,RTVCPlay
 N01504,Radio Nacional
-N01505,Emisoras de Paz
-N01506,Emisoras de Paz
-N01507,Señal Colombia
-N01508,Radiónica
-N01509,Radiónica
-N01510,Radiónica
-N01511,RTVC
-N01512,RTVC
-N01512,Señal Memoria
-N01513,RTVC Noticias
-N01514,RTVC Noticias
-N01515,RTVC Noticias
-N01516,RTVC Noticias
-N01517,RTVC Noticias
+N01505,RTVC Noticias
+N01506,RTVC Noticias
+N01507,RTVC Noticias
+N01508,Radio Nacional
+N01509,Radio Nacional
+N01510,Emisoras de Paz
+N01511,Emisoras de Paz
+N01512,Señal Colombia
+N01513,Radiónica
+N01514,Radiónica
+N01515,Radiónica
+N01516,RTVC
+N01517,RTVC
+N01517,Señal Memoria
 N01518,RTVC Noticias
 N01519,RTVC Noticias
 N01520,RTVC Noticias
 N01521,RTVC Noticias
 N01522,RTVC Noticias
-N01523,Radio Nacional
-N01524,Radio Nacional
-N01525,Radio Nacional
-N01526,Radio Nacional
-N01527,Radio Nacional
+N01523,RTVC Noticias
+N01524,RTVC Noticias
+N01525,RTVC Noticias
+N01526,RTVC Noticias
+N01527,RTVC Noticias
 N01528,Radio Nacional
 N01529,Radio Nacional
-N01530,Señal Colombia
-N01531,Señal Colombia
-N01532,Canal Institucional
-N01533,Radiónica
-N01534,Radiónica
-N01535,RTVC
+N01530,Radio Nacional
+N01531,Radio Nacional
+N01532,Radio Nacional
+N01533,Radio Nacional
+N01534,Radio Nacional
 N01535,Señal Colombia
-N01535,Señal Memoria
-N01536,RTVC
-N01536,RTVC Noticias
-N01537,RTVC
-N01537,RTVC Noticias
-N01538,RTVC
-N01538,Señal Memoria
-N01539,RTVC Noticias
-N01540,RTVC Noticias
+N01536,Señal Colombia
+N01537,Canal Institucional
+N01538,Radiónica
+N01539,Radiónica
+N01540,RTVC
+N01540,Señal Colombia
+N01540,Señal Memoria
+N01541,RTVC
 N01541,RTVC Noticias
+N01542,RTVC
 N01542,RTVC Noticias
-N01543,RTVC Noticias
+N01543,RTVC
+N01543,Señal Memoria
 N01544,RTVC Noticias
 N01545,RTVC Noticias
 N01546,RTVC Noticias
 N01547,RTVC Noticias
 N01548,RTVC Noticias
-N01549,Radio Nacional
-N01550,Radio Nacional
-N01551,Radio Nacional
-N01552,Radio Nacional
-N01553,Radio Nacional
-N01554,Señal Colombia
-N01555,Señal Colombia
-N01556,Radiónica
-N01557,Radiónica
-N01558,Radiónica
-N01559,Canal Institucional
-N01559,RTVC
-N01559,RTVCPlay
-N01559,Radio Nacional
-N01560,RTVC
-N01560,Radio Nacional
-N01561,RTVC
-N01561,RTVC Noticias
-N01562,RTVC
-N01562,RTVC Noticias
-N01563,RTVC
+N01549,RTVC Noticias
+N01550,RTVC Noticias
+N01551,RTVC Noticias
+N01552,RTVC Noticias
+N01553,RTVC Noticias
+N01554,Radio Nacional
+N01555,Radio Nacional
+N01556,Radio Nacional
+N01557,Radio Nacional
+N01558,Radio Nacional
+N01559,Señal Colombia
+N01560,Señal Colombia
+N01561,Radiónica
+N01562,Radiónica
+N01563,Radiónica
+N01564,Canal Institucional
 N01564,RTVC
-N01564,Señal Colombia
-N01564,Señal Memoria
-N01565,RTVC Noticias
+N01564,RTVCPlay
+N01564,Radio Nacional
+N01565,RTVC
+N01565,Radio Nacional
+N01566,RTVC
 N01566,RTVC Noticias
+N01567,RTVC
 N01567,RTVC Noticias
-N01568,RTVC Noticias
-N01569,RTVC Noticias
-N01570,Emisoras de Paz
-N01570,Radio Nacional
-N01571,Radio Nacional
-N01572,Emisoras de Paz
-N01572,Radio Nacional
-N01573,Emisoras de Paz
-N01573,Radio Nacional
-N01574,Emisoras de Paz
-N01575,Señal Colombia
-N01576,Señal Colombia
-N01577,Señal Colombia
-N01578,Señal Colombia
-N01579,Señal Colombia
+N01568,RTVC
+N01569,RTVC
+N01569,Señal Colombia
+N01569,Señal Memoria
+N01570,RTVC Noticias
+N01571,RTVC Noticias
+N01572,RTVC Noticias
+N01573,RTVC Noticias
+N01574,RTVC Noticias
+N01575,Emisoras de Paz
+N01575,Radio Nacional
+N01576,Radio Nacional
+N01577,Emisoras de Paz
+N01577,Radio Nacional
+N01578,Emisoras de Paz
+N01578,Radio Nacional
+N01579,Emisoras de Paz
 N01580,Señal Colombia
-N01581,Radiónica
-N01582,Radiónica
-N01583,Radiónica
-N01584,Radiónica
-N01585,Radiónica
+N01581,Señal Colombia
+N01582,Señal Colombia
+N01583,Señal Colombia
+N01584,Señal Colombia
+N01585,Señal Colombia
 N01586,Radiónica
 N01587,Radiónica
 N01588,Radiónica
 N01589,Radiónica
 N01590,Radiónica
 N01591,Radiónica
-N01592,RTVC
-N01592,Radio Nacional
-N01593,RTVC
-N01593,RTVC Noticias
-N01594,RTVC
-N01594,RTVCPlay
-N01595,Canal Institucional
-N01595,RTVC Noticias
-N01596,RTVC Noticias
-N01597,RTVC Noticias
+N01592,Radiónica
+N01593,Radiónica
+N01594,Radiónica
+N01595,Radiónica
+N01596,Radiónica
+N01597,RTVC
+N01597,Radio Nacional
+N01598,RTVC
 N01598,RTVC Noticias
-N01599,RTVC Noticias
+N01599,RTVC
+N01599,RTVCPlay
+N01600,Canal Institucional
 N01600,RTVC Noticias
-N01601,Radio Nacional
-N01602,Radio Nacional
-N01603,Emisoras de Paz
-N01603,Radio Nacional
-N01604,Radio Nacional
-N01605,Señal Colombia
-N01605,Señal Memoria
-N01606,Señal Colombia
-N01607,Señal Colombia
-N01608,Señal Colombia
-N01609,Señal Colombia
+N01601,RTVC Noticias
+N01602,RTVC Noticias
+N01603,RTVC Noticias
+N01604,RTVC Noticias
+N01605,RTVC Noticias
+N01606,Radio Nacional
+N01607,Radio Nacional
+N01608,Emisoras de Paz
+N01608,Radio Nacional
+N01609,Radio Nacional
 N01610,Señal Colombia
+N01610,Señal Memoria
 N01611,Señal Colombia
 N01612,Señal Colombia
-N01613,Radiónica
-N01614,Radiónica
-N01615,Radiónica
-N01616,Radiónica
-N01617,Radiónica
+N01613,Señal Colombia
+N01614,Señal Colombia
+N01615,Señal Colombia
+N01616,Señal Colombia
+N01617,Señal Colombia
 N01618,Radiónica
-N01619,RTVC
-N01620,RTVC
-N01621,RTVC Noticias
-N01622,RTVC Noticias
-N01623,RTVC Noticias
-N01624,RTVC Noticias
-N01625,Radio Nacional
-N01626,Radio Nacional
-N01627,Radio Nacional
-N01628,Radio Nacional
-N01629,Radio Nacional
-N01630,Emisoras de Paz
+N01619,Radiónica
+N01620,Radiónica
+N01621,Radiónica
+N01622,Radiónica
+N01623,Radiónica
+N01624,RTVC
+N01625,RTVC
+N01626,RTVC Noticias
+N01627,RTVC Noticias
+N01628,RTVC Noticias
+N01629,RTVC Noticias
 N01630,Radio Nacional
 N01631,Radio Nacional
-N01632,Emisoras de Paz
-N01633,RTVCPlay
-N01633,Señal Colombia
-N01634,Señal Colombia
-N01635,Canal Institucional
-N01636,Canal Institucional
-N01636,Señal Memoria
-N01637,RTVCPlay
-N01638,Radiónica
-N01639,RTVC
-N01639,Señal Memoria
+N01632,Radio Nacional
+N01633,Radio Nacional
+N01634,Radio Nacional
+N01635,Emisoras de Paz
+N01635,Radio Nacional
+N01636,Radio Nacional
+N01637,Emisoras de Paz
+N01638,RTVCPlay
+N01638,Señal Colombia
+N01639,Señal Colombia
 N01640,Canal Institucional
-N01640,RTVC
-N01640,RTVCPlay
-N01640,Radio Nacional
-N01640,Señal Memoria
 N01641,Canal Institucional
-N01641,RTVC
-N01641,RTVCPlay
-N01642,RTVC Noticias
-N01643,RTVC Noticias
-N01643,Señal Colombia
-N01644,RTVC Noticias
-N01645,RTVC Noticias
+N01641,Señal Memoria
+N01642,RTVCPlay
+N01643,Radiónica
+N01644,RTVC
+N01644,Señal Memoria
+N01645,Canal Institucional
+N01645,RTVC
+N01645,RTVCPlay
+N01645,Radio Nacional
+N01645,Señal Memoria
 N01646,Canal Institucional
-N01646,RTVC Noticias
-N01647,Radio Nacional
-N01648,Radio Nacional
-N01649,Radio Nacional
-N01650,Radio Nacional
-N01650,Señal Colombia
-N01651,Señal Colombia
-N01652,Señal Colombia
-N01653,Señal Colombia
-N01654,Radiónica
-N01655,Radiónica
-N01656,Radiónica
-N01657,Canal Institucional
-N01657,RTVC
-N01657,RTVC Noticias
-N01658,RTVC
-N01658,RTVC Noticias
-N01658,Radio Nacional
+N01646,RTVC
+N01646,RTVCPlay
+N01647,RTVC Noticias
+N01648,RTVC Noticias
+N01648,Señal Colombia
+N01649,RTVC Noticias
+N01650,RTVC Noticias
+N01651,Canal Institucional
+N01651,RTVC Noticias
+N01652,Radio Nacional
+N01653,Radio Nacional
+N01654,Radio Nacional
+N01655,Radio Nacional
+N01655,Señal Colombia
+N01656,Señal Colombia
+N01657,Señal Colombia
 N01658,Señal Colombia
-N01659,RTVC
-N01659,RTVC Noticias
-N01660,RTVC Noticias
-N01661,RTVC Noticias
+N01659,Radiónica
+N01660,Radiónica
+N01661,Radiónica
+N01662,Canal Institucional
+N01662,RTVC
 N01662,RTVC Noticias
-N01663,Emisoras de Paz
+N01663,RTVC
+N01663,RTVC Noticias
 N01663,Radio Nacional
 N01663,Señal Colombia
-N01664,Radio Nacional
-N01665,Radio Nacional
-N01666,Radio Nacional
-N01667,Radio Nacional
+N01664,RTVC
+N01664,RTVC Noticias
+N01665,RTVC Noticias
+N01666,RTVC Noticias
+N01667,RTVC Noticias
+N01668,Emisoras de Paz
+N01668,Radio Nacional
 N01668,Señal Colombia
-N01669,Radiónica
-N01670,Canal Institucional
-N01670,Señal Memoria
-N01671,RTVC
-N01671,RTVC Noticias
-N01671,Señal Colombia
-N01672,RTVC Noticias
-N01673,RTVC Noticias
-N01674,RTVC Noticias
-N01675,RTVC Noticias
+N01669,Radio Nacional
+N01670,Radio Nacional
+N01671,Radio Nacional
+N01672,Radio Nacional
+N01673,Señal Colombia
+N01674,Radiónica
+N01675,Canal Institucional
+N01675,Señal Memoria
+N01676,RTVC
 N01676,RTVC Noticias
+N01676,Señal Colombia
 N01677,RTVC Noticias
-N01678,Radio Nacional
-N01679,Radio Nacional
-N01680,Radio Nacional
-N01681,Señal Colombia
-N01682,Radiónica
-N01683,Radiónica
-N01684,Radiónica
-N01685,Radiónica
-N01686,RTVC
-N01687,RTVC
-N01688,RTVC
-N01689,RTVC
-N01689,RTVCPlay
-N01689,Radio Nacional
-N01689,Señal Colombia
-N01690,RTVC
+N01678,RTVC Noticias
+N01679,RTVC Noticias
+N01680,RTVC Noticias
+N01681,RTVC Noticias
+N01682,RTVC Noticias
+N01683,Radio Nacional
+N01684,Radio Nacional
+N01685,Radio Nacional
+N01686,Señal Colombia
+N01687,Radiónica
+N01688,Radiónica
+N01689,Radiónica
+N01690,Radiónica
 N01691,RTVC
-N01691,RTVC Noticias
 N01692,RTVC
 N01693,RTVC
 N01694,RTVC
+N01694,RTVCPlay
+N01694,Radio Nacional
+N01694,Señal Colombia
 N01695,RTVC
 N01696,RTVC
-N01697,RTVC Noticias
-N01698,RTVC Noticias
-N01699,RTVC Noticias
-N01700,RTVC Noticias
-N01701,RTVC Noticias
-N01701,Radio Nacional
+N01696,RTVC Noticias
+N01697,RTVC
+N01698,RTVC
+N01699,RTVC
+N01700,RTVC
+N01701,RTVC
 N01702,RTVC Noticias
 N01703,RTVC Noticias
-N01704,Radio Nacional
-N01705,Radio Nacional
+N01704,RTVC Noticias
+N01705,RTVC Noticias
+N01706,RTVC Noticias
 N01706,Radio Nacional
-N01707,Radio Nacional
-N01708,Radio Nacional
+N01707,RTVC Noticias
+N01708,RTVC Noticias
 N01709,Radio Nacional
-N01709,Señal Colombia
-N01710,Emisoras de Paz
-N01711,Señal Colombia
-N01712,Señal Colombia
-N01713,Radiónica
-N01714,Radiónica
-N01716,Emisoras de Paz
-N01716,Radio Nacional
-N01717,Emisoras de Paz
-N01718,RTVC
-N01718,Radio Nacional
-N01718,Señal Colombia
-N01719,RTVC
-N01719,Radio Nacional
-N01719,Señal Colombia
-N01720,RTVC
-N01720,RTVC Noticias
-N01721,RTVC
-N01721,RTVC Noticias
-N01722,RTVC
+N01710,Radio Nacional
+N01711,Radio Nacional
+N01712,Radio Nacional
+N01713,Radio Nacional
+N01714,Radio Nacional
+N01714,Señal Colombia
+N01715,Emisoras de Paz
+N01716,Señal Colombia
+N01717,Señal Colombia
+N01718,Radiónica
+N01719,Radiónica
+N01721,Emisoras de Paz
+N01721,Radio Nacional
+N01722,Emisoras de Paz
 N01723,RTVC
-N01723,RTVC Noticias
 N01723,Radio Nacional
+N01723,Señal Colombia
 N01724,RTVC
-N01725,Comunicados
+N01724,Radio Nacional
+N01724,Señal Colombia
 N01725,RTVC
+N01725,RTVC Noticias
 N01726,RTVC
-N01726,Radio Nacional
-N01726,Señal Colombia
+N01726,RTVC Noticias
 N01727,RTVC
+N01728,RTVC
 N01728,RTVC Noticias
-N01728,Señal Colombia
-N01729,RTVC Noticias
-N01730,RTVC Noticias
-N01731,RTVC Noticias
-N01732,RTVC Noticias
+N01728,Radio Nacional
+N01729,RTVC
+N01730,Comunicados
+N01730,RTVC
+N01731,RTVC
+N01731,Radio Nacional
+N01731,Señal Colombia
+N01732,RTVC
 N01733,RTVC Noticias
+N01733,Señal Colombia
 N01734,RTVC Noticias
 N01735,RTVC Noticias
 N01736,RTVC Noticias
 N01737,RTVC Noticias
 N01738,RTVC Noticias
 N01739,RTVC Noticias
-N01740,Radio Nacional
-N01740,Señal Colombia
-N01741,Radio Nacional
-N01742,Radio Nacional
-N01743,Emisoras de Paz
-N01744,Señal Colombia
+N01740,RTVC Noticias
+N01741,RTVC Noticias
+N01742,RTVC Noticias
+N01743,RTVC Noticias
+N01744,RTVC Noticias
+N01745,Radio Nacional
 N01745,Señal Colombia
-N01746,Canal Institucional
-N01746,RTVCPlay
-N01746,Señal Memoria
-N01747,Radiónica
-N01748,Radiónica
-N01749,Radiónica
-N01750,Radiónica
-N01751,Radiónica
-N01752,RTVC
-N01755,Emisoras de Paz
-N01756,RTVC
-N01756,Señal Colombia
-N01756,Señal Memoria
+N01746,Radio Nacional
+N01747,Radio Nacional
+N01748,Emisoras de Paz
+N01749,Señal Colombia
+N01750,Señal Colombia
+N01751,Canal Institucional
+N01751,RTVCPlay
+N01751,Señal Memoria
+N01752,Radiónica
+N01753,Radiónica
+N01754,Radiónica
+N01755,Radiónica
+N01756,Radiónica
 N01757,RTVC
-N01757,RTVC Noticias
-N01758,RTVC
-N01758,RTVC Noticias
-N01759,RTVC Noticias
-N01760,RTVC Noticias
-N01761,RTVC Noticias
+N01760,Emisoras de Paz
+N01761,RTVC
+N01761,Señal Colombia
+N01761,Señal Memoria
+N01762,RTVC
 N01762,RTVC Noticias
+N01763,RTVC
 N01763,RTVC Noticias
 N01764,RTVC Noticias
 N01765,RTVC Noticias
 N01766,RTVC Noticias
 N01767,RTVC Noticias
-N01768,Radio Nacional
-N01769,Radio Nacional
-N01770,Comunicados
-N01770,Radio Nacional
-N01771,Señal Colombia
-N01772,Señal Colombia
-N01773,Señal Colombia
-N01774,Señal Colombia
-N01775,Señal Colombia
-N01776,Canal Institucional
-N01777,Canal Institucional
-N01778,Canal Institucional
-N01779,Radiónica
-N01780,Radiónica
-N01781,Radiónica
-N01782,Señal Memoria
-N01783,Emisoras de Paz
-N01784,Radio Nacional
-N01785,Emisoras de Paz
-N01786,RTVC
-N01786,RTVCPlay
-N01786,Señal Memoria
-N01787,RTVC
-N01788,RTVC
-N01789,Canal Institucional
-N01789,Directivos
-N01789,RTVC
-N01789,RTVCPlay
+N01768,RTVC Noticias
+N01769,RTVC Noticias
+N01770,RTVC Noticias
+N01771,RTVC Noticias
+N01772,RTVC Noticias
+N01773,Radio Nacional
+N01774,Radio Nacional
+N01775,Comunicados
+N01775,Radio Nacional
+N01776,Señal Colombia
+N01777,Señal Colombia
+N01778,Señal Colombia
+N01779,Señal Colombia
+N01780,Señal Colombia
+N01781,Canal Institucional
+N01782,Canal Institucional
+N01783,Canal Institucional
+N01784,Radiónica
+N01785,Radiónica
+N01786,Radiónica
+N01787,Señal Memoria
+N01788,Emisoras de Paz
 N01789,Radio Nacional
-N01790,RTVC
-N01790,Señal Colombia
-N01790,Señal Memoria
+N01790,Emisoras de Paz
 N01791,RTVC
+N01791,RTVCPlay
+N01791,Señal Memoria
 N01792,RTVC
 N01793,RTVC
-N01793,RTVC Noticias
-N01794,RTVC Noticias
-N01795,RTVC Noticias
-N01796,RTVC Noticias
-N01797,Radio Nacional
-N01798,Radio Nacional
-N01799,Radio Nacional
-N01800,Emisoras de Paz
-N01801,Señal Colombia
-N01802,Señal Colombia
-N01803,Señal Colombia
-N01804,Radiónica
-N01805,Radiónica
-N01806,Señal Memoria
-N01807,RTVC
+N01794,Canal Institucional
+N01794,Directivos
+N01794,RTVC
+N01794,RTVCPlay
+N01794,Radio Nacional
+N01795,RTVC
+N01795,Señal Colombia
+N01795,Señal Memoria
+N01796,RTVC
+N01797,RTVC
+N01798,RTVC
+N01798,RTVC Noticias
+N01799,RTVC Noticias
+N01800,RTVC Noticias
+N01801,RTVC Noticias
+N01802,Radio Nacional
+N01803,Radio Nacional
+N01804,Radio Nacional
+N01805,Emisoras de Paz
+N01806,Señal Colombia
 N01807,Señal Colombia
-N01807,Señal Memoria
-N01808,RTVC
-N01808,RTVC Noticias
-N01808,Radio Nacional
-N01809,RTVC
-N01809,RTVC Noticias
-N01809,Radio Nacional
-N01810,RTVC
-N01810,RTVC Noticias
-N01810,Radio Nacional
-N01810,Señal Colombia
-N01811,Radio Nacional
-N01812,Radio Nacional
-N01813,Emisoras de Paz
+N01808,Señal Colombia
+N01809,Radiónica
+N01810,Radiónica
+N01811,Señal Memoria
+N01812,RTVC
+N01812,Señal Colombia
+N01812,Señal Memoria
+N01813,RTVC
+N01813,RTVC Noticias
 N01813,Radio Nacional
+N01814,RTVC
+N01814,RTVC Noticias
 N01814,Radio Nacional
-N01815,Directivos
 N01815,RTVC
+N01815,RTVC Noticias
 N01815,Radio Nacional
 N01815,Señal Colombia
-N01816,Señal Colombia
-N01816,Señal Memoria
+N01816,Radio Nacional
 N01817,Radio Nacional
-N01817,Señal Colombia
-N01818,Radiónica
-N01819,Radiónica
-N01820,Radiónica
-N01821,RTVC
-N01821,RTVC Noticias
-N01822,RTVC
-N01822,RTVC Noticias
+N01818,Emisoras de Paz
+N01818,Radio Nacional
+N01819,Radio Nacional
+N01820,Directivos
+N01820,RTVC
+N01820,Radio Nacional
+N01820,Señal Colombia
+N01821,Señal Colombia
+N01821,Señal Memoria
 N01822,Radio Nacional
-N01823,Radio Nacional
-N01824,Radio Nacional
-N01825,Emisoras de Paz
-N01825,Radio Nacional
+N01822,Señal Colombia
+N01823,Radiónica
+N01824,Radiónica
+N01825,Radiónica
 N01826,RTVC
 N01826,RTVC Noticias
+N01827,RTVC
+N01827,RTVC Noticias
 N01827,Radio Nacional
-N01827,Señal Colombia
-N01828,Señal Colombia
-N01829,Señal Colombia
+N01828,Radio Nacional
+N01829,Radio Nacional
 N01830,Emisoras de Paz
 N01830,Radio Nacional
-N01831,Radio Nacional
-N01832,Emisoras de Paz
+N01831,RTVC
+N01831,RTVC Noticias
 N01832,Radio Nacional
-N01833,Radio Nacional
-N01834,RTVC
-N01835,RTVC
-N01835,RTVC Noticias
-N01836,RTVC Noticias
-N01837,Señal Colombia
-N01838,Señal Colombia
-N01839,Radiónica
+N01832,Señal Colombia
+N01833,Señal Colombia
+N01834,Señal Colombia
+N01835,Emisoras de Paz
+N01835,Radio Nacional
+N01836,Radio Nacional
+N01837,Emisoras de Paz
+N01837,Radio Nacional
+N01838,Radio Nacional
+N01839,RTVC
 N01840,RTVC
 N01840,RTVC Noticias
-N01840,Radio Nacional
-N01841,RTVC
-N01842,Emisoras de Paz
-N01843,Radiónica
-N01844,RTVC
-N01845,Canal Institucional
+N01841,RTVC Noticias
+N01842,Señal Colombia
+N01843,Señal Colombia
+N01844,Radiónica
 N01845,RTVC
-N01845,RTVCPlay
+N01845,RTVC Noticias
 N01845,Radio Nacional
 N01846,RTVC
-N01846,Señal Colombia
-N01846,Señal Memoria
-N01847,Canal Institucional
-N01847,RTVC
-N01847,RTVCPlay
-N01847,Radio Nacional
-N01847,Señal Colombia
-N01847,Señal Memoria
-N01848,Canal Institucional
-N01848,RTVC
-N01848,RTVCPlay
-N01848,Radio Nacional
-N01848,Señal Colombia
-N01848,Señal Memoria
+N01847,Emisoras de Paz
+N01848,Radiónica
 N01849,RTVC
-N01849,Radio Nacional
-N01849,Señal Colombia
-N01849,Señal Memoria
+N01850,Canal Institucional
+N01850,RTVC
+N01850,RTVCPlay
 N01850,Radio Nacional
+N01851,RTVC
 N01851,Señal Colombia
-N01852,Radiónica
-N01853,Radiónica
+N01851,Señal Memoria
+N01852,Canal Institucional
+N01852,RTVC
+N01852,RTVCPlay
+N01852,Radio Nacional
+N01852,Señal Colombia
+N01852,Señal Memoria
+N01853,Canal Institucional
+N01853,RTVC
+N01853,RTVCPlay
+N01853,Radio Nacional
+N01853,Señal Colombia
+N01853,Señal Memoria
 N01854,RTVC
-N01854,RTVC Noticias
-N01855,RTVC Noticias
+N01854,Radio Nacional
+N01854,Señal Colombia
+N01854,Señal Memoria
 N01855,Radio Nacional
-N01856,Radio Nacional
-N01857,RTVC
-N01857,Radio Nacional
-N01857,Señal Colombia
-N01857,Señal Memoria
-N01858,RTVC
-N01858,RTVC Noticias
-N01859,Emisoras de Paz
-N01859,Radio Nacional
-N01860,Señal Colombia
-N01861,RTVC Noticias
-N01862,Radiónica
+N01856,Señal Colombia
+N01857,Radiónica
+N01858,Radiónica
+N01859,RTVC
+N01859,RTVC Noticias
+N01860,RTVC Noticias
+N01860,Radio Nacional
+N01861,Radio Nacional
+N01862,RTVC
+N01862,Radio Nacional
+N01862,Señal Colombia
+N01862,Señal Memoria
 N01863,RTVC
 N01863,RTVC Noticias
-N01864,Señal Colombia
-N01865,Radio Nacional
-N01866,Canal Institucional
-N01866,RTVC
-N01866,RTVCPlay
-N01866,Señal Memoria
-N01867,RTVC
-N01867,Radio Nacional
-N01868,Radio Nacional
-N01869,RTVC
-N01869,RTVC Noticias
-N01869,Radio Nacional
-N01870,Radiónica
-N01871,Radio Nacional
-N01872,Señal Colombia
-N01872,Señal Memoria
-N01873,RTVC
+N01864,Emisoras de Paz
+N01864,Radio Nacional
+N01865,Señal Colombia
+N01866,RTVC Noticias
+N01867,Radiónica
+N01868,RTVC
+N01868,RTVC Noticias
+N01869,Señal Colombia
+N01870,Radio Nacional
+N01871,Canal Institucional
+N01871,RTVC
+N01871,RTVCPlay
+N01871,Señal Memoria
+N01872,RTVC
+N01872,Radio Nacional
+N01873,Radio Nacional
 N01874,RTVC
 N01874,RTVC Noticias
-N01875,RTVC
-N01875,RTVC Noticias
-N01875,Radio Nacional
-N01876,RTVC
-N01877,RTVC
-N01878,Señal Colombia
+N01874,Radio Nacional
+N01875,Radiónica
+N01876,Radio Nacional
+N01877,Señal Colombia
+N01877,Señal Memoria
+N01878,RTVC
 N01879,RTVC
+N01879,RTVC Noticias
 N01880,RTVC
-N01881,Radiónica
+N01880,RTVC Noticias
+N01880,Radio Nacional
+N01881,RTVC
 N01882,RTVC
-N01882,RTVC Noticias
-N01882,Radio Nacional
-N01883,RTVC
-N01883,RTVC Noticias
-N01883,Radio Nacional
-N01884,Radiónica
-N01885,Emisoras de Paz
-N01885,Radio Nacional
-N01886,Emisoras de Paz
-N01886,Programas
-N01886,Radio Nacional
-N01887,Emisoras de Paz
-N01887,Programas
+N01883,Señal Colombia
+N01884,RTVC
+N01885,RTVC
+N01886,Radiónica
+N01887,RTVC
+N01887,RTVC Noticias
 N01887,Radio Nacional
 N01888,RTVC
 N01888,RTVC Noticias
 N01888,Radio Nacional
 N01889,Radiónica
-N01890,Canal Institucional
-N01890,RTVC
-N01890,RTVC Noticias
+N01890,Emisoras de Paz
 N01890,Radio Nacional
+N01891,Emisoras de Paz
+N01891,Programas
 N01891,Radio Nacional
-N01892,Señal Colombia
-N01893,Radiónica
-N01894,Emisoras de Paz
+N01892,Emisoras de Paz
+N01892,Programas
+N01892,Radio Nacional
+N01893,RTVC
+N01893,RTVC Noticias
+N01893,Radio Nacional
+N01894,Radiónica
+N01895,Canal Institucional
 N01895,RTVC
 N01895,RTVC Noticias
-N01896,RTVC
-N01896,RTVC Noticias
+N01895,Radio Nacional
+N01896,Radio Nacional
 N01897,Señal Colombia
-N01897,Señal Memoria
-N01898,RTVC
-N01898,RTVC Noticias
-N01899,Canal Institucional
-N01899,RTVC
-N01899,RTVCPlay
-N01899,Radio Nacional
-N01899,Señal Colombia
-N01900,Radio Nacional
-N01901,Radio Nacional
-N01902,RTVC
-N01902,RTVC Noticias
-N01902,Radio Nacional
+N01898,Radiónica
+N01899,Emisoras de Paz
+N01900,RTVC
+N01900,RTVC Noticias
+N01901,RTVC
+N01901,RTVC Noticias
+N01902,Señal Colombia
+N01902,Señal Memoria
 N01903,RTVC
 N01903,RTVC Noticias
-N01903,Radio Nacional
+N01904,Canal Institucional
 N01904,RTVC
-N01904,RTVC Noticias
-N01905,RTVC
-N01905,RTVC Noticias
-N01906,RTVC
-N01906,RTVC Noticias
+N01904,RTVCPlay
+N01904,Radio Nacional
+N01904,Señal Colombia
+N01905,Radio Nacional
+N01906,Radio Nacional
 N01907,RTVC
 N01907,RTVC Noticias
+N01907,Radio Nacional
+N01908,RTVC
+N01908,RTVC Noticias
 N01908,Radio Nacional
 N01909,RTVC
+N01909,RTVC Noticias
 N01910,RTVC
+N01910,RTVC Noticias
 N01911,RTVC
 N01911,RTVC Noticias
-N01911,Radio Nacional
 N01912,RTVC
 N01912,RTVC Noticias
-N01912,Radio Nacional
-N01913,Programas
-N01913,RTVCPlay
+N01913,Radio Nacional
 N01914,RTVC
-N01914,RTVC Noticias
-N01914,Radio Nacional
-N01915,Radio Nacional
+N01915,RTVC
 N01916,RTVC
 N01916,RTVC Noticias
 N01916,Radio Nacional
+N01917,RTVC
+N01917,RTVC Noticias
 N01917,Radio Nacional
-N01918,RTVC
-N01918,RTVC Noticias
-N01918,Radio Nacional
+N01918,Programas
+N01918,RTVCPlay
 N01919,RTVC
 N01919,RTVC Noticias
 N01919,Radio Nacional
 N01920,Radio Nacional
 N01921,RTVC
 N01921,RTVC Noticias
-N01922,Señal Colombia
-N01923,Canal Institucional
+N01921,Radio Nacional
+N01922,Radio Nacional
+N01923,RTVC
+N01923,RTVC Noticias
+N01923,Radio Nacional
 N01924,RTVC
 N01924,RTVC Noticias
-N01925,RTVC
-N01925,RTVC Noticias
+N01924,Radio Nacional
+N01925,Radio Nacional
 N01926,RTVC
 N01926,RTVC Noticias
-N01927,RTVC Noticias
-N01928,Radiónica
+N01927,Señal Colombia
+N01928,Canal Institucional
 N01929,RTVC
 N01929,RTVC Noticias
 N01930,RTVC
 N01930,RTVC Noticias
-N01930,Radio Nacional
-N01931,Emisoras de Paz
-N01931,Radio Nacional
-N01932,Señal Colombia
-N01933,RTVC
-N01934,Radio Nacional
-N01935,Radiónica
-N01936,RTVC
-N01936,RTVC Noticias
-N01937,RTVC
-N01937,RTVC Noticias
-N01937,Radio Nacional
+N01931,RTVC
+N01931,RTVC Noticias
+N01932,RTVC Noticias
+N01933,Radiónica
+N01934,RTVC
+N01934,RTVC Noticias
+N01935,RTVC
+N01935,RTVC Noticias
+N01935,Radio Nacional
+N01936,Emisoras de Paz
+N01936,Radio Nacional
+N01937,Señal Colombia
 N01938,RTVC
-N01938,RTVC Noticias
-N01938,Radio Nacional
-N01939,RTVC
-N01939,RTVC Noticias
 N01939,Radio Nacional
-N01939,Señal Colombia
-N01940,RTVC
-N01940,Radio Nacional
-N01941,Canal Institucional
+N01940,Radiónica
 N01941,RTVC
 N01941,RTVC Noticias
-N01941,Radio Nacional
-N01942,Emisoras de Paz
 N01942,RTVC
 N01942,RTVC Noticias
 N01942,Radio Nacional
-N01942,Señal Colombia
 N01943,RTVC
 N01943,RTVC Noticias
 N01943,Radio Nacional
-N01943,Señal Colombia
 N01944,RTVC
 N01944,RTVC Noticias
 N01944,Radio Nacional
 N01944,Señal Colombia
 N01945,RTVC
-N01945,RTVC Noticias
 N01945,Radio Nacional
-N01945,Señal Colombia
+N01946,Canal Institucional
 N01946,RTVC
 N01946,RTVC Noticias
-N01946,RTVCPlay
 N01946,Radio Nacional
-N01946,Señal Colombia
-N01946,Señal Memoria
+N01947,Emisoras de Paz
 N01947,RTVC
 N01947,RTVC Noticias
-N01947,RTVCPlay
 N01947,Radio Nacional
 N01947,Señal Colombia
 N01948,RTVC
@@ -3057,211 +3039,251 @@ N01948,Señal Colombia
 N01949,RTVC
 N01949,RTVC Noticias
 N01949,Radio Nacional
-N01950,Emisoras de Paz
+N01949,Señal Colombia
+N01950,RTVC
+N01950,RTVC Noticias
+N01950,Radio Nacional
+N01950,Señal Colombia
+N01951,RTVC
+N01951,RTVC Noticias
+N01951,RTVCPlay
 N01951,Radio Nacional
-N01952,Canal Institucional
-N01952,Programas
+N01951,Señal Colombia
+N01951,Señal Memoria
 N01952,RTVC
+N01952,RTVC Noticias
 N01952,RTVCPlay
 N01952,Radio Nacional
 N01952,Señal Colombia
-N01952,Señal Memoria
+N01953,RTVC
+N01953,RTVC Noticias
 N01953,Radio Nacional
-N01953,Señal Memoria
+N01953,Señal Colombia
+N01954,RTVC
+N01954,RTVC Noticias
 N01954,Radio Nacional
-N01956,RTVC
+N01955,Emisoras de Paz
+N01956,Radio Nacional
+N01957,Canal Institucional
 N01957,Programas
+N01957,RTVC
+N01957,RTVCPlay
+N01957,Radio Nacional
 N01957,Señal Colombia
 N01957,Señal Memoria
-N01958,Programas
-N01959,Emisoras de Paz
-N01960,Radiónica
+N01958,Radio Nacional
+N01958,Señal Memoria
+N01959,Radio Nacional
 N01961,RTVC
-N01961,RTVC Noticias
-N01962,Canal Institucional
-N01962,RTVC
-N01962,RTVC Noticias
-N01962,Radio Nacional
-N01963,RTVC Noticias
-N01964,RTVC
-N01964,RTVC Noticias
-N01964,Radio Nacional
-N01965,Canal Institucional
-N01965,RTVC
-N01965,RTVC Noticias
-N01965,Radio Nacional
-N01966,Programas
-N01966,Señal Colombia
+N01962,Programas
+N01962,Señal Colombia
+N01962,Señal Memoria
+N01963,Programas
+N01964,Emisoras de Paz
+N01965,Radiónica
+N01966,RTVC
+N01966,RTVC Noticias
+N01967,Canal Institucional
+N01967,RTVC
 N01967,RTVC Noticias
-N01968,RTVC
+N01967,Radio Nacional
 N01968,RTVC Noticias
-N01968,Radio Nacional
-N01968,Señal Colombia
-N01968,Señal Memoria
 N01969,RTVC
 N01969,RTVC Noticias
+N01969,Radio Nacional
+N01970,Canal Institucional
 N01970,RTVC
-N01971,RTVC
-N01971,RTVC Noticias
-N01971,Radio Nacional
-N01972,Programas
-N01973,Emisoras de Paz
+N01970,RTVC Noticias
+N01970,Radio Nacional
+N01971,Programas
+N01971,Señal Colombia
+N01972,RTVC Noticias
+N01973,RTVC
+N01973,RTVC Noticias
 N01973,Radio Nacional
+N01973,Señal Colombia
+N01973,Señal Memoria
+N01974,RTVC
 N01974,RTVC Noticias
 N01975,RTVC
 N01976,RTVC
 N01976,RTVC Noticias
-N01977,Radiónica
+N01976,Radio Nacional
+N01977,Programas
+N01978,Emisoras de Paz
 N01978,Radio Nacional
-N01979,Radio Nacional
-N01981,Canal Institucional
-N01981,Emisoras de Paz
+N01979,RTVC Noticias
+N01980,RTVC
 N01981,RTVC
-N01981,RTVCPlay
-N01981,Radio Nacional
-N01981,Radiónica
-N01981,Señal Colombia
-N01981,Señal Memoria
-N01982,Programas
-N01983,RTVC
-N01983,RTVC Noticias
+N01981,RTVC Noticias
+N01982,Radiónica
 N01983,Radio Nacional
 N01984,Radio Nacional
-N01985,Emisoras de Paz
-N01985,Radio Nacional
+N01986,Canal Institucional
+N01986,Emisoras de Paz
 N01986,RTVC
 N01986,RTVCPlay
 N01986,Radio Nacional
+N01986,Radiónica
 N01986,Señal Colombia
 N01986,Señal Memoria
 N01987,Programas
-N01987,RTVC
-N01987,RTVC Noticias
-N01987,Radio Nacional
-N01987,Señal Colombia
-N01987,Señal Memoria
-N01988,Radiónica
-N01989,Radiónica
+N01988,RTVC
+N01988,RTVC Noticias
+N01988,Radio Nacional
+N01989,Radio Nacional
 N01990,Emisoras de Paz
 N01990,Radio Nacional
 N01991,RTVC
-N01991,RTVC Noticias
+N01991,RTVCPlay
 N01991,Radio Nacional
-N01992,Radiónica
-N01993,Emisoras de Paz
-N01993,Radio Nacional
-N01993,Señal Colombia
-N01994,RTVC
-N01994,RTVC Noticias
-N01996,Emisoras de Paz
+N01991,Señal Colombia
+N01991,Señal Memoria
+N01992,Programas
+N01992,RTVC
+N01992,RTVC Noticias
+N01992,Radio Nacional
+N01992,Señal Colombia
+N01992,Señal Memoria
+N01993,Radiónica
+N01994,Radiónica
+N01995,Emisoras de Paz
+N01995,Radio Nacional
+N01996,RTVC
+N01996,RTVC Noticias
 N01996,Radio Nacional
-N01998,RTVC Noticias
+N01997,Radiónica
+N01998,Emisoras de Paz
+N01998,Radio Nacional
+N01998,Señal Colombia
 N01999,RTVC
-N01999,Radio Nacional
-N01999,Señal Colombia
-N01999,Señal Memoria
-N02000,Radiónica
-N02001,Señal Colombia
-N02001,Señal Memoria
-N02002,RTVC
-N02002,RTVC Noticias
-N02002,Radio Nacional
-N02003,Canal Institucional
-N02003,Emisoras de Paz
-N02003,RTVC
-N02003,RTVCPlay
-N02003,Radio Nacional
-N02003,Radiónica
-N02003,Señal Colombia
-N02003,Señal Memoria
+N01999,RTVC Noticias
+N02001,Emisoras de Paz
+N02001,Radio Nacional
+N02003,RTVC Noticias
 N02004,RTVC
-N02004,RTVC Noticias
-N02007,Comunicados
+N02004,Radio Nacional
+N02004,Señal Colombia
+N02004,Señal Memoria
+N02005,Radiónica
+N02006,Señal Colombia
+N02006,Señal Memoria
 N02007,RTVC
+N02007,RTVC Noticias
+N02007,Radio Nacional
+N02008,Canal Institucional
+N02008,Emisoras de Paz
 N02008,RTVC
-N02008,RTVC Noticias
+N02008,RTVCPlay
+N02008,Radio Nacional
+N02008,Radiónica
+N02008,Señal Colombia
+N02008,Señal Memoria
 N02009,RTVC
 N02009,RTVC Noticias
-N02010,RTVC
-N02011,Señal Colombia
-N02011,Señal Memoria
-N02012,Señal Colombia
-N02013,Programas
-N02013,Señal Colombia
-N02013,Señal Memoria
-N02014,Programas
-N02015,Señal Colombia
-N02016,RTVC
-N02017,Directivos
-N02017,RTVC
+N02012,Comunicados
+N02012,RTVC
+N02013,RTVC
+N02013,RTVC Noticias
+N02014,RTVC
+N02014,RTVC Noticias
+N02015,RTVC
+N02016,Señal Colombia
+N02016,Señal Memoria
+N02017,Señal Colombia
+N02018,Programas
+N02018,Señal Colombia
 N02018,Señal Memoria
-N02019,Radiónica
+N02019,Programas
+N02020,Señal Colombia
 N02021,RTVC
+N02022,Directivos
 N02022,RTVC
-N02023,RTVC
-N02024,Radio Nacional
-N02027,Señal Colombia
-N02027,Señal Memoria
-N02028,Radio Nacional
-N02029,Emisoras de Paz
+N02023,Señal Memoria
+N02024,Radiónica
+N02026,RTVC
+N02027,RTVC
+N02028,RTVC
 N02029,Radio Nacional
-N02030,Radio Nacional
-N02031,RTVC
-N02032,Radio Nacional
-N02033,RTVC
-N02033,RTVC Noticias
+N02032,Señal Colombia
+N02032,Señal Memoria
 N02033,Radio Nacional
-N02034,RTVC
-N02035,Emisoras de Paz
+N02034,Emisoras de Paz
+N02034,Radio Nacional
 N02035,Radio Nacional
 N02036,RTVC
-N02037,Canal Institucional
-N02037,RTVC
-N02037,RTVC Noticias
 N02037,Radio Nacional
-N02037,Señal Memoria
 N02038,RTVC
 N02038,RTVC Noticias
 N02038,Radio Nacional
-N02040,RTVC
+N02039,RTVC
+N02040,Emisoras de Paz
+N02040,Radio Nacional
 N02041,RTVC
-N02041,RTVC Noticias
+N02042,Canal Institucional
 N02042,RTVC
 N02042,RTVC Noticias
+N02042,Radio Nacional
+N02042,Señal Memoria
 N02043,RTVC
-N02045,Radiónica
-N02046,Directivos
+N02043,RTVC Noticias
+N02043,Radio Nacional
+N02045,RTVC
 N02046,RTVC
+N02046,RTVC Noticias
+N02047,RTVC
 N02047,RTVC Noticias
-N02047,Radio Nacional
-N02048,Radio Nacional
+N02048,RTVC
+N02050,Radiónica
+N02051,Directivos
 N02051,RTVC
-N02052,Señal Colombia
-N02052,Señal Memoria
-N02054,RTVC Noticias
-N02055,Radiónica
-N02056,Señal Colombia
-N02056,Señal Memoria
-N02058,Señal Colombia
-N02059,Radiónica
-N02060,Emisoras de Paz
-N02061,Radiónica
-N02062,Radio Nacional
+N02052,RTVC Noticias
+N02052,Radio Nacional
+N02053,Radio Nacional
+N02056,RTVC
+N02057,Señal Colombia
+N02057,Señal Memoria
+N02059,RTVC Noticias
+N02060,Radiónica
+N02061,Señal Colombia
+N02061,Señal Memoria
 N02063,Señal Colombia
-N02064,RTVC
-N02067,RTVC Noticias
-N02068,RTVC
-N02068,RTVC Noticias
-N02068,Radio Nacional
-N02071,Radio Nacional
+N02064,Radiónica
+N02065,Emisoras de Paz
+N02066,Radiónica
+N02067,Radio Nacional
+N02068,Señal Colombia
+N02069,RTVC
+N02072,RTVC Noticias
 N02073,RTVC
-N02073,RTVCPlay
-N02073,Señal Memoria
-N02075,RTVC
-N02075,RTVC Noticias
-N02077,RTVC Noticias
-N02077,Radio Nacional
+N02073,RTVC Noticias
+N02073,Radio Nacional
+N02076,Radio Nacional
 N02078,RTVC
-N02078,RTVC Noticias
-N02079,RTVC Noticias
+N02078,RTVCPlay
+N02078,Señal Memoria
 N02080,RTVC
+N02080,RTVC Noticias
+N02082,RTVC
+N02082,RTVC Noticias
+N02082,Radio Nacional
+N02082,Señal Colombia
+N02083,RTVC
+N02083,RTVC Noticias
+N02084,RTVC Noticias
+N02085,RTVC
+N02086,Radio Nacional
+N02087,RTVC
+N02087,RTVC Noticias
+N02088,RTVC
+N02088,RTVC Noticias
+N02090,Señal Memoria
+N02092,RTVC Noticias
+N02093,Canal Institucional
+N02093,Emisoras de Paz
+N02093,RTVC
+N02093,RTVCPlay
+N02093,Radio Nacional
+N02093,Radiónica
+N02093,Señal Colombia
+N02093,Señal Memoria

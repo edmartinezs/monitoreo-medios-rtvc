@@ -1,10 +1,10 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,631,1
-rtvc.es,Radio Televisión Canaria,España,homonimo,511,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,419,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,634,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,520,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,420,1
 senalcolombia.tv,Señal Colombia,Sin dato,propio,228,1
 radionica.rocks,Radionica,Sin dato,propio,218,2
-rtvc.gov.co,RTVC,Colombia,propio,84,2
+rtvc.gov.co,RTVC,Colombia,propio,86,2
 infobae.com,Infobae,Sin dato,tercero,71,1
 senalmemoria.co,Señal Memoria,Colombia,propio,60,1
 pulzo.com,Pulzo,Sin dato,tercero,35,1
@@ -21,8 +21,8 @@ elpais.com.co,El País,Colombia,tercero,12,1
 minuto60.com,Minuto60,Sin dato,tercero,10,1
 lafm.com.co,La FM,Colombia,tercero,10,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
+misenal.tv,Mi Señal Colombia,Sin dato,propio,9,1
 diariodelsur.com.co,Diario del Sur,Colombia,tercero,9,1
-misenal.tv,Mi Señal Colombia,Sin dato,propio,8,1
 las2orillas.co,Las2orillas,Colombia,tercero,8,1
 ifmnoticias.com,IFM Noticias,Sin dato,tercero,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
@@ -42,6 +42,7 @@ canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
 bluradio.com,Blu Radio,Sin dato,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
+proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,3,1
 elblogoferoz.com,Elblogoferoz,Sin dato,homonimo,3,1
 diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,3,1
 hsbnoticias.com,HSB Noticias,Sin dato,tercero,3,1
@@ -74,7 +75,6 @@ leanotas.com,leanotas.com,Sin dato,tercero,2,1
 cybernews.com,Cybernews,Sin dato,tercero,2,1
 asuntoslegales.com.co,Asuntos Legales,Colombia,tercero,2,1
 diariodelnorte.net,Diario del Norte,Sin dato,tercero,2,1
-proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,2,1
 canaltrece.com.co,Canal Trece,Colombia,tercero,2,1
 elnuevosiglo.com.co,El Nuevo Siglo,Colombia,tercero,2,1
 zonacero.com,Zona Cero,Sin dato,tercero,2,1
