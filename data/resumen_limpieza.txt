@@ -1,7 +1,7 @@
-Filas capturadas: 4081  ->  notas únicas: 2836
-Por tipo de fuente: propio 1680 (59%), homonimo 593 (20%), tercero 493 (17%), ruido 70 (2%)
-Motivos de homónimo: medio homónimo 523, «canal institucional» genérico, sin mención en el título 70, texto del título 25, marca genérica y medio de Argentina 15, marca genérica y medio de México 13, marca genérica y medio de España 6, nombre del medio 3, marca genérica y medio de República Dominicana 2, marca genérica y medio de Venezuela 2, marca genérica y medio de Chile 1, marca genérica y medio de Ecuador 1, marca genérica y medio de Perú 1, marca genérica y medio de Paraguay 1
-Terceros por revisar (medio extranjero): 109
-Terceros por país del medio: Sin dato 327, Colombia 164, España 1, República Dominicana 1
-Terceros por mes: 2026-08 129, 2026-09 101, 2026-10 149, 2026-11 86, 2026-12 28
-Medios de terceros más frecuentes: Infobae 71, Pulzo 35, El Tiempo 27, Revista Semana 24, Caracol Radio 18, El Espectador 17, El Nuevo Dia (Colombia) 16, La Silla Vacía 15, CAMBIO Colombia 15, El Colombiano 14, El País 12, Minuto60 10, La FM 10, Portafolio.co 10, Diario del Sur 9, Las2orillas 8, IFM Noticias 6, La Opinión Cúcuta 6, Defensores de la Patria 6, ELHERALDO.CO 6, MINTIC Colombia 5, cablenoticias 4, El Expediente 4, Facebook 4, Eje21 4, Cápsulas de Carreño 4, Kienyke 4, Minuto30 4, Canal 1 En vivo 4, Blu Radio 4, Colombia.com 4, Evaluamos 4, Proclama del Pacifico 3, Diario del Cauca 3, HSB Noticias 3, teleSUR 3, CW+ N
+Filas capturadas: 4114  ->  notas únicas: 2858
+Por tipo de fuente: propio 1682 (58%), homonimo 605 (21%), tercero 500 (17%), ruido 71 (2%)
+Motivos de homónimo: medio homónimo 535, «canal institucional» genérico, sin mención en el título 71, texto del título 25, marca genérica y medio de Argentina 15, marca genérica y medio de México 13, marca genérica y medio de España 6, nombre del medio 3, marca genérica y medio de República Dominicana 2, marca genérica y medio de Venezuela 2, marca genérica y medio de Chile 1, marca genérica y medio de Ecuador 1, marca genérica y medio de Perú 1, marca genérica y medio de Paraguay 1
+Terceros por revisar (medio extranjero): 110
+Terceros por país del medio: Sin dato 331, Colombia 167, España 1, República Dominicana 1
+Terceros por mes: 2026-08 129, 2026-09 101, 2026-10 149, 2026-11 86, 2026-12 35
+Medios de terceros más frecuentes: Infobae 71, Pulzo 35, El Tiempo 27, Revista Semana 25, El Espectador 19, Caracol Radio 19, El Nuevo Dia (Colombia) 16, La Silla Vacía 15, CAMBIO Colombia 15, El Colombiano 14, El País 12, Minuto60 10, La FM 10, Portafolio.co 10, Diario del Sur 9, Las2orillas 8, IFM Noticias 6, La Opinión Cúcuta 6, Defensores de la Patria 6, ELHERALDO.CO 6, MINTIC Colombia 5, Diario del Cauca 4, Elblogoferoz 4, cablenoticias 4, El Expediente 4, Facebook 4, Eje21 4, Cápsulas de Carreño 4, Kienyke 4, Minuto30 4, Canal 1 En vivo 4, Blu Radio 4, Colombia.com 4, Evaluamos 4, Proclama del Pacifico 3, HSB Noticias 3, 

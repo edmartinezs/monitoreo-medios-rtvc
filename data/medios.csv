@@ -1,7 +1,7 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,634,1
-rtvc.es,Radio Televisión Canaria,España,homonimo,522,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,420,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,534,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,422,1
 senalcolombia.tv,Señal Colombia,Sin dato,propio,230,1
 radionica.rocks,Radionica,Sin dato,propio,218,2
 rtvc.gov.co,RTVC,Colombia,propio,86,2
@@ -9,10 +9,10 @@ infobae.com,Infobae,Sin dato,tercero,71,1
 senalmemoria.co,Señal Memoria,Colombia,propio,61,1
 pulzo.com,Pulzo,Sin dato,tercero,35,1
 eltiempo.com,El Tiempo,Sin dato,tercero,27,1
-semana.com,Revista Semana,Sin dato,tercero,24,1
+semana.com,Revista Semana,Sin dato,tercero,25,1
 canalinstitucional.tv,Canal Institucional,Sin dato,propio,22,1
-caracol.com.co,Caracol Radio,Colombia,tercero,18,1
-elespectador.com,El Espectador,Sin dato,tercero,17,1
+elespectador.com,El Espectador,Sin dato,tercero,19,1
+caracol.com.co,Caracol Radio,Colombia,tercero,19,1
 elnuevodia.com.co,El Nuevo Dia (Colombia),Colombia,tercero,16,1
 lasillavacia.com,La Silla Vacía,Sin dato,tercero,15,1
 cambiocolombia.com,CAMBIO Colombia,Sin dato,tercero,15,1
@@ -30,6 +30,8 @@ defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,6,1
 eldiario.es,elDiario.es,España,homonimo,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
+diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,4,1
+elblogoferoz.com,Elblogoferoz,Sin dato,tercero,4,1
 cablenoticias.com,cablenoticias,Sin dato,tercero,4,1
 elexpediente.co,El Expediente,Colombia,tercero,4,1
 facebook.com,Facebook,Sin dato,tercero,4,1
@@ -43,8 +45,6 @@ bluradio.com,Blu Radio,Sin dato,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
 proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,3,1
-elblogoferoz.com,Elblogoferoz,Sin dato,homonimo,3,1
-diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,3,1
 hsbnoticias.com,HSB Noticias,Sin dato,tercero,3,1
 atlanticohoy.com,Atlántico Hoy,Sin dato,homonimo,3,1
 telesurtv.net,teleSUR,Sin dato,tercero,3,1
@@ -89,7 +89,9 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+elmeridiano.co,El Meridiano,Colombia,tercero,1,1
 emisoranuevaepoca.com.co,Emisora Nueva Época,Colombia,tercero,1,1
+choco7dias.com,Chocó 7 días,Sin dato,ruido,1,1
 educacion.chihuahua.gob.mx,Secretaría de Educación y Deporte,México,homonimo,1,1
 elinformador.com.co,"EL INFORMADOR - Santa Marta, Colombia",Colombia,tercero,1,1
 analisisurbano.org,Análisis Urbano,Sin dato,tercero,1,1
