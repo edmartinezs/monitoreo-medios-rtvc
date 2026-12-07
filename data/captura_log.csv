@@ -876,3 +876,41 @@ momento,fuente,consulta,periodo,traidas,nuevas,error
 2026-12-06T23:05:16Z,google_news_comunicados,relacionamiento estrategia practicas politicas buenas after:2026-12-03 before:2026-12-12,2026-12-04,0,0,
 2026-12-06T23:05:26Z,google_news_comunicados,estremecio documental pozzetto tragedia especial after:2026-12-03 before:2026-12-12,2026-12-04,1,0,
 2026-12-06T23:05:32Z,lectura_cuerpo,notas sin RTVC en el título,1 pendientes,0,0,
+2026-12-07T03:55:07Z,google_news,RTVC,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:55:23Z,google_news,"""Sistema de Medios Públicos""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:55:38Z,google_news,Inravisión,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:55:57Z,google_news,"""RTVC Noticias"" OR ""RTVC Ahora""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:56:14Z,google_news,"""Radio Nacional de Colombia""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:56:28Z,google_news,"""Emisoras de Paz"" OR ""Emisoras de la Reconciliación""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:56:42Z,google_news,"""Señal Colombia""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:56:57Z,google_news,"""Canal Institucional""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:57:14Z,google_news,Radiónica,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:57:31Z,google_news,"RTVCPlay OR ""RTVC Play""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:57:49Z,google_news,"""Señal Memoria""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:58:06Z,google_news,"""Ángela María Mora"" (RTVC OR Inravisión)",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:58:08Z,rss_propio,RTVC Noticias,feed,10,0,
+2026-12-07T03:58:10Z,rss_propio,Radio Nacional de Colombia,feed,10,0,
+2026-12-07T03:58:12Z,rss_propio,RTVC,feed,10,0,
+2026-12-07T03:58:15Z,rss_propio,Señal Colombia,feed,10,0,
+2026-12-07T03:58:17Z,rss_propio,Radiónica,feed,10,0,
+2026-12-07T03:58:31Z,google_news_pares,Teleantioquia,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:58:46Z,google_news_pares,Telecaribe,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:59:02Z,google_news_pares,Telepacífico OR Telepacifico,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:59:20Z,google_news_pares,"""Canal Capital""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:59:36Z,google_news_pares,"""Canal Trece"" OR ""Canal 13 Colombia""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T03:59:53Z,google_news_pares,Telecafé OR Telecafe,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:00:08Z,google_news_pares,Teleislas,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:00:27Z,google_news_pares,"""Canal TRO""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:00:46Z,google_news_programas,"""Los pecados de Inés de Hinojosa"" when:2d",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:01:04Z,google_news_comunicados,enciende nacional duelos lucha final after:2026-11-26 before:2026-12-05,2026-11-27,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:01:19Z,google_news_comunicados,totalmente restaurada hinojosa completa pecados after:2026-11-29 before:2026-12-08,2026-11-30,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:02:41Z,google_news_comunicados,radionovela legendaria nacional episodio kaliman after:2026-11-30 before:2026-12-09,2026-12-01,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:02:58Z,google_news_comunicados,preocupacion comunicacion violencia recientes amenazas after:2026-12-01 before:2026-12-10,2026-12-02,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:03:12Z,google_news_comunicados,convergentes coordinador tecnologias informacion tecnologias after:2026-12-03 before:2026-12-12,2026-12-04,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:03:27Z,google_news_comunicados,institucional subgerencia television director asignado after:2026-12-03 before:2026-12-12,2026-12-04,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:03:43Z,google_news_comunicados,preciado ramirez sandra elena after:2026-12-03 before:2026-12-12,2026-12-04,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:03:57Z,google_news_comunicados,puentes andres felipe diaz after:2026-12-03 before:2026-12-12,2026-12-04,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:04:11Z,google_news_comunicados,angela maria mora soto after:2026-12-03 before:2026-12-12,2026-12-04,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:04:25Z,google_news_comunicados,relacionamiento estrategia practicas politicas buenas after:2026-12-03 before:2026-12-12,2026-12-04,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:04:42Z,google_news_comunicados,estremecio documental pozzetto tragedia especial after:2026-12-03 before:2026-12-12,2026-12-04,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-07T04:04:43Z,lectura_cuerpo,notas sin RTVC en el título,0 pendientes,0,0,
