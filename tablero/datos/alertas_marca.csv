@@ -2,10 +2,10 @@ marca,recientes,esperados,negativas_recientes,alerta
 Canal Institucional,0,0.6,0,Normal
 Directivos,2,8.8,1,Normal
 Emisoras de Paz,0,7.8,0,Normal
-RTVC,36,39.6,5,Normal
-RTVC Noticias,0,0.4,0,Normal
-RTVCPlay,1,0.4,0,Normal
-Radio Nacional,4,3.5,0,Normal
+RTVC,48,40,9,Normal
+RTVC Noticias,2,0.1,0,Normal
+RTVCPlay,5,0.5,0,Por encima de lo normal
+Radio Nacional,4,3.6,1,Normal
 Radiónica,1,0.4,0,Normal
-Señal Colombia,4,4.4,0,Normal
-Señal Memoria,4,0.5,0,Normal
+Señal Colombia,14,4.4,0,Por encima de lo normal
+Señal Memoria,7,0.6,0,Por encima de lo normal

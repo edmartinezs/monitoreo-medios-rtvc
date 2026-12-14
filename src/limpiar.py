@@ -122,15 +122,24 @@ def main():
                       "pais_medio": "Colombia", "link": r["link"], "marca": "(publicación propia)",
                       "fuente_captura": "rss_propio"})
 
-    # Unir duplicados: mismo título normalizado y mismo dominio (o mismo medio si no hay dominio)
+    # Unir duplicados: mismo título normalizado y mismo dominio (o mismo medio si no hay dominio), o MISMO ENLACE.
+    # Lo segundo desde el 14/12/2026: cuando el medio corrige el título después de publicar («Atacanca ravana» ->
+    # «Atacan Caravana»), la nota volvía a entrar con el título nuevo y el mismo enlace, y verificar_cifras.py
+    # detenía la corrida por «Enlaces repetidos». Se queda el título más reciente (el corregido).
     grupos = defaultdict(list)
+    clave_de_link = {}
     for r in filas:
-        grupos[(normalizar(r["titulo"]), r["dominio"] or normalizar(r["medio"]))].append(r)
+        k = (normalizar(r["titulo"]), r["dominio"] or normalizar(r["medio"]))
+        if r["link"]:
+            k = clave_de_link.setdefault(r["link"], k)
+        grupos[k].append(r)
 
     notas = []
     for (tnorm, _), rs in grupos.items():
         if not tnorm:
             continue
+        titulo_final = rs[-1]["titulo"]          # el último capturado: si el medio corrigió el título, el corregido
+        tnorm = normalizar(titulo_final)
         base = sorted(rs, key=lambda r: (r["fuente_captura"] != "google_news", r["fecha"]))[0]
         marcas = sorted({r["marca"] for r in rs})
         fuentes = sorted({r["fuente_captura"] for r in rs})
@@ -161,7 +170,7 @@ def main():
             tipo, motivo = "ruido", "«canal institucional» genérico, sin mención en el título"
         revisar = tipo == "tercero" and (pais not in ("Colombia", "") or not en_titulo)
         notas.append({
-            "fecha": base["fecha"][:16], "titulo": base["titulo"], "medio": base["medio"], "dominio": d,
+            "fecha": base["fecha"][:16], "titulo": titulo_final, "medio": base["medio"], "dominio": d,
             "pais_medio": pais or "Sin dato", "tipo_fuente": tipo, "motivo": motivo,
             "mencion_titulo": "si" if en_titulo else "no",
             "revisar": "si" if revisar else "", "marcas": "; ".join(marcas),
