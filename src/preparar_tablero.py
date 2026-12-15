@@ -228,8 +228,12 @@ def main():
 
     # ---- termómetro semanal (solo otros medios) con alerta por desvío frente a las 8 semanas anteriores
     ter = [f for f in filas if f["tipo"] == "Otros medios"]
+    # Las alertas (semanales y por marca) cuentan solo menciones con RTVC en el TÍTULO: es lo que se mide igual desde el
+    # 01/08. Las del cuerpo crecen desde el 26/11 por las búsquedas nuevas (programas, comunicados) y daban alertas por
+    # método, no por más noticias (revisado el 15/12/2026).
+    ter_t = [f for f in ter if f["donde_menciona"] == "Título"]
     sem = defaultdict(list)
-    for f in ter:
+    for f in ter_t:
         sem[semana_de(f["fecha"])].append(f)
     semanas, previas = [], []
     s = lunes(date.fromisoformat(INICIO))
@@ -265,11 +269,11 @@ def main():
     # ---- alertas por marca: últimos 14 días frente a las 8 quincenas anteriores (como las alertas por departamento del ICBF)
     alertas_m = []
     por_marca = defaultdict(list)
-    for f in ter:
+    for f in ter_t:
         for m in f["marcas"].split("; "):
             if m and m not in ("Programas", "Comunicados"):   # son formas de captura (desde 26/11), no marcas: alerta falsa
                 por_marca[m].append(date.fromisoformat(f["fecha"]))
-    neg_marca = Counter(m for f in ter if f["tono"] in ("Negativo", "Mixto") and (corte - date.fromisoformat(f["fecha"])).days < 14
+    neg_marca = Counter(m for f in ter_t if f["tono"] in ("Negativo", "Mixto") and (corte - date.fromisoformat(f["fecha"])).days < 14
                         for m in f["marcas"].split("; ") if m)
     for m, fechas_m in sorted(por_marca.items()):
         quincenas = [sum(0 <= (corte - d).days - 14 * k < 14 for d in fechas_m) for k in range(9)]

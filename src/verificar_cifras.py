@@ -102,7 +102,7 @@ def main():
 
     # --- semanas y alertas (regla escrita de nuevo)
     sem = defaultdict(list)
-    for n in ter_b:
+    for n in [x for x in ter_b if x["mencion_titulo"] == "si"]:   # alertas: solo menciones con RTVC en el título
         d = date.fromisoformat(n["fecha"][:10])
         sem[d - timedelta(days=d.weekday())].append(n)
     s, previas, alertas = date.fromisoformat(INICIO), [], []
@@ -141,7 +141,7 @@ def main():
     # --- alertas por marca, con la regla escrita de nuevo (14 días frente a las 8 quincenas anteriores)
     al_a = leer(D / "alertas_marca.csv")
     fechas_m = defaultdict(list)
-    for n in ter_a:
+    for n in [x for x in ter_a if x["donde_menciona"] == "Título"]:
         for m in n["marcas"].split("; "):
             if m and m not in ("Programas", "Comunicados"):
                 fechas_m[m].append((corte - date.fromisoformat(n["fecha"])).days)

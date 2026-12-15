@@ -477,7 +477,8 @@ g2 = nueva("termometro", 0, "¿Cómo va la cobertura semana a semana?",
            "% negativo o mixto solo en semanas con 15 menciones o más (con menos, un par de notas mueve mucho el porcentaje). "
            "Alerta si el volumen o el tono negativo se salen de lo normal; la tabla dice qué historia la explica. Por marca: "
            "lo esperado es el promedio de las 8 quincenas anteriores. "
-           "Desde el 26/11/2026 hay más fuentes: parte del aumento es por método.", [])
+           "Las alertas cuentan solo menciones con RTVC en el título, lo que se mide igual desde agosto (las del cuerpo "
+           "crecen desde el 26/11 por búsquedas nuevas).", [])
 linea(g2, X0, 142, 560, 250, col("Semanas", "Semana del termómetro"), SUMA("Semanas", "Porcentaje negativo semana"),
       "% negativo o mixto por semana (semanas con 15+ menciones)")
 tabla(g2, 720, 142, 550, 250, [(col("AlertasMarca", "Marca con alerta"), "Marca", 130), (SUMA("AlertasMarca", "Últimos 14 días"), "Últimos 14 días", 85),
@@ -485,7 +486,7 @@ tabla(g2, 720, 142, 550, 250, [(col("AlertasMarca", "Marca con alerta"), "Marca"
                                (SUMA("AlertasMarca", "Negativas o mixtas (14 días)"), "Negativas o mixtas", 85),
                                (col("AlertasMarca", "Estado de la marca"), "Estado", 140)],
       "Alertas por marca: últimos 14 días frente a lo esperado", orden=(SUMA("AlertasMarca", "Últimos 14 días"), "Descending"))
-tabla(g2, X0, 402, W, 308, [(col("Semanas", "Semana del termómetro"), "Semana", 80), (SUMA("Semanas", "Menciones semana"), "Menciones", 70),
+tabla(g2, X0, 402, W, 308, [(col("Semanas", "Semana del termómetro"), "Semana", 80), (SUMA("Semanas", "Menciones semana"), "Con RTVC en el título", 85),
                             (SUMA("Semanas", "Porcentaje negativo semana"), "% negativo", 70),
                             (col("Semanas", "Alerta"), "Alerta", 55),
                             (col("Semanas", "Motivo de la alerta"), "Por qué", 190),
