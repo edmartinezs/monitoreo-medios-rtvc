@@ -1,22 +1,22 @@
-semana_inicio,semana,orden,menciones,negativas,positivas,pct_negativo,base_suficiente,medios,historia_clave,medios_historia_clave,alerta,motivo_alerta
-2026-07-27,Sem. 27/07,20260727,0,0,0,,No,0,,0,No,
-2026-08-03,Sem. 03/08,20260803,8,4,0,,No,6,El Calentao Informativo cierra su ciclo,1,No,
-2026-08-10,Sem. 10/08,20260810,26,2,1,0.08,Sí,23,Ángela María Mora: de la JEP a RTVC,12,No,
-2026-08-17,Sem. 17/08,20260817,59,39,1,0.66,Sí,38,Iván Cepeda anuncia tutela contra el Gobierno de Abelardo de la Espriella por presunta censura a las Emisoras de Paz,4,Sí,volumen 59 vs 11 habitual; 66 % negativo
-2026-08-24,Sem. 24/08,20260824,10,6,0,,No,10,Creadores del Frailejón Ernesto Pérez piden reactivar el proyecto tras dos años de abandono,2,No,
-2026-08-31,Sem. 31/08,20260831,39,11,3,0.28,Sí,23,"Niegan tutela de Cepeda por Emisoras de Paz: “Inravisión no ha proferido ningún acto administrativo o directriz orientada a suprimir, clausu",5,No,
-2026-09-07,Sem. 07/09,20260907,15,7,0,0.47,Sí,14,Señal Colombia transmitirá los Juegos Suramericanos Santa Fe 2026,2,No,
-2026-09-14,Sem. 14/09,20260914,9,2,1,,No,8,Daniel Briceño propuso reducir los presupuestos de Rtvc y de la JEP para el 2027: “Menos propaganda e impunidad”,2,No,
-2026-09-21,Sem. 21/09,20260921,20,16,0,0.8,Sí,17,“Sin un peso”: Inravisión advierte crisis financiera por gestión de la administración anterior,2,Sí,80 % negativo
-2026-09-28,Sem. 28/09,20260928,16,13,0,0.81,Sí,12,Crisis presupuestal y operativa en Rtvc reveló el gobierno de Abelardo de la Espriella: “Petro y Hollman Morris dejaron la radio pública en ,2,Sí,81 % negativo
-2026-10-05,Sem. 05/10,20261005,18,8,1,0.44,Sí,14,Los millonarios contratos de RTVC: más de 12.000 millones de pesos y facturas irregulares no detalladas salieron a la luz en el Congreso,1,No,
-2026-10-12,Sem. 12/10,20261012,28,22,0,0.79,Sí,18,RTVC denuncia irregularidades en unidad móvil de $11.924 millones que permanece fuera de servicio,9,Sí,79 % negativo
-2026-10-19,Sem. 19/10,20261019,23,17,0,0.74,Sí,17,Detectan presuntas irregularidades en las planillas de seguridad social en RTVC durante la vigencia 2023-2026,4,Sí,74 % negativo
-2026-10-26,Sem. 26/10,20261026,47,21,11,0.45,Sí,32,"Fiscalía imputará cargos por delitos sexuales contra Hollman Morris, exdirector de RTVC",6,Sí,volumen 47 vs 21 habitual
-2026-11-02,Sem. 02/11,20261102,15,10,3,0.67,Sí,11,RTVC recibe multa de $76 millones por emitir película con escenas sexuales en horario familiar,2,Sí,67 % negativo
-2026-11-09,Sem. 09/11,20261109,6,2,1,,No,6,Señal Colombia transmitirá la Noche de Elección y Coronación de Señorita Colombia,1,No,
-2026-11-16,Sem. 16/11,20261116,21,13,3,0.62,Sí,14,Fiscalía imputa a Hollman Morris por presunto delito sexual en Madrid en 2011,6,Sí,62 % negativo
-2026-11-23,Sem. 23/11,20261123,7,1,0,,No,6,Carlos Curci renuncia como interventor de medios públicos argentinos,1,No,
-2026-11-30,Sem. 30/11,20261130,33,7,1,0.21,Sí,27,Presidencia firmó contrato con RTVC para producir y divulgar contenidos del Gobierno,5,No,
-2026-12-07,Sem. 07/12,20261207,9,2,5,,No,8,Señal Colombia prepara una serie sobre el Carnaval de Pasto,1,No,
-2026-12-14,Sem. 14/12,20261214,0,0,0,,No,0,,0,No,
+semana_inicio,semana,orden,menciones,negativas,positivas,pct_negativo,base_suficiente,medios,historia_clave,medios_historia_clave,alerta,motivo_alerta,ultimas_13
+2026-07-27,Sem. 27/07,20260727,0,0,0,,No,0,,0,No,,No
+2026-08-03,Sem. 03/08,20260803,8,4,0,,No,6,El Calentao Informativo cierra su ciclo,1,No,,No
+2026-08-10,Sem. 10/08,20260810,26,2,1,0.08,Sí,23,Ángela María Mora: de la JEP a RTVC,12,No,,No
+2026-08-17,Sem. 17/08,20260817,59,39,1,0.66,Sí,38,Iván Cepeda anuncia tutela contra el Gobierno de Abelardo de la Espriella por presunta censura a las Emisoras de Paz,4,Sí,volumen 59 vs 11 habitual; 66 % críticas,No
+2026-08-24,Sem. 24/08,20260824,10,6,0,,No,10,Creadores del Frailejón Ernesto Pérez piden reactivar el proyecto tras dos años de abandono,2,No,,No
+2026-08-31,Sem. 31/08,20260831,39,11,3,0.28,Sí,23,"Niegan tutela de Cepeda por Emisoras de Paz: “Inravisión no ha proferido ningún acto administrativo o directriz orientada a suprimir, clausu",5,No,,No
+2026-09-07,Sem. 07/09,20260907,15,7,0,0.47,Sí,14,Señal Colombia transmitirá los Juegos Suramericanos Santa Fe 2026,2,No,,No
+2026-09-14,Sem. 14/09,20260914,9,2,1,,No,8,Daniel Briceño propuso reducir los presupuestos de Rtvc y de la JEP para el 2027: “Menos propaganda e impunidad”,2,No,,No
+2026-09-21,Sem. 21/09,20260921,20,16,0,0.8,Sí,17,“Sin un peso”: Inravisión advierte crisis financiera por gestión de la administración anterior,2,Sí,80 % críticas,Sí
+2026-09-28,Sem. 28/09,20260928,16,13,0,0.81,Sí,12,Crisis presupuestal y operativa en Rtvc reveló el gobierno de Abelardo de la Espriella: “Petro y Hollman Morris dejaron la radio pública en ,2,Sí,81 % críticas,Sí
+2026-10-05,Sem. 05/10,20261005,18,8,1,0.44,Sí,14,Los millonarios contratos de RTVC: más de 12.000 millones de pesos y facturas irregulares no detalladas salieron a la luz en el Congreso,1,No,,Sí
+2026-10-12,Sem. 12/10,20261012,28,22,0,0.79,Sí,18,RTVC denuncia irregularidades en unidad móvil de $11.924 millones que permanece fuera de servicio,9,Sí,79 % críticas,Sí
+2026-10-19,Sem. 19/10,20261019,23,17,0,0.74,Sí,17,Detectan presuntas irregularidades en las planillas de seguridad social en RTVC durante la vigencia 2023-2026,4,Sí,74 % críticas,Sí
+2026-10-26,Sem. 26/10,20261026,47,21,11,0.45,Sí,32,"Fiscalía imputará cargos por delitos sexuales contra Hollman Morris, exdirector de RTVC",6,Sí,volumen 47 vs 21 habitual,Sí
+2026-11-02,Sem. 02/11,20261102,15,10,3,0.67,Sí,11,RTVC recibe multa de $76 millones por emitir película con escenas sexuales en horario familiar,2,Sí,67 % críticas,Sí
+2026-11-09,Sem. 09/11,20261109,6,2,1,,No,6,Señal Colombia transmitirá la Noche de Elección y Coronación de Señorita Colombia,1,No,,Sí
+2026-11-16,Sem. 16/11,20261116,21,13,3,0.62,Sí,14,Fiscalía imputa a Hollman Morris por presunto delito sexual en Madrid en 2011,6,Sí,62 % críticas,Sí
+2026-11-23,Sem. 23/11,20261123,7,1,0,,No,6,Carlos Curci renuncia como interventor de medios públicos argentinos,1,No,,Sí
+2026-11-30,Sem. 30/11,20261130,33,7,1,0.21,Sí,27,Presidencia firmó contrato con RTVC para producir y divulgar contenidos del Gobierno,5,No,,Sí
+2026-12-07,Sem. 07/12,20261207,9,2,5,,No,8,Señal Colombia prepara una serie sobre el Carnaval de Pasto,1,No,,Sí
+2026-12-14,Sem. 14/12 (en curso),20261214,0,0,0,,No,0,,0,No,,Sí
