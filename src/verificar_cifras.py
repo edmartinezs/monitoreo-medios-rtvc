@@ -76,6 +76,14 @@ def main():
         comparar(f"Menciones que nombran a {a['actor']}", act_a[a["actor"]], sum(nombra(n["titulo"], a) for n in ter_b), "Actores")
     comparar("Menciones con RTVC solo en el cuerpo", sum(n["donde_menciona"] == "Cuerpo" for n in ter_a),
              sum(n["mencion_titulo"] == "no" and n.get("mencion_cuerpo") == "si" for n in ter_b), "Detalle, columna Dónde")
+    # Resumen, últimos 7 días: la marca no puede caer fuera de la ventana (con 1 día de margen por la hora de Colombia),
+    # y ninguna nota del centro de la ventana puede quedar sin marcar
+    hoy = datetime.now().date()
+    fuera = sum(n["ultimos_7d"] == "Sí" and not (hoy - timedelta(days=8) <= date.fromisoformat(n["fecha"]) <= hoy + timedelta(days=1))
+                for n in notas_a)
+    sin_marca = sum(n["ultimos_7d"] == "No" and hoy - timedelta(days=5) <= date.fromisoformat(n["fecha"]) <= hoy - timedelta(days=1)
+                    for n in notas_a)
+    comparar("Notas de los últimos 7 días mal marcadas", fuera + sin_marca, 0, "Resumen, tarjetas de 7 días")
     comparar("Menciones con RTVC como servicio", sum(n["rol"] == "Servicio" for n in ter_a),
              sum(n["rol"] == "Servicio" for n in ter_b), "Papel de RTVC")
 

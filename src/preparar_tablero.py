@@ -167,6 +167,8 @@ def main():
         hc = hora_colombia(n)
         hora_de[id(n)] = hc
         reciente = hc is not None and timedelta(hours=-2) <= ahora_col - hc <= timedelta(hours=24)
+        dia = hc.date() if hc else date.fromisoformat(n["fecha"][:10])
+        semana_r = -1 <= (ahora_col.date() - dia).days < 7     # últimos 7 días, contando hoy (página Resumen)
         ms = list(dict.fromkeys(etiqueta_marca(m.strip()) for m in n["marcas"].split(";")
                                 if m.strip() and m.strip() != "(publicación propia)"))
         filas.append({
@@ -178,6 +180,7 @@ def main():
             "enlace": n["link"], **lugar(geo.ubicar(n["titulo"])),
             "tipo_medio": tipo_medio(n["dominio"]) if n["tipo_fuente"] == "tercero" else "Medio de RTVC",
             "hora_colombia": hc.strftime("%Y-%m-%d %H:%M") if hc else "", "ultimas_24h": "Sí" if reciente else "No",
+            "ultimos_7d": "Sí" if semana_r else "No",
             "donde_menciona": ("Título" if n["mencion_titulo"] == "si" else "Cuerpo" if n.get("mencion_cuerpo") == "si"
                                else "Otra regla") if n["tipo_fuente"] == "tercero" else "Medio de RTVC",
             "frase_cuerpo": n.get("frase_cuerpo", ""),
@@ -253,15 +256,16 @@ def main():
         if len(base) >= 3 and len(g) > media + 1.5 * max(desv, 1):
             motivos.append(f"volumen {len(g)} vs {media:.0f} habitual")
         if len(g) >= 15 and neg / len(g) >= 0.6:
-            motivos.append(f"{round(100 * neg / len(g))} % negativo")
+            motivos.append(f"{round(100 * neg / len(g))} % críticas")
         semanas.append({
-            "semana_inicio": s.isoformat(), "semana": f"Sem. {s:%d/%m}", "orden": s.strftime("%Y%m%d"),
+            "semana_inicio": s.isoformat(), "semana": f"Sem. {s:%d/%m}" + (" (en curso)" if s == lunes(ahora_col.date()) else ""), "orden": s.strftime("%Y%m%d"),
             "menciones": len(g), "negativas": neg, "positivas": pos,
             "pct_negativo": round(neg / len(g), 2) if len(g) >= MIN_BASE else "",
             "base_suficiente": "Sí" if len(g) >= MIN_BASE else "No",
             "medios": len({f["medio"] for f in g}),
             "historia_clave": titulo_h.get(clave, "")[:140], "medios_historia_clave": len(medios_h[clave]) if clave else 0,
             "alerta": "Sí" if motivos else "No", "motivo_alerta": "; ".join(motivos),
+            "ultimas_13": "Sí" if s >= lunes(ahora_col.date()) - timedelta(weeks=12) else "No",
         })
         previas.append(len(g))
         s += timedelta(days=7)
