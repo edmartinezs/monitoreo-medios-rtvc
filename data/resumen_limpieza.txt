@@ -1,4 +1,4 @@
-Filas capturadas: 5054  ->  notas únicas: 3444
+Filas capturadas: 5056  ->  notas únicas: 3444
 Por tipo de fuente: propio 1871 (54%), homonimo 936 (27%), tercero 556 (16%), ruido 81 (2%)
 Motivos de homónimo: medio homónimo 833, «canal institucional» genérico, sin mención en el título 81, texto del título 31, marca genérica y medio de Argentina 19, marca genérica y medio de México 17, marca genérica y medio de Chile 8, marca genérica y medio de España 7, nombre del medio 6, marca genérica y medio de Cuba 4, marca genérica y medio de Uruguay 3, marca genérica y medio de República Dominicana 2, marca genérica y medio de Venezuela 2, marca genérica y medio de Bolivia 1, marca genérica y medio de Ecuador 1, marca genérica y medio de Perú 1, marca genérica y medio de Paraguay 1
 Terceros por revisar (medio extranjero): 148
