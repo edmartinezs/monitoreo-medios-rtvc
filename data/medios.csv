@@ -1,10 +1,10 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,818,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,697,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,473,1
-radionica.rocks,Radionica,Sin dato,propio,249,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,248,1
-rtvc.gov.co,RTVC,Colombia,propio,93,2
+rtvc.es,Radio Televisión Canaria,España,homonimo,832,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,698,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,481,1
+radionica.rocks,Radionica,Sin dato,propio,251,2
+senalcolombia.tv,Señal Colombia,Sin dato,propio,250,1
+rtvc.gov.co,RTVC,Colombia,propio,94,2
 infobae.com,Infobae,Sin dato,tercero,72,1
 senalmemoria.co,Señal Memoria,Colombia,propio,62,1
 pulzo.com,Pulzo,Sin dato,tercero,38,1
@@ -17,15 +17,16 @@ elnuevodia.com.co,El Nuevo Dia (Colombia),Colombia,tercero,18,1
 lasillavacia.com,La Silla Vacía,Sin dato,tercero,17,1
 cambiocolombia.com,CAMBIO Colombia,Sin dato,tercero,15,1
 elcolombiano.com,El Colombiano,Sin dato,tercero,14,1
+misenal.tv,Mi Señal Colombia,Sin dato,propio,13,1
 lafm.com.co,La FM,Colombia,tercero,13,1
 minuto60.com,Minuto60,Sin dato,tercero,12,1
-misenal.tv,Mi Señal Colombia,Sin dato,propio,12,1
 elpais.com.co,El País,Colombia,tercero,12,1
-diariodelsur.com.co,Diario del Sur,Colombia,tercero,10,1
+diariodelsur.com.co,Diario del Sur,Colombia,tercero,11,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
 facebook.com,Facebook,Sin dato,tercero,7,1
 eldiario.es,elDiario.es,España,homonimo,7,1
+eje21.com.co,Eje21,Colombia,tercero,6,1
 diariolalibertad.com,Diario La Libertad,Sin dato,ruido,6,1
 ifmnoticias.com,IFM Noticias,Sin dato,tercero,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
@@ -35,7 +36,6 @@ hsbnoticias.com,HSB Noticias,Sin dato,tercero,5,1
 diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,5,1
 elexpediente.co,El Expediente,Colombia,tercero,5,1
 elblogoferoz.com,Elblogoferoz,Sin dato,homonimo,5,1
-eje21.com.co,Eje21,Colombia,tercero,5,1
 bluradio.com,Blu Radio,Sin dato,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
 canariasenpleno.com,Canarias en Pleno,Sin dato,homonimo,4,1
@@ -99,6 +99,8 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+hoydia.com.ar,Hoy Día Córdoba,Argentina,homonimo,1,1
+canalcampotv.com,canalcampotv.com,Sin dato,tercero,1,1
 elplural.com,Elplural.com,Sin dato,homonimo,1,1
 politicaelectoral.com,Política Electoral,Sin dato,tercero,1,1
 thediplomatinspain.com,thediplomatinspain.com,Sin dato,tercero,1,1
