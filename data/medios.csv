@@ -1,11 +1,11 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,833,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,698,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,481,1
-radionica.rocks,Radionica,Sin dato,propio,251,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,250,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,847,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,702,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,483,1
+radionica.rocks,Radionica,Sin dato,propio,253,2
+senalcolombia.tv,Señal Colombia,Sin dato,propio,251,1
 rtvc.gov.co,RTVC,Colombia,propio,94,2
-infobae.com,Infobae,Sin dato,tercero,72,1
+infobae.com,Infobae,Sin dato,tercero,73,1
 senalmemoria.co,Señal Memoria,Colombia,propio,62,1
 pulzo.com,Pulzo,Sin dato,tercero,38,1
 semana.com,Revista Semana,Sin dato,tercero,28,1
@@ -18,14 +18,14 @@ lasillavacia.com,La Silla Vacía,Sin dato,tercero,17,1
 cambiocolombia.com,CAMBIO Colombia,Sin dato,tercero,15,1
 elcolombiano.com,El Colombiano,Sin dato,tercero,14,1
 misenal.tv,Mi Señal Colombia,Sin dato,propio,13,1
+minuto60.com,Minuto60,Sin dato,tercero,13,1
 lafm.com.co,La FM,Colombia,tercero,13,1
-minuto60.com,Minuto60,Sin dato,tercero,12,1
 elpais.com.co,El País,Colombia,tercero,12,1
 diariodelsur.com.co,Diario del Sur,Colombia,tercero,11,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
+eldiario.es,elDiario.es,España,homonimo,8,1
 facebook.com,Facebook,Sin dato,tercero,7,1
-eldiario.es,elDiario.es,España,homonimo,7,1
 eje21.com.co,Eje21,Colombia,tercero,6,1
 diariolalibertad.com,Diario La Libertad,Sin dato,ruido,6,1
 ifmnoticias.com,IFM Noticias,Sin dato,tercero,6,1
@@ -62,6 +62,8 @@ noticiascaracol.com,Noticias Caracol,Sin dato,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 revistaraya.com,Revista Raya,Sin dato,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
+valledelcauca.gov.co,Gobernación del valle,Colombia,tercero,2,1
+elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,2,1
 hoydiariodelmagdalena.com.co,hoy diario del magdalena,Colombia,tercero,2,1
 eluniversal.com.co,Eluniversal.com.co,Colombia,tercero,2,1
 elfrente.com.co,El Frente,Colombia,tercero,2,1
@@ -100,10 +102,12 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
 hoydia.com.ar,Hoy Día Córdoba,Argentina,homonimo,1,1
+notipregonar.com,NotiPregonar,Sin dato,ruido,1,1
 canalcampotv.com,canalcampotv.com,Sin dato,tercero,1,1
 elplural.com,Elplural.com,Sin dato,homonimo,1,1
 politicaelectoral.com,Política Electoral,Sin dato,tercero,1,1
 thediplomatinspain.com,thediplomatinspain.com,Sin dato,tercero,1,1
+ilmattino.it,Il Mattino,Sin dato,ruido,1,1
 bigbangnews.com,Big Bang! News,Sin dato,homonimo,1,1
 sanjoseahora.com.uy,San José Ahora,Uruguay,homonimo,1,1
 noticiasuno.com,Noticias Uno,Sin dato,tercero,1,1
@@ -133,7 +137,6 @@ radioreloj.cu,Radio Reloj,Cuba,homonimo,1,1
 amp.alerta.com.co,Alerta,Colombia,ruido,1,1
 apropol.com.ar,APROPOL NOTICIAS,Argentina,homonimo,1,1
 kossev.info,KoSSev,Sin dato,tercero,1,1
-elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,1,1
 hidalgo.periodicocentral.mx,Periódico Central,México,homonimo,1,1
 infozona.com.ar,Infozona,Argentina,homonimo,1,1
 bcnoticias.com.co,BC Noticias Manizales,Colombia,ruido,1,1
@@ -248,7 +251,6 @@ mineducacion.gov.co,Ministerio de Educación Nacional,Colombia,tercero,1,1
 infocronos.com.ar,Cronos noticias,Argentina,homonimo,1,1
 rfi.fr,RFI,Sin dato,tercero,1,1
 rsf.org,RSF,Sin dato,tercero,1,1
-valledelcauca.gov.co,Gobernación del valle,Colombia,ruido,1,1
 defensoria.gov.co,Defensoría del Pueblo de Colombia,Colombia,tercero,1,1
 360radio.com.co,360 Radio,Colombia,tercero,1,1
 cuestionpublica.com,Cuestión Pública,Sin dato,tercero,1,1
