@@ -1,15 +1,15 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,861,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,703,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,485,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,872,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,705,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,486,1
+senalcolombia.tv,Señal Colombia,Sin dato,propio,253,1
 radionica.rocks,Radionica,Sin dato,propio,253,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,251,1
 rtvc.gov.co,RTVC,Colombia,propio,95,2
 infobae.com,Infobae,Sin dato,tercero,73,1
 senalmemoria.co,Señal Memoria,Colombia,propio,62,1
 pulzo.com,Pulzo,Sin dato,tercero,38,1
+semana.com,Revista Semana,Sin dato,tercero,29,1
 eltiempo.com,El Tiempo,Sin dato,tercero,28,1
-semana.com,Revista Semana,Sin dato,tercero,28,1
 canalinstitucional.tv,Canal Institucional,Sin dato,propio,22,1
 elespectador.com,El Espectador,Sin dato,tercero,21,1
 caracol.com.co,Caracol Radio,Colombia,tercero,19,1
@@ -38,6 +38,7 @@ elexpediente.co,El Expediente,Colombia,tercero,5,1
 elblogoferoz.com,Elblogoferoz,Sin dato,homonimo,5,1
 bluradio.com,Blu Radio,Sin dato,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
+t.co,Howl.Link,Colombia,tercero,4,1
 canariasenpleno.com,Canarias en Pleno,Sin dato,homonimo,4,1
 atlanticohoy.com,Atlántico Hoy,Sin dato,tercero,4,1
 alpunto.com.co,Al Punto,Colombia,tercero,4,1
@@ -48,8 +49,9 @@ minuto30.com,Minuto30,Sin dato,tercero,4,1
 canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
+oem.com.mx,El Sol de México,México,homonimo,3,1
+lalinternaazul2.wordpress.com,La Linterna Azul,Sin dato,tercero,3,1
 radioguatapuri.com,Radio Guatapurí,Sin dato,tercero,3,1
-t.co,Howl.Link,Colombia,tercero,3,1
 elpais.com,EL PAÍS,Sin dato,tercero,3,1
 canarias7.es,Canarias7,España,homonimo,3,1
 elolfato.com,El Olfato,Sin dato,tercero,3,1
@@ -63,17 +65,16 @@ revistametro.co,revistametro.co,Colombia,tercero,3,1
 revistaraya.com,Revista Raya,Sin dato,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
 valledelcauca.gov.co,Gobernación del valle,Colombia,tercero,2,1
+fundssociety.com,Funds Society,Sin dato,ruido,2,1
 elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,2,1
 hoydiariodelmagdalena.com.co,hoy diario del magdalena,Colombia,tercero,2,1
 eluniversal.com.co,Eluniversal.com.co,Colombia,tercero,2,1
 elfrente.com.co,El Frente,Colombia,tercero,2,1
 laprovincia.es,La Provincia,España,homonimo,2,1
 eldia.es,Eldía,España,homonimo,2,1
-oem.com.mx,El Sol de México,México,homonimo,2,1
 aporrea.org,Aporrea,Sin dato,tercero,2,1
 qhubomedellin.com,Qhubo Medellín,Sin dato,tercero,2,1
 elcomentariodigital.com,www.elcomentariodigital.com,Sin dato,ruido,2,1
-lalinternaazul2.wordpress.com,La Linterna Azul,Sin dato,tercero,2,1
 boyacaradio.com,Boyaca Radio,Sin dato,tercero,2,1
 opanoticias.com,Opanoticias,Sin dato,tercero,2,1
 vanguardia.com,Vanguardia,Sin dato,tercero,2,1
@@ -101,6 +102,8 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+aceroyroca.com,Acero y Roca | Magazine Minero,Sin dato,ruido,1,1
+enter.co,ENTER.CO,Colombia,tercero,1,1
 occidente.co,Diario Occidente,Colombia,tercero,1,1
 corta.com,Corta,Sin dato,ruido,1,1
 almomento.mx,Almomento.mx,México,homonimo,1,1
@@ -189,7 +192,6 @@ directvsports.com,DSports,Sin dato,ruido,1,1
 ewtnnews.com,EWTN News,Sin dato,tercero,1,1
 alternativacaribe.info,Alternativa Caribe,Sin dato,tercero,1,1
 cholilaonline.ar,» Cholila Online,Argentina,homonimo,1,1
-fundssociety.com,Funds Society,Sin dato,ruido,1,1
 noticiasdiaadia.com,Noticias Día a Día,Sin dato,ruido,1,1
 uniradioinforma.com,Uniradio Informa,Sin dato,ruido,1,1
 eldinero.com.do,Periódico elDinero,República Dominicana,homonimo,1,1
