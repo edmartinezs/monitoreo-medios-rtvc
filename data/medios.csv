@@ -1,6 +1,6 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,855,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,702,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,861,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,703,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,485,1
 radionica.rocks,Radionica,Sin dato,propio,253,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,251,1
@@ -25,10 +25,10 @@ diariodelsur.com.co,Diario del Sur,Colombia,tercero,11,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
 eldiario.es,elDiario.es,España,homonimo,8,1
+ifmnoticias.com,IFM Noticias,Sin dato,tercero,7,1
 facebook.com,Facebook,Sin dato,tercero,7,1
 eje21.com.co,Eje21,Colombia,tercero,6,1
 diariolalibertad.com,Diario La Libertad,Sin dato,ruido,6,1
-ifmnoticias.com,IFM Noticias,Sin dato,tercero,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
 defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,6,1
@@ -101,6 +101,10 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+occidente.co,Diario Occidente,Colombia,tercero,1,1
+corta.com,Corta,Sin dato,ruido,1,1
+almomento.mx,Almomento.mx,México,homonimo,1,1
+qhubobogota.com,Q´hubo Bogotá,Sin dato,tercero,1,1
 hoydia.com.ar,Hoy Día Córdoba,Argentina,homonimo,1,1
 notipregonar.com,NotiPregonar,Sin dato,ruido,1,1
 canalcampotv.com,canalcampotv.com,Sin dato,tercero,1,1
