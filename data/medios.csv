@@ -1,6 +1,6 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,923,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,716,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,932,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,717,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,491,1
 radionica.rocks,Radionica,Sin dato,propio,256,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,256,1
@@ -32,6 +32,7 @@ diariolalibertad.com,Diario La Libertad,Sin dato,ruido,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
 defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,6,1
+kienyke.com,Kienyke,Sin dato,tercero,5,1
 hsbnoticias.com,HSB Noticias,Sin dato,tercero,5,1
 diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,5,1
 elexpediente.co,El Expediente,Colombia,tercero,5,1
@@ -44,7 +45,6 @@ atlanticohoy.com,Atlántico Hoy,Sin dato,tercero,4,1
 alpunto.com.co,Al Punto,Colombia,tercero,4,1
 cablenoticias.com,cablenoticias,Sin dato,tercero,4,1
 capsulas.com.co,Cápsulas de Carreño,Colombia,tercero,4,2
-kienyke.com,Kienyke,Sin dato,tercero,4,1
 minuto30.com,Minuto30,Sin dato,tercero,4,1
 canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
@@ -102,6 +102,7 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+buenaventuraenlinea.com,"Noticias De Buenaventura, Colombia Y El Mundo",Sin dato,tercero,1,1
 infovaticana.com,infovaticana,Sin dato,tercero,1,1
 ecuadorchequea.com,Ecuador Chequea,Sin dato,tercero,1,1
 canal9.cl,Canal 9 Bío Bío Televisión,Chile,homonimo,1,1
