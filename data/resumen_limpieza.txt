@@ -1,7 +1,7 @@
-Filas capturadas: 5314  ->  notas únicas: 3593
-Por tipo de fuente: propio 1917 (53%), homonimo 1017 (28%), tercero 568 (15%), ruido 91 (2%)
-Motivos de homónimo: medio homónimo 907, «canal institucional» genérico, sin mención en el título 91, texto del título 31, marca genérica y medio de Argentina 21, marca genérica y medio de México 19, marca genérica y medio de Chile 10, marca genérica y medio de España 8, nombre del medio 6, marca genérica y medio de Cuba 4, marca genérica y medio de Uruguay 3, marca genérica y medio de República Dominicana 2, marca genérica y medio de Venezuela 2, marca genérica y medio de Bolivia 1, marca genérica y medio de Ecuador 1, marca genérica y medio de Perú 1, marca genérica y medio de Paraguay 1
-Terceros por revisar (medio extranjero): 159
-Terceros por país del medio: Sin dato 375, Colombia 191, España 1, República Dominicana 1
-Terceros por mes: 2026-08 129, 2026-09 101, 2026-10 149, 2026-11 86, 2026-12 103
+Filas capturadas: 5341  ->  notas únicas: 3613
+Por tipo de fuente: propio 1918 (53%), homonimo 1034 (28%), tercero 569 (15%), ruido 92 (2%)
+Motivos de homónimo: medio homónimo 924, «canal institucional» genérico, sin mención en el título 92, texto del título 31, marca genérica y medio de Argentina 21, marca genérica y medio de México 19, marca genérica y medio de Chile 10, marca genérica y medio de España 8, nombre del medio 6, marca genérica y medio de Cuba 4, marca genérica y medio de Uruguay 3, marca genérica y medio de República Dominicana 2, marca genérica y medio de Venezuela 2, marca genérica y medio de Bolivia 1, marca genérica y medio de Ecuador 1, marca genérica y medio de Perú 1, marca genérica y medio de Paraguay 1
+Terceros por revisar (medio extranjero): 160
+Terceros por país del medio: Sin dato 376, Colombia 191, España 1, República Dominicana 1
+Terceros por mes: 2026-08 129, 2026-09 101, 2026-10 149, 2026-11 86, 2026-12 104
 Medios de terceros más frecuentes: Infobae 73, Pulzo 38, Revista Semana 29, El Tiempo 28, El Espectador 21, Caracol Radio 19, El Nuevo Dia (Colombia) 18, La Silla Vacía 17, CAMBIO Colombia 15, El País 14, El Colombiano 14, Minuto60 13, La FM 13, Diario del Sur 11, Portafolio.co 10, Las2orillas 9, IFM Noticias 7, Facebook 7, Eje21 6, La Opinión Cúcuta 6, Defensores de la Patria 6, ELHERALDO.CO 6, HSB Noticias 5, Diario del Cauca 5, El Expediente 5, Blu Radio 5, MINTIC Colombia 5, Howl.Link 4, Atlántico Hoy 4, Al Punto 4, cablenoticias 4, Cápsulas de Carreño 4, Kienyke 4, Minuto30 4, Canal 1 En vivo 4, Colombia.com 4, Evaluamos 4

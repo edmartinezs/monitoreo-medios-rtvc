@@ -1,9 +1,9 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,906,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,923,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,716,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,491,1
 radionica.rocks,Radionica,Sin dato,propio,256,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,255,1
+senalcolombia.tv,Señal Colombia,Sin dato,propio,256,1
 rtvc.gov.co,RTVC,Colombia,propio,100,2
 infobae.com,Infobae,Sin dato,tercero,73,1
 senalmemoria.co,Señal Memoria,Colombia,propio,63,1
@@ -102,9 +102,11 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+infovaticana.com,infovaticana,Sin dato,tercero,1,1
 ecuadorchequea.com,Ecuador Chequea,Sin dato,tercero,1,1
 canal9.cl,Canal 9 Bío Bío Televisión,Chile,homonimo,1,1
 diarioelregionaldelzulia.com,El Regional del Zulia,Sin dato,tercero,1,1
+aztecaquintanaroo.com,TV Azteca Quintana Roo,Sin dato,ruido,1,1
 biobiochile.cl,BioBioChile,Chile,homonimo,1,1
 aceroyroca.com,Acero y Roca | Magazine Minero,Sin dato,ruido,1,1
 enter.co,ENTER.CO,Colombia,tercero,1,1
