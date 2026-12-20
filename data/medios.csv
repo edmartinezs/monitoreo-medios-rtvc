@@ -1,7 +1,7 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,936,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,943,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,717,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,493,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,495,1
 radionica.rocks,Radionica,Sin dato,propio,256,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,256,1
 rtvc.gov.co,RTVC,Colombia,propio,102,2
@@ -39,6 +39,8 @@ elexpediente.co,El Expediente,Colombia,tercero,5,1
 elblogoferoz.com,Elblogoferoz,Sin dato,homonimo,5,1
 bluradio.com,Blu Radio,Sin dato,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
+revistaraya.com,Revista Raya,Sin dato,tercero,4,1
+noticiascaracol.com,Noticias Caracol,Sin dato,tercero,4,1
 t.co,Howl.Link,Colombia,tercero,4,1
 canariasenpleno.com,Canarias en Pleno,Sin dato,homonimo,4,1
 atlanticohoy.com,Atlántico Hoy,Sin dato,tercero,4,1
@@ -49,6 +51,7 @@ minuto30.com,Minuto30,Sin dato,tercero,4,1
 canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
+lanacion.com.co,La Nación.com.co,Colombia,tercero,3,1
 soachailustrada.com,Soacha Ilustrada,Sin dato,tercero,3,1
 elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,3,1
 oem.com.mx,El Sol de México,México,homonimo,3,1
@@ -62,9 +65,7 @@ proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,3,1
 telesurtv.net,teleSUR,Sin dato,tercero,3,1
 bolavip.com,Bolavip Perú,Sin dato,ruido,3,2
 cwmas.com.co,CW+ Noticias,Colombia,tercero,3,1
-noticiascaracol.com,Noticias Caracol,Sin dato,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
-revistaraya.com,Revista Raya,Sin dato,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
 biobiochile.cl,BioBioChile,Chile,homonimo,2,1
 valledelcauca.gov.co,Gobernación del valle,Colombia,tercero,2,1
@@ -94,7 +95,6 @@ elnuevosiglo.com.co,El Nuevo Siglo,Colombia,tercero,2,1
 zonacero.com,Zona Cero,Sin dato,tercero,2,1
 lapatria.com,La Patria,Sin dato,tercero,2,1
 perfil.com,Perfil,Sin dato,homonimo,2,1
-lanacion.com.co,La Nación.com.co,Colombia,tercero,2,1
 lavozdelanzarote.com,La Voz de Lanzarote,Sin dato,homonimo,2,1
 libertaddigital.com,Libertad Digital,Sin dato,homonimo,2,1
 forbes.co,Forbes Colombia,Colombia,tercero,2,1
@@ -105,6 +105,8 @@ cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
 buenaventuraenlinea.com,"Noticias De Buenaventura, Colombia Y El Mundo",Sin dato,tercero,1,1
 infovaticana.com,infovaticana,Sin dato,tercero,1,1
+formulatv.com,FormulaTV,Sin dato,ruido,1,1
+lasvocesdelpueblo.com,Lasvocesdelpueblo,Sin dato,ruido,1,1
 ecuadorchequea.com,Ecuador Chequea,Sin dato,tercero,1,1
 canal9.cl,Canal 9 Bío Bío Televisión,Chile,homonimo,1,1
 diarioelregionaldelzulia.com,El Regional del Zulia,Sin dato,tercero,1,1
