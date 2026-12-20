@@ -1,10 +1,10 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,932,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,936,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,717,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,491,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,493,1
 radionica.rocks,Radionica,Sin dato,propio,256,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,256,1
-rtvc.gov.co,RTVC,Colombia,propio,100,2
+rtvc.gov.co,RTVC,Colombia,propio,102,2
 infobae.com,Infobae,Sin dato,tercero,73,1
 senalmemoria.co,Señal Memoria,Colombia,propio,63,1
 pulzo.com,Pulzo,Sin dato,tercero,38,1
@@ -49,6 +49,7 @@ minuto30.com,Minuto30,Sin dato,tercero,4,1
 canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
+soachailustrada.com,Soacha Ilustrada,Sin dato,tercero,3,1
 elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,3,1
 oem.com.mx,El Sol de México,México,homonimo,3,1
 lalinternaazul2.wordpress.com,La Linterna Azul,Sin dato,tercero,3,1
@@ -65,6 +66,7 @@ noticiascaracol.com,Noticias Caracol,Sin dato,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 revistaraya.com,Revista Raya,Sin dato,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
+biobiochile.cl,BioBioChile,Chile,homonimo,2,1
 valledelcauca.gov.co,Gobernación del valle,Colombia,tercero,2,1
 fundssociety.com,Funds Society,Sin dato,ruido,2,1
 hoydiariodelmagdalena.com.co,hoy diario del magdalena,Colombia,tercero,2,1
@@ -82,7 +84,6 @@ agenciapi.co,Agencia de Periodismo Investigativo,Colombia,tercero,2,1
 diarioportal.com,Portal Liberación,Sin dato,homonimo,2,1
 elirreverenteibague.com,El Irreverente,Sin dato,tercero,2,1
 agenciademedioshoynoticias.com,Agencia de Medios Hoy Noticias,Sin dato,tercero,2,1
-soachailustrada.com,Soacha Ilustrada,Sin dato,tercero,2,1
 espanol.radio.cz,Radio Prague International,Sin dato,tercero,2,1
 leanotas.com,leanotas.com,Sin dato,tercero,2,1
 cybernews.com,Cybernews,Sin dato,tercero,2,1
@@ -108,7 +109,6 @@ ecuadorchequea.com,Ecuador Chequea,Sin dato,tercero,1,1
 canal9.cl,Canal 9 Bío Bío Televisión,Chile,homonimo,1,1
 diarioelregionaldelzulia.com,El Regional del Zulia,Sin dato,tercero,1,1
 aztecaquintanaroo.com,TV Azteca Quintana Roo,Sin dato,ruido,1,1
-biobiochile.cl,BioBioChile,Chile,homonimo,1,1
 aceroyroca.com,Acero y Roca | Magazine Minero,Sin dato,ruido,1,1
 enter.co,ENTER.CO,Colombia,tercero,1,1
 udea.edu.co,Universidad de Antioquia,Colombia,ruido,1,1
