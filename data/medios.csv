@@ -1,11 +1,11 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,969,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,721,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,984,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,723,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,496,1
-radionica.rocks,Radionica,Sin dato,propio,258,2
+radionica.rocks,Radionica,Sin dato,propio,260,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,256,1
-rtvc.gov.co,RTVC,Colombia,propio,105,2
-infobae.com,Infobae,Sin dato,tercero,73,1
+rtvc.gov.co,RTVC,Colombia,propio,106,2
+infobae.com,Infobae,Sin dato,tercero,75,1
 senalmemoria.co,Señal Memoria,Colombia,propio,63,1
 pulzo.com,Pulzo,Sin dato,tercero,38,1
 semana.com,Revista Semana,Sin dato,tercero,29,1
@@ -105,6 +105,9 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+corrienteshoy.com,Corrientes Hoy,Sin dato,ruido,1,1
+nuevodiarioweb.com.ar,Nuevo Diario Web,Argentina,homonimo,1,1
+9digital.com.ar,9 Digital,Argentina,homonimo,1,1
 opinioncaribe.com,Opinion Caribe,Sin dato,ruido,1,1
 ecosistemastartup.com,El Ecosistema Startup,Sin dato,ruido,1,1
 lajornadahidalgo.com,La Jornada Hidalgo,Sin dato,tercero,1,1
