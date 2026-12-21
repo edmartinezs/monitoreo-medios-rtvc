@@ -1,10 +1,10 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,953,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,718,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,495,1
-radionica.rocks,Radionica,Sin dato,propio,256,2
+rtvc.es,Radio Televisión Canaria,España,homonimo,969,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,721,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,496,1
+radionica.rocks,Radionica,Sin dato,propio,258,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,256,1
-rtvc.gov.co,RTVC,Colombia,propio,104,2
+rtvc.gov.co,RTVC,Colombia,propio,105,2
 infobae.com,Infobae,Sin dato,tercero,73,1
 senalmemoria.co,Señal Memoria,Colombia,propio,63,1
 pulzo.com,Pulzo,Sin dato,tercero,38,1
@@ -52,6 +52,7 @@ canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
 lapatria.com,La Patria,Sin dato,tercero,3,1
+formulatv.com,FormulaTV,Sin dato,tercero,3,1
 lanacion.com.co,La Nación.com.co,Colombia,tercero,3,1
 soachailustrada.com,Soacha Ilustrada,Sin dato,tercero,3,1
 elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,3,1
@@ -68,8 +69,8 @@ bolavip.com,Bolavip Perú,Sin dato,ruido,3,2
 cwmas.com.co,CW+ Noticias,Colombia,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
+teleantioquia.co,Teleantioquia,Colombia,tercero,2,1
 biobiochile.cl,BioBioChile,Chile,homonimo,2,1
-formulatv.com,FormulaTV,Sin dato,tercero,2,1
 valledelcauca.gov.co,Gobernación del valle,Colombia,tercero,2,1
 fundssociety.com,Funds Society,Sin dato,ruido,2,1
 hoydiariodelmagdalena.com.co,hoy diario del magdalena,Colombia,tercero,2,1
@@ -104,6 +105,8 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+opinioncaribe.com,Opinion Caribe,Sin dato,ruido,1,1
+ecosistemastartup.com,El Ecosistema Startup,Sin dato,ruido,1,1
 lajornadahidalgo.com,La Jornada Hidalgo,Sin dato,tercero,1,1
 elnortehoy.com,El Norte Hoy,Sin dato,ruido,1,1
 reporterosenmovimiento.com,Reporteros en Movimiento,Sin dato,tercero,1,1
@@ -225,7 +228,6 @@ eldeportivo.com.co,El Deportivo,Colombia,tercero,1,1
 riodoce.mx,Ríodoce,México,homonimo,1,1
 elceo.com,EL CEO,Sin dato,ruido,1,1
 jornada.com.mx,La Jornada,México,homonimo,1,1
-teleantioquia.co,Teleantioquia,Colombia,tercero,1,1
 vamosmisevillafc.com,Vamos Mi Sevilla,Sin dato,ruido,1,1
 extra.ec,Diario Extra,Ecuador,homonimo,1,1
 lagaceta.com.ar,La Gaceta,Argentina,homonimo,1,1
