@@ -1,19 +1,19 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1000,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,724,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,497,1
-radionica.rocks,Radionica,Colombia,propio,262,2
+rtvc.es,Radio Televisión Canaria,España,homonimo,1018,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,726,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,500,1
+radionica.rocks,Radionica,Sin dato,propio,265,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,258,1
-rtvc.gov.co,RTVC,Colombia,propio,108,2
-infobae.com,Infobae,Sin dato,tercero,75,1
+rtvc.gov.co,RTVC,Colombia,propio,109,2
+infobae.com,Infobae,Sin dato,tercero,76,1
 senalmemoria.co,Señal Memoria,Colombia,propio,63,1
-pulzo.com,Pulzo,Sin dato,tercero,38,1
-semana.com,Revista Semana,Sin dato,tercero,29,1
+pulzo.com,Pulzo,Sin dato,tercero,39,1
+semana.com,Revista Semana,Sin dato,tercero,30,1
 eltiempo.com,El Tiempo,Sin dato,tercero,28,1
 canalinstitucional.tv,Canal Institucional,Sin dato,propio,22,1
 elespectador.com,El Espectador,Sin dato,tercero,21,1
+elnuevodia.com.co,El Nuevo Dia (Colombia),Colombia,tercero,19,1
 caracol.com.co,Caracol Radio,Colombia,tercero,19,1
-elnuevodia.com.co,El Nuevo Dia (Colombia),Colombia,tercero,18,1
 lasillavacia.com,La Silla Vacía,Sin dato,tercero,17,1
 elpais.com.co,El País,Colombia,tercero,16,1
 cambiocolombia.com,CAMBIO Colombia,Sin dato,tercero,15,1
@@ -26,9 +26,9 @@ portafolio.co,Portafolio.co,Colombia,tercero,10,1
 facebook.com,Facebook,Sin dato,tercero,9,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
 eldiario.es,elDiario.es,España,homonimo,8,1
+diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,7,1
 ifmnoticias.com,IFM Noticias,Sin dato,tercero,7,1
 elblogoferoz.com,Elblogoferoz,Sin dato,tercero,6,1
-diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,6,1
 eje21.com.co,Eje21,Colombia,tercero,6,1
 diariolalibertad.com,Diario La Libertad,Sin dato,ruido,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
@@ -106,6 +106,7 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+abandomoviez.net,aBaNDoMoVieZ,Sin dato,tercero,1,1
 diariondi.com,Diario NDI,Sin dato,ruido,1,1
 diariomendoza.com.ar,Diario Mendoza,Argentina,homonimo,1,1
 voxpopuli.net.ar,Diario Vox,Argentina,homonimo,1,1
