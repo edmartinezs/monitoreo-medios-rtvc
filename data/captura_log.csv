@@ -2670,3 +2670,39 @@ momento,fuente,consulta,periodo,traidas,nuevas,error
 2026-12-23T03:07:23Z,google_news_comunicados,transmisiones ministerio deportivas publicos trabajan after:2026-12-21 before:2026-12-30,2026-12-22,3,0,
 2026-12-23T03:07:31Z,google_news_comunicados,senalamientos adjudicacion contratacion desierto declaro after:2026-12-21 before:2026-12-30,2026-12-22,5,5,
 2026-12-23T03:07:44Z,lectura_cuerpo,notas sin RTVC en el título,2 pendientes,2,1,
+2026-12-23T17:42:06Z,google_news,RTVC,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:42:23Z,google_news,"""Sistema de Medios Públicos""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:42:39Z,google_news,Inravisión,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:42:56Z,google_news,"""RTVC Noticias"" OR ""RTVC Ahora""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:43:14Z,google_news,"""Radio Nacional de Colombia""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:43:33Z,google_news,"""Emisoras de Paz"" OR ""Emisoras de la Reconciliación""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:43:51Z,google_news,"""Señal Colombia""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:44:06Z,google_news,"""Canal Institucional""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:44:23Z,google_news,Radiónica,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:44:42Z,google_news,"RTVCPlay OR ""RTVC Play""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:44:59Z,google_news,"""Señal Memoria""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:45:18Z,google_news,"""Ángela María Mora"" (RTVC OR Inravisión)",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:45:19Z,rss_propio,RTVC Noticias,feed,10,0,
+2026-12-23T17:45:21Z,rss_propio,Radio Nacional de Colombia,feed,10,1,
+2026-12-23T17:45:24Z,rss_propio,RTVC,feed,10,2,
+2026-12-23T17:45:26Z,rss_propio,Señal Colombia,feed,10,0,
+2026-12-23T17:45:28Z,rss_propio,Radiónica,feed,10,1,
+2026-12-23T17:45:43Z,google_news_pares,Teleantioquia,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:47:10Z,google_news_pares,Telecaribe,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:47:26Z,google_news_pares,Telepacífico OR Telepacifico,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:47:40Z,google_news_pares,"""Canal Capital""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:47:58Z,google_news_pares,"""Canal Trece"" OR ""Canal 13 Colombia""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:48:11Z,google_news_pares,Telecafé OR Telecafe,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:48:29Z,google_news_pares,Teleislas,ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:48:47Z,google_news_pares,"""Canal TRO""",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:49:05Z,google_news_programas,"""Los pecados de Inés de Hinojosa"" when:2d",ultimos 2 dias,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:49:24Z,google_news_comunicados,presidente espriella abelardo resurgir anuncio after:2026-10-27 before:2026-11-05,2026-10-28,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:49:38Z,google_news_comunicados,bucaramanga historica nacional definen titulo after:2026-12-14 before:2026-12-23,2026-12-15,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:49:56Z,google_news_comunicados,alexander mahecha wilber correa after:2026-12-15 before:2026-12-24,2026-12-16,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:51:22Z,google_news_comunicados,internas externas redes mapa after:2026-12-16 before:2026-12-25,2026-12-17,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:51:37Z,google_news_comunicados,audtoria anexo pesv 2026 sst after:2026-12-19 before:2026-12-28,2026-12-20,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:51:55Z,google_news_comunicados,publicacion diciembre esquema 2026 after:2026-12-20 before:2026-12-29,2026-12-21,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:52:11Z,google_news_comunicados,transformacion institucional integracion proyecta regiones after:2026-12-20 before:2026-12-29,2026-12-21,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:52:28Z,google_news_comunicados,transmisiones ministerio deportivas publicos trabajan after:2026-12-21 before:2026-12-30,2026-12-22,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:52:47Z,google_news_comunicados,senalamientos adjudicacion contratacion desierto declaro after:2026-12-21 before:2026-12-30,2026-12-22,0,0,<HTTPError 503: 'Service Unavailable'>
+2026-12-23T17:52:48Z,lectura_cuerpo,notas sin RTVC en el título,0 pendientes,0,0,
