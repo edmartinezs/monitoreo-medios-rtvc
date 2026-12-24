@@ -1,11 +1,11 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1067,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1076,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,733,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,509,1
-radionica.rocks,Radionica,Colombia,propio,273,2
+radionica.rocks,Radionica,Sin dato,propio,276,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,261,1
-rtvc.gov.co,RTVC,Colombia,propio,116,2
-infobae.com,Infobae,Sin dato,tercero,78,1
+rtvc.gov.co,RTVC,Colombia,propio,117,2
+infobae.com,Infobae,Sin dato,tercero,80,1
 senalmemoria.co,Señal Memoria,Colombia,propio,65,1
 pulzo.com,Pulzo,Sin dato,tercero,39,1
 semana.com,Revista Semana,Sin dato,tercero,30,1
@@ -29,6 +29,7 @@ diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,8,1
 eldiario.es,elDiario.es,España,homonimo,8,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,7,1
 ifmnoticias.com,IFM Noticias,Sin dato,tercero,7,1
+hsbnoticias.com,HSB Noticias,Sin dato,tercero,6,1
 bluradio.com,Blu Radio,Sin dato,tercero,6,1
 elblogoferoz.com,Elblogoferoz,Sin dato,tercero,6,1
 eje21.com.co,Eje21,Colombia,tercero,6,1
@@ -38,7 +39,6 @@ defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
 minuto30.com,Minuto30,Sin dato,tercero,5,1
 t.co,Howl.Link,Colombia,tercero,5,2
 kienyke.com,Kienyke,Sin dato,tercero,5,1
-hsbnoticias.com,HSB Noticias,Sin dato,tercero,5,1
 elexpediente.co,El Expediente,Colombia,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
 revistaraya.com,Revista Raya,Sin dato,tercero,4,1
