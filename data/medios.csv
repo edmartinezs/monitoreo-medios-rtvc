@@ -1,9 +1,9 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1058,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,731,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,508,1
-radionica.rocks,Radionica,Sin dato,propio,269,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,260,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1067,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,733,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,509,1
+radionica.rocks,Radionica,Colombia,propio,273,2
+senalcolombia.tv,Señal Colombia,Sin dato,propio,261,1
 rtvc.gov.co,RTVC,Colombia,propio,116,2
 infobae.com,Infobae,Sin dato,tercero,78,1
 senalmemoria.co,Señal Memoria,Colombia,propio,65,1
@@ -72,6 +72,7 @@ cwmas.com.co,CW+ Noticias,Colombia,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
 elcronista.co,El Cronista,Colombia,tercero,2,1
+diarioelnorte.com.ar,Diario El Norte - San Nicolás,Argentina,homonimo,2,1
 estrelladigital.com.co,Estrella Digital Colombia,Colombia,tercero,2,1
 buenaventuraenlinea.com,buenaventuraenlinea.com,Sin dato,tercero,2,2
 teleantioquia.co,Teleantioquia,Colombia,tercero,2,1
@@ -108,7 +109,7 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
-diarioelnorte.com.ar,Diario El Norte - San Nicolás,Argentina,homonimo,1,1
+miputumayo.com.co,MiPutumayo Noticias,Colombia,tercero,1,1
 hoy.com.do,Hoy Digital,República Dominicana,homonimo,1,1
 rosario3.com,Rosario3,Sin dato,tercero,1,1
 consejo.jusbaires.gob.ar,Consejo de la Magistratura de la Ciudad de Buenos Aires,Argentina,homonimo,1,1
@@ -151,6 +152,7 @@ thediplomatinspain.com,thediplomatinspain.com,Sin dato,tercero,1,1
 ilmattino.it,Il Mattino,Sin dato,ruido,1,1
 bigbangnews.com,Big Bang! News,Sin dato,homonimo,1,1
 sanjoseahora.com.uy,San José Ahora,Uruguay,homonimo,1,1
+elperiodicodeportivo.com.co,El Periódico Deportivo,Colombia,tercero,1,1
 noticiasuno.com,Noticias Uno,Sin dato,tercero,1,1
 cadenapolitica.com,Cadena Politica,Sin dato,ruido,1,1
 subrayado.com.uy,subrayado.com.uy,Uruguay,homonimo,1,1
