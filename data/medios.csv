@@ -1,7 +1,7 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1077,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,734,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,509,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1090,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,735,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,510,1
 radionica.rocks,Radionica,Sin dato,propio,276,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,262,1
 rtvc.gov.co,RTVC,Colombia,propio,117,2
@@ -71,6 +71,7 @@ bolavip.com,Bolavip Perú,Sin dato,ruido,3,2
 cwmas.com.co,CW+ Noticias,Colombia,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
+buzos.com.mx,Buzos de la noticia,México,homonimo,2,1
 elcronista.co,El Cronista,Colombia,tercero,2,1
 diarioelnorte.com.ar,Diario El Norte - San Nicolás,Argentina,homonimo,2,1
 estrelladigital.com.co,Estrella Digital Colombia,Colombia,tercero,2,1
@@ -109,8 +110,11 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+periodicovirtual.com,:.Periodicovirtual.com.:,Sin dato,tercero,1,1
+alerta.com.co,Alerta,Colombia,tercero,1,1
 miputumayo.com.co,MiPutumayo Noticias,Colombia,tercero,1,1
 provincia23.com.ar,Provincia 23,Argentina,homonimo,1,1
+areandina.edu.co,Areandina,Colombia,tercero,1,1
 eluniversaldigital.net,El Universal Digital (República Dominicana),Sin dato,ruido,1,1
 hoy.com.do,Hoy Digital,República Dominicana,homonimo,1,1
 rosario3.com,Rosario3,Sin dato,tercero,1,1
@@ -274,7 +278,6 @@ osalto.gal,El Salto - Galiza,Sin dato,tercero,1,1
 infocielo.com,Infocielo,Sin dato,ruido,1,1
 orain.eus,ORAIN,Sin dato,ruido,1,1
 diario.infoperiodistas.info,infoperiodistas,Sin dato,ruido,1,1
-buzos.com.mx,Buzos de la noticia,México,homonimo,1,1
 moncloa.com,MONCLOA.COM,Sin dato,ruido,1,1
 eldiariodemadrid.es,El Diario de Madrid,España,homonimo,1,1
 regiondigital.com,Región Digital,Sin dato,ruido,1,1
