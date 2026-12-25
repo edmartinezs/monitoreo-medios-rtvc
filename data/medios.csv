@@ -1,9 +1,9 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1076,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,733,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1077,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,734,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,509,1
 radionica.rocks,Radionica,Sin dato,propio,276,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,261,1
+senalcolombia.tv,Señal Colombia,Sin dato,propio,262,1
 rtvc.gov.co,RTVC,Colombia,propio,117,2
 infobae.com,Infobae,Sin dato,tercero,80,1
 senalmemoria.co,Señal Memoria,Colombia,propio,65,1
@@ -22,7 +22,7 @@ elcolombiano.com,El Colombiano,Sin dato,tercero,15,1
 lafm.com.co,La FM,Colombia,tercero,14,1
 diariodelsur.com.co,Diario del Sur,Colombia,tercero,13,2
 minuto60.com,Minuto60,Sin dato,tercero,13,1
-facebook.com,Facebook,Sin dato,tercero,10,1
+facebook.com,Facebook,Sin dato,tercero,11,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
 diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,8,1
@@ -41,6 +41,7 @@ t.co,Howl.Link,Colombia,tercero,5,2
 kienyke.com,Kienyke,Sin dato,tercero,5,1
 elexpediente.co,El Expediente,Colombia,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
+elirreverenteibague.com,El Irreverente,Sin dato,tercero,4,1
 revistaraya.com,Revista Raya,Sin dato,tercero,4,1
 noticiascaracol.com,Noticias Caracol,Sin dato,tercero,4,1
 canariasenpleno.com,Canarias en Pleno,Sin dato,homonimo,4,1
@@ -51,7 +52,6 @@ capsulas.com.co,Cápsulas de Carreño,Colombia,tercero,4,2
 canal1.com.co,Canal 1 En vivo,Colombia,tercero,4,1
 colombia.com,Colombia.com,Sin dato,tercero,4,1
 evaluamos.com,Evaluamos,Sin dato,tercero,4,1
-elirreverenteibague.com,El Irreverente,Sin dato,tercero,3,1
 hoydiariodelmagdalena.com.co,hoy diario del magdalena,Colombia,tercero,3,1
 lapatria.com,La Patria,Sin dato,tercero,3,1
 formulatv.com,FormulaTV,Sin dato,tercero,3,1
@@ -110,6 +110,8 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
 miputumayo.com.co,MiPutumayo Noticias,Colombia,tercero,1,1
+provincia23.com.ar,Provincia 23,Argentina,homonimo,1,1
+eluniversaldigital.net,El Universal Digital (República Dominicana),Sin dato,ruido,1,1
 hoy.com.do,Hoy Digital,República Dominicana,homonimo,1,1
 rosario3.com,Rosario3,Sin dato,tercero,1,1
 consejo.jusbaires.gob.ar,Consejo de la Magistratura de la Ciudad de Buenos Aires,Argentina,homonimo,1,1
