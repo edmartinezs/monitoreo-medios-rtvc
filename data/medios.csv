@@ -1,5 +1,5 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1099,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1100,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,739,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,510,1
 radionica.rocks,Radionica,Sin dato,propio,276,2
@@ -25,10 +25,10 @@ minuto60.com,Minuto60,Sin dato,tercero,13,1
 facebook.com,Facebook,Sin dato,tercero,11,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
+ifmnoticias.com,IFM Noticias,Sin dato,tercero,8,1
 diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,8,1
 eldiario.es,elDiario.es,España,homonimo,8,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,7,1
-ifmnoticias.com,IFM Noticias,Sin dato,tercero,7,1
 hsbnoticias.com,HSB Noticias,Sin dato,tercero,6,1
 bluradio.com,Blu Radio,Sin dato,tercero,6,1
 elblogoferoz.com,Elblogoferoz,Sin dato,tercero,6,1
@@ -110,6 +110,7 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+tomepalpinto.com,Tome pal pinto,Sin dato,ruido,1,1
 periodicovirtual.com,:.Periodicovirtual.com.:,Sin dato,tercero,1,1
 alerta.com.co,Alerta,Colombia,tercero,1,1
 miputumayo.com.co,MiPutumayo Noticias,Colombia,tercero,1,1
