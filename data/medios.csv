@@ -1,8 +1,8 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1127,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,746,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1132,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,748,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,510,1
-radionica.rocks,Radionica,Colombia,propio,279,2
+radionica.rocks,Radionica,Colombia,propio,284,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,263,1
 rtvc.gov.co,RTVC,Colombia,propio,117,2
 infobae.com,Infobae,Sin dato,tercero,80,1
@@ -110,6 +110,7 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,2,1
+adnsur.com.ar,ADNSUR,Argentina,homonimo,1,1
 salrevista.com,www.salrevista.com,Sin dato,ruido,1,1
 tomepalpinto.com,Tome pal pinto,Sin dato,ruido,1,1
 periodicovirtual.com,:.Periodicovirtual.com.:,Sin dato,tercero,1,1
