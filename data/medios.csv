@@ -1,9 +1,9 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1158,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,758,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,513,1
-radionica.rocks,Radionica,Sin dato,propio,286,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,263,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1163,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,762,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,514,1
+radionica.rocks,Radionica,Colombia,propio,287,2
+senalcolombia.tv,Señal Colombia,Sin dato,propio,264,1
 rtvc.gov.co,RTVC,Colombia,propio,122,3
 infobae.com,Infobae,Sin dato,tercero,82,1
 senalmemoria.co,Señal Memoria,Colombia,propio,66,1
@@ -30,6 +30,7 @@ diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,8,1
 eldiario.es,elDiario.es,España,homonimo,8,1
 diariolalibertad.com,Diario La Libertad,Sin dato,ruido,7,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,7,1
+t.co,Howl.Link,Colombia,tercero,6,2
 hsbnoticias.com,HSB Noticias,Sin dato,tercero,6,1
 bluradio.com,Blu Radio,Sin dato,tercero,6,1
 elblogoferoz.com,Elblogoferoz,Sin dato,tercero,6,1
@@ -37,7 +38,6 @@ eje21.com.co,Eje21,Colombia,tercero,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
 defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
 minuto30.com,Minuto30,Sin dato,tercero,5,1
-t.co,Howl.Link,Colombia,tercero,5,2
 kienyke.com,Kienyke,Sin dato,tercero,5,1
 elexpediente.co,El Expediente,Colombia,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
