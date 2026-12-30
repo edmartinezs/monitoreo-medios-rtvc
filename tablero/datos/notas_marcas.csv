@@ -4457,25 +4457,32 @@ N02590,Señal Colombia
 N02590,Señal Memoria
 N02591,RTVC
 N02591,RTVC Noticias
+N02591,RTVCPlay
 N02591,Radio Nacional
 N02591,Señal Memoria
-N02592,RTVC Noticias
-N02593,RTVC
-N02595,Radio Nacional
-N02596,RTVC
-N02596,RTVC Noticias
-N02597,RTVC
-N02597,RTVC Noticias
-N02597,RTVCPlay
-N02597,Señal Memoria
-N02598,Señal Colombia
+N02592,Canal Institucional
+N02592,RTVC
+N02593,RTVC Noticias
+N02594,RTVC
+N02595,RTVC
+N02595,RTVC Noticias
+N02595,RTVCPlay
+N02597,Emisoras de Paz
+N02597,Radio Nacional
+N02598,RTVC
+N02598,RTVC Noticias
+N02598,RTVCPlay
 N02598,Señal Memoria
 N02599,RTVC
-N02599,RTVC Noticias
-N02599,RTVCPlay
-N02599,Radio Nacional
+N02599,Señal Colombia
 N02599,Señal Memoria
 N02600,RTVC
 N02600,RTVC Noticias
 N02600,RTVCPlay
-N02601,Comunicados
+N02600,Radio Nacional
+N02600,Señal Memoria
+N02601,RTVC
+N02601,RTVC Noticias
+N02601,RTVCPlay
+N02602,Comunicados
+N02603,RTVC
