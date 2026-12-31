@@ -1,23 +1,23 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1184,1
-rtvcnoticias.com,RTVC Noticias,Sin dato,propio,763,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,515,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1195,1
+rtvcnoticias.com,RTVC Noticias,Sin dato,propio,764,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,516,1
 radionica.rocks,Radionica,Colombia,propio,287,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,265,1
 rtvc.gov.co,RTVC,Colombia,propio,124,3
 infobae.com,Infobae,Sin dato,tercero,82,1
 senalmemoria.co,Señal Memoria,Colombia,propio,66,1
-pulzo.com,Pulzo,Sin dato,tercero,40,1
+pulzo.com,Pulzo,Sin dato,tercero,41,1
 semana.com,Revista Semana,Sin dato,tercero,30,1
 eltiempo.com,El Tiempo,Sin dato,tercero,29,1
 caracol.com.co,Caracol Radio,Colombia,tercero,26,1
 canalinstitucional.tv,Canal Institucional,Sin dato,propio,23,1
 elespectador.com,El Espectador,Sin dato,tercero,21,1
 elnuevodia.com.co,El Nuevo Dia (Colombia),Colombia,tercero,20,1
+facebook.com,Facebook,Sin dato,tercero,17,1
+diariodelsur.com.co,Diario del Sur,Colombia,tercero,17,3
 cambiocolombia.com,CAMBIO Colombia,Sin dato,tercero,17,1
 lasillavacia.com,La Silla Vacía,Sin dato,tercero,17,1
-diariodelsur.com.co,Diario del Sur,Colombia,tercero,16,2
-facebook.com,Facebook,Sin dato,tercero,16,1
 elpais.com.co,El País,Colombia,tercero,16,1
 misenal.tv,Mi Señal Colombia,Sin dato,propio,15,1
 elcolombiano.com,El Colombiano,Sin dato,tercero,15,1
@@ -25,10 +25,10 @@ minuto60.com,Minuto60,Sin dato,tercero,14,1
 lafm.com.co,La FM,Colombia,tercero,14,1
 portafolio.co,Portafolio.co,Colombia,tercero,10,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
+diariolalibertad.com,Diario La Libertad,Sin dato,ruido,8,1
 ifmnoticias.com,IFM Noticias,Sin dato,tercero,8,1
 diariodelcauca.com.co,Diario del Cauca,Colombia,tercero,8,1
 eldiario.es,elDiario.es,España,homonimo,8,1
-diariolalibertad.com,Diario La Libertad,Sin dato,ruido,7,1
 elheraldo.co,ELHERALDO.CO,Colombia,tercero,7,1
 t.co,Howl.Link,Colombia,tercero,6,2
 hsbnoticias.com,HSB Noticias,Sin dato,tercero,6,1
@@ -110,9 +110,14 @@ forbes.co,Forbes Colombia,Colombia,tercero,2,1
 acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
+teldeactualidad.com,Telde Actualidad,Sin dato,tercero,1,1
 um.es,Universidad de Murcia,España,homonimo,1,1
+buenosairesnoduerme.com.ar,Buenos Aires No Duerme,Argentina,homonimo,1,1
+sisanjuan.gob.ar,Si San Juan,Argentina,homonimo,1,1
 neogol.com,Neogol.com,Sin dato,homonimo,1,1
 boletinbien.com,boletinbien.com,Sin dato,tercero,1,1
+examedia.com.ar,www.examedia.com.ar,Argentina,homonimo,1,1
+motor16.com,Motor16,Sin dato,ruido,1,1
 mutantes.tv,Mutantes TV,Sin dato,tercero,1,1
 ellitoral.com,El Litoral,Sin dato,ruido,1,1
 borderperiodismo.com,Border Periodismo,Sin dato,ruido,1,1
