@@ -4471,6 +4471,7 @@ N02594,RTVC
 N02595,RTVC
 N02595,RTVC Noticias
 N02595,RTVCPlay
+N02595,Señal Colombia
 N02597,Emisoras de Paz
 N02597,Radio Nacional
 N02598,RTVC
@@ -4480,19 +4481,26 @@ N02598,Señal Memoria
 N02599,RTVC
 N02599,Señal Colombia
 N02599,Señal Memoria
-N02600,RTVC
-N02600,RTVC Noticias
 N02600,RTVCPlay
-N02600,Radio Nacional
-N02600,Señal Colombia
-N02600,Señal Memoria
 N02601,RTVC
 N02601,RTVC Noticias
 N02601,RTVCPlay
-N02602,Comunicados
-N02603,RTVC
-N02605,RTVC
-N02605,RTVC Noticias
-N02605,RTVCPlay
-N02605,Señal Colombia
-N02605,Señal Memoria
+N02601,Radio Nacional
+N02601,Señal Colombia
+N02601,Señal Memoria
+N02602,RTVC
+N02602,RTVC Noticias
+N02602,RTVCPlay
+N02603,Comunicados
+N02604,RTVC
+N02606,RTVC
+N02606,RTVC Noticias
+N02606,RTVCPlay
+N02606,Radio Nacional
+N02606,Señal Colombia
+N02606,Señal Memoria
+N02607,RTVC
+N02607,Señal Colombia
+N02607,Señal Memoria
+N02609,Emisoras de Paz
+N02609,Radio Nacional
