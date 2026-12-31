@@ -1,20 +1,20 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1195,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1201,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,764,1
-radionacional.co,Radio Nacional de Colombia,Colombia,propio,516,1
+radionacional.co,Radio Nacional de Colombia,Colombia,propio,517,1
 radionica.rocks,Radionica,Colombia,propio,287,2
 senalcolombia.tv,Señal Colombia,Sin dato,propio,265,1
-rtvc.gov.co,RTVC,Colombia,propio,124,3
+rtvc.gov.co,RTVC,Colombia,propio,125,3
 infobae.com,Infobae,Sin dato,tercero,82,1
 senalmemoria.co,Señal Memoria,Colombia,propio,66,1
 pulzo.com,Pulzo,Sin dato,tercero,41,1
-semana.com,Revista Semana,Sin dato,tercero,30,1
-eltiempo.com,El Tiempo,Sin dato,tercero,29,1
+semana.com,Revista Semana,Sin dato,tercero,31,1
+eltiempo.com,El Tiempo,Sin dato,tercero,30,1
 caracol.com.co,Caracol Radio,Colombia,tercero,26,1
 canalinstitucional.tv,Canal Institucional,Sin dato,propio,23,1
 elespectador.com,El Espectador,Sin dato,tercero,21,1
 elnuevodia.com.co,El Nuevo Dia (Colombia),Colombia,tercero,20,1
-facebook.com,Facebook,Sin dato,tercero,17,1
+facebook.com,Facebook,Sin dato,tercero,18,1
 diariodelsur.com.co,Diario del Sur,Colombia,tercero,17,3
 cambiocolombia.com,CAMBIO Colombia,Sin dato,tercero,17,1
 lasillavacia.com,La Silla Vacía,Sin dato,tercero,17,1
@@ -23,7 +23,7 @@ misenal.tv,Mi Señal Colombia,Sin dato,propio,15,1
 elcolombiano.com,El Colombiano,Sin dato,tercero,15,1
 minuto60.com,Minuto60,Sin dato,tercero,14,1
 lafm.com.co,La FM,Colombia,tercero,14,1
-portafolio.co,Portafolio.co,Colombia,tercero,10,1
+portafolio.co,Portafolio.co,Colombia,tercero,11,1
 las2orillas.co,Las2orillas,Colombia,tercero,9,1
 diariolalibertad.com,Diario La Libertad,Sin dato,ruido,8,1
 ifmnoticias.com,IFM Noticias,Sin dato,tercero,8,1
@@ -43,6 +43,7 @@ kienyke.com,Kienyke,Sin dato,tercero,5,1
 elexpediente.co,El Expediente,Colombia,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
 elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,4,1
+proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,4,2
 elirreverenteibague.com,El Irreverente,Sin dato,tercero,4,1
 revistaraya.com,Revista Raya,Sin dato,tercero,4,1
 noticiascaracol.com,Noticias Caracol,Sin dato,tercero,4,1
@@ -66,12 +67,12 @@ elpais.com,EL PAÍS,Sin dato,tercero,3,1
 canarias7.es,Canarias7,España,homonimo,3,1
 elolfato.com,El Olfato,Sin dato,tercero,3,1
 cronica.com.mx,La Crónica de Hoy,México,homonimo,3,1
-proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,3,1
 telesurtv.net,teleSUR,Sin dato,tercero,3,1
 bolavip.com,Bolavip Perú,Sin dato,ruido,3,2
 cwmas.com.co,CW+ Noticias,Colombia,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
+elinformador.com.co,"EL INFORMADOR - Santa Marta, Colombia",Colombia,tercero,2,1
 buzos.com.mx,Buzos de la noticia,México,homonimo,2,1
 elcronista.co,El Cronista,Colombia,tercero,2,1
 diarioelnorte.com.ar,Diario El Norte - San Nicolás,Argentina,homonimo,2,1
@@ -111,12 +112,16 @@ acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
 teldeactualidad.com,Telde Actualidad,Sin dato,tercero,1,1
+publimetro.com.mx,Publimetro México,México,homonimo,1,1
 um.es,Universidad de Murcia,España,homonimo,1,1
+canal13sanjuan.com,Diario 13 San Juan,Sin dato,ruido,1,1
 buenosairesnoduerme.com.ar,Buenos Aires No Duerme,Argentina,homonimo,1,1
 sisanjuan.gob.ar,Si San Juan,Argentina,homonimo,1,1
+ohlaprida.com.ar,Oh Laprida,Argentina,homonimo,1,1
 neogol.com,Neogol.com,Sin dato,homonimo,1,1
 boletinbien.com,boletinbien.com,Sin dato,tercero,1,1
 examedia.com.ar,www.examedia.com.ar,Argentina,homonimo,1,1
+poresto.com,Por Esto!,Sin dato,ruido,1,1
 motor16.com,Motor16,Sin dato,ruido,1,1
 mutantes.tv,Mutantes TV,Sin dato,tercero,1,1
 ellitoral.com,El Litoral,Sin dato,ruido,1,1
@@ -211,7 +216,6 @@ gerencia.cl,Revista Gerencia,Chile,homonimo,1,1
 emisoranuevaepoca.com.co,Emisora Nueva Época,Colombia,tercero,1,1
 choco7dias.com,Chocó 7 días,Sin dato,ruido,1,1
 educacion.chihuahua.gob.mx,Secretaría de Educación y Deporte,México,homonimo,1,1
-elinformador.com.co,"EL INFORMADOR - Santa Marta, Colombia",Colombia,tercero,1,1
 analisisurbano.org,Análisis Urbano,Sin dato,tercero,1,1
 maldita.es,Maldita.es,España,homonimo,1,1
 dereporteros.com,de reporteros,Sin dato,ruido,1,1
