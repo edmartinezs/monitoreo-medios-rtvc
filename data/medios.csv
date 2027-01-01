@@ -1,9 +1,9 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1221,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1225,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,764,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,517,1
 radionica.rocks,Radionica,Colombia,propio,287,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,265,1
+senalcolombia.tv,Señal Colombia,Sin dato,propio,266,1
 rtvc.gov.co,RTVC,Colombia,propio,125,3
 infobae.com,Infobae,Sin dato,tercero,83,1
 senalmemoria.co,Señal Memoria,Colombia,propio,66,1
@@ -72,6 +72,7 @@ bolavip.com,Bolavip Perú,Sin dato,ruido,3,2
 cwmas.com.co,CW+ Noticias,Colombia,tercero,3,1
 revistametro.co,revistametro.co,Colombia,tercero,3,1
 flip.org.co,Fundación para la Libertad de Prensa (FLIP),Colombia,tercero,3,1
+tomepalpinto.com,Tome pal pinto,Sin dato,ruido,2,1
 enter.co,enter.co,Colombia,tercero,2,2
 elinformador.com.co,"EL INFORMADOR - Santa Marta, Colombia",Colombia,tercero,2,1
 buzos.com.mx,Buzos de la noticia,México,homonimo,2,1
@@ -112,6 +113,7 @@ forbes.co,Forbes Colombia,Colombia,tercero,2,1
 acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
+atalayar.com,Atalayar,Sin dato,ruido,1,1
 mayacomunicacion.com.mx,Maya Comunicación,México,homonimo,1,1
 teldeactualidad.com,Telde Actualidad,Sin dato,tercero,1,1
 publimetro.com.mx,Publimetro México,México,homonimo,1,1
@@ -132,7 +134,6 @@ borderperiodismo.com,Border Periodismo,Sin dato,ruido,1,1
 extremodiario.com.ar,Extremo Diario,Argentina,homonimo,1,1
 adnsur.com.ar,ADNSUR,Argentina,homonimo,1,1
 salrevista.com,www.salrevista.com,Sin dato,ruido,1,1
-tomepalpinto.com,Tome pal pinto,Sin dato,ruido,1,1
 periodicovirtual.com,:.Periodicovirtual.com.:,Sin dato,tercero,1,1
 alerta.com.co,Alerta,Colombia,tercero,1,1
 miputumayo.com.co,MiPutumayo Noticias,Colombia,tercero,1,1
