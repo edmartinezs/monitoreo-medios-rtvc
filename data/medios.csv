@@ -1,9 +1,9 @@
 ﻿clave,medio,pais_medio,tipo_fuente,notas,escrituras
-rtvc.es,Radio Televisión Canaria,España,homonimo,1226,1
+rtvc.es,Radio Televisión Canaria,España,homonimo,1238,1
 rtvcnoticias.com,RTVC Noticias,Sin dato,propio,764,1
 radionacional.co,Radio Nacional de Colombia,Colombia,propio,517,1
 radionica.rocks,Radionica,Colombia,propio,287,2
-senalcolombia.tv,Señal Colombia,Sin dato,propio,266,1
+senalcolombia.tv,Señal Colombia,Sin dato,propio,267,1
 rtvc.gov.co,RTVC,Colombia,propio,125,3
 infobae.com,Infobae,Sin dato,tercero,83,1
 senalmemoria.co,Señal Memoria,Colombia,propio,66,1
@@ -37,18 +37,19 @@ elblogoferoz.com,Elblogoferoz,Sin dato,tercero,6,1
 eje21.com.co,Eje21,Colombia,tercero,6,1
 laopinion.co,La Opinión Cúcuta,Colombia,tercero,6,1
 defensoresdelapatria.com,Defensores de la Patria,Sin dato,tercero,6,1
+canariasenpleno.com,Canarias en Pleno,Sin dato,homonimo,5,1
 cablenoticias.com,cablenoticias,Sin dato,tercero,5,1
 minuto30.com,Minuto30,Sin dato,tercero,5,1
 kienyke.com,Kienyke,Sin dato,tercero,5,1
 elexpediente.co,El Expediente,Colombia,tercero,5,1
 mintic.gov.co,MINTIC Colombia,Colombia,tercero,5,2
+formulatv.com,FormulaTV,Sin dato,tercero,4,1
 elconurbano.com.ar,elconurbano.com.ar,Argentina,homonimo,4,1
 proclamadelpacifico.com,Proclama del Pacifico,Sin dato,tercero,4,2
 lalinternaazul2.wordpress.com,La Linterna Azul,Sin dato,tercero,4,1
 elirreverenteibague.com,El Irreverente,Sin dato,tercero,4,1
 revistaraya.com,Revista Raya,Sin dato,tercero,4,1
 noticiascaracol.com,Noticias Caracol,Sin dato,tercero,4,1
-canariasenpleno.com,Canarias en Pleno,Sin dato,homonimo,4,1
 atlanticohoy.com,Atlántico Hoy,Sin dato,tercero,4,1
 alpunto.com.co,Al Punto,Colombia,tercero,4,1
 capsulas.com.co,Cápsulas de Carreño,Colombia,tercero,4,2
@@ -58,7 +59,6 @@ evaluamos.com,Evaluamos,Sin dato,tercero,4,1
 radiohoy.com,RADIO HOY,Sin dato,tercero,3,2
 hoydiariodelmagdalena.com.co,hoy diario del magdalena,Colombia,tercero,3,1
 lapatria.com,La Patria,Sin dato,tercero,3,1
-formulatv.com,FormulaTV,Sin dato,tercero,3,1
 lanacion.com.co,La Nación.com.co,Colombia,tercero,3,1
 soachailustrada.com,Soacha Ilustrada,Sin dato,tercero,3,1
 oem.com.mx,El Sol de México,México,homonimo,3,1
@@ -113,8 +113,12 @@ forbes.co,Forbes Colombia,Colombia,tercero,2,1
 acento.com.do,Acento,República Dominicana,homonimo,2,1
 90minutos.co,Noticiero 90 Minutos,Colombia,tercero,2,1
 cerosetenta.uniandes.edu.co,Cerosetenta,Colombia,tercero,2,1
+latitud435.com,Latitud 435 Noticias,Sin dato,tercero,1,1
+latinamericanpost.com,LatinAmerican Post,Sin dato,tercero,1,1
+prensamercosur.org,Prensa Mercosur,Sin dato,tercero,1,1
 fenix951.com.ar,Fenix951,Argentina,homonimo,1,1
 atalayar.com,Atalayar,Sin dato,ruido,1,1
+elpaisvallenato.com,El Pais Vallenato,Sin dato,tercero,1,1
 mayacomunicacion.com.mx,Maya Comunicación,México,homonimo,1,1
 teldeactualidad.com,Telde Actualidad,Sin dato,tercero,1,1
 publimetro.com.mx,Publimetro México,México,homonimo,1,1
