@@ -1,6 +1,6 @@
-Filas capturadas: 6384  ->  notas únicas: 4204
-Por tipo de fuente: propio 2063 (49%), homonimo 1363 (32%), tercero 650 (15%), ruido 128 (3%)
-Motivos de homónimo: medio homónimo 1226, «canal institucional» genérico, sin mención en el título 128, texto del título 38, marca genérica y medio de Argentina 32, marca genérica y medio de México 22, marca genérica y medio de Chile 11, marca genérica y medio de España 9, nombre del medio 6, marca genérica y medio de República Dominicana 5, marca genérica y medio de Uruguay 4, marca genérica y medio de Cuba 4, marca genérica y medio de Venezuela 2, marca genérica y medio de Bolivia 1, marca genérica y medio de Ecuador 1, marca genérica y medio de Perú 1, marca genérica y medio de Paraguay 1
+Filas capturadas: 6386  ->  notas únicas: 4206
+Por tipo de fuente: propio 2063 (49%), homonimo 1365 (32%), tercero 650 (15%), ruido 128 (3%)
+Motivos de homónimo: medio homónimo 1227, «canal institucional» genérico, sin mención en el título 128, texto del título 38, marca genérica y medio de Argentina 33, marca genérica y medio de México 22, marca genérica y medio de Chile 11, marca genérica y medio de España 9, nombre del medio 6, marca genérica y medio de República Dominicana 5, marca genérica y medio de Uruguay 4, marca genérica y medio de Cuba 4, marca genérica y medio de Venezuela 2, marca genérica y medio de Bolivia 1, marca genérica y medio de Ecuador 1, marca genérica y medio de Perú 1, marca genérica y medio de Paraguay 1
 Terceros por revisar (medio extranjero): 210
 Terceros por país del medio: Sin dato 424, Colombia 224, España 1, República Dominicana 1
 Terceros por mes: 2026-08 129, 2026-09 101, 2026-10 149, 2026-11 86, 2026-12 184, 2027-01 1
